@@ -404,9 +404,9 @@ export default function Home() {
         <section className="px-7 pb-16 pt-20">
           <div className="sb-container grid items-center gap-10 lg:grid-cols-[1.05fr_.95fr]">
             <div className="home-hero-copy">
-              <span className="eyebrow text-[#b94435]">✦ Flagship: AEO · GEO · AIO — AI Search Optimization</span>
+              <span className="eyebrow text-[#B45309]">✦ Flagship: AEO · GEO · AIO — AI Search Optimization</span>
               <h1 id="homepage-heading" className="font-display mt-5 text-[clamp(38px,5.6vw,62px)] font-extrabold leading-[1.05] tracking-[-.03em]">
-                Get your content found, ranked, and cited inside ChatGPT and AI answers<span className="text-[#00bcd4]">.</span>
+                Get your content found, ranked, and cited inside ChatGPT and AI answers<span className="text-[#1E3FE0]">.</span>
               </h1>
               <p className="mt-6 max-w-[560px] text-[16.5px] leading-8 text-[var(--lmuted)]">
                 That is our flagship specialization: AI search optimization (AEO, GEO, AIO) that helps search engines
@@ -459,7 +459,7 @@ export default function Home() {
             <div className="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
               {performanceCards.map((card) => (
                 <article key={card.label} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-6">
-                  <strong className="font-display block text-[26px] font-extrabold text-[#00798c]">{card.value}</strong>
+                  <strong className="font-display block text-[26px] font-extrabold text-[#1E3FE0]">{card.value}</strong>
                   <span className="mt-1 block text-[13.5px] font-medium text-[var(--lmuted)]">{card.label}</span>
                 </article>
               ))}
@@ -480,14 +480,14 @@ export default function Home() {
 
         <section className="px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ Our Process</span>
+            <span className="eyebrow text-[#B45309]">✦ Our Process</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Four steps, each with a deliverable<span className="text-[#00bcd4]">.</span>
+              Four steps, each with a deliverable<span className="text-[#1E3FE0]">.</span>
             </h2>
             <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
               {processSteps.map((step, index) => (
                 <article key={step.title} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-7 shadow-[var(--lshadow)]">
-                  <span className="font-display text-[34px] font-extrabold text-[#00bcd4]">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="font-display text-[34px] font-extrabold text-[#1E3FE0]">{String(index + 1).padStart(2, "0")}</span>
                   <h3 className="font-display mt-3 text-[19px] font-bold">{step.title}</h3>
                   <p className="mt-2 text-[14px] leading-7 text-[var(--lmuted)]">{step.text}</p>
                   <p className="mt-3 text-[13.5px] font-medium leading-6">You receive: {step.receives}</p>
@@ -499,9 +499,9 @@ export default function Home() {
 
         <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ Our Values</span>
+            <span className="eyebrow text-[#B45309]">✦ Our Values</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Working rules, not wall decoration<span className="text-[#00bcd4]">.</span>
+              Working rules, not wall decoration<span className="text-[#1E3FE0]">.</span>
             </h2>
             <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
               {values.map((value) => (
@@ -517,9 +517,9 @@ export default function Home() {
         <section className="px-7 py-20">
           <div className="sb-container grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
             <div>
-              <span className="eyebrow text-[#b94435]">✦ How Working With Us Feels</span>
+              <span className="eyebrow text-[#B45309]">✦ How Working With Us Feels</span>
               <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,44px)] font-extrabold leading-[1.12] tracking-[-.02em]">
-                One point of contact. The whole system behind them<span className="text-[#00bcd4]">.</span>
+                One point of contact. The whole system behind them<span className="text-[#1E3FE0]">.</span>
               </h2>
               <p className="mt-5 max-w-[540px] text-[15.5px] leading-8 text-[var(--lmuted)]">
                 You are not handed between departments. One point of contact knows your account, your roadmap, and
@@ -544,17 +544,17 @@ export default function Home() {
 
         <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ What We Offer</span>
+            <span className="eyebrow text-[#B45309]">✦ What We Offer</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Six offers, four services, one system<span className="text-[#00bcd4]">.</span>
+              Six offers, four services, one system<span className="text-[#1E3FE0]">.</span>
             </h2>
             <div className="mt-10 grid gap-4 md:grid-cols-2">
               {offerBlocks.map((block, index) => (
                 <article key={block.title} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-7">
-                  <span className="font-display text-[15px] font-extrabold text-[#00798c]">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="font-display text-[15px] font-extrabold text-[#1E3FE0]">{String(index + 1).padStart(2, "0")}</span>
                   <h3 className="font-display mt-2 text-[20px] font-bold">{block.title}</h3>
                   <p className="mt-2 text-[14.5px] leading-7 text-[var(--lmuted)]">{block.text}</p>
-                  <Link className="mt-4 inline-block text-[14px] font-semibold text-[#00798c] no-underline" href={block.href}>
+                  <Link className="mt-4 inline-block text-[14px] font-semibold text-[#1E3FE0] no-underline" href={block.href}>
                     See the service →
                   </Link>
                 </article>
@@ -565,16 +565,16 @@ export default function Home() {
 
         <section className="px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ Case Studies</span>
+            <span className="eyebrow text-[#B45309]">✦ Case Studies</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Documented work, with the evidence attached<span className="text-[#00bcd4]">.</span>
+              Documented work, with the evidence attached<span className="text-[#1E3FE0]">.</span>
             </h2>
             <div className="mt-10 grid gap-4 lg:grid-cols-2">
               {caseStudies.map((study) => (
                 <article key={study.slug} className="overflow-hidden rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] shadow-[var(--lshadow)]">
                   <Image src={study.evidence[0].src} alt={study.evidence[0].alt} width={study.evidence[0].width} height={study.evidence[0].height} sizes="(max-width: 900px) 92vw, 46vw" className="h-auto w-full" />
                   <div className="p-7">
-                    <p className="text-[12px] font-bold uppercase tracking-wide text-[#00798c]">{study.serviceLine}</p>
+                    <p className="text-[12px] font-bold uppercase tracking-wide text-[#1E3FE0]">{study.serviceLine}</p>
                     <h3 className="font-display mt-2 text-[22px] font-bold">{study.headline}</h3>
                     <div className="mt-5 grid grid-cols-2 gap-4">
                       {study.metrics.slice(0, 4).map((metric) => (
@@ -587,7 +587,7 @@ export default function Home() {
                       ))}
                     </div>
                     <p className="mt-4 text-[13px] text-[var(--lmuted)]">{study.period}</p>
-                    <Link className="mt-4 inline-block text-[14px] font-semibold text-[#00798c] no-underline" href={`/case-studies/${study.slug}`}>
+                    <Link className="mt-4 inline-block text-[14px] font-semibold text-[#1E3FE0] no-underline" href={`/case-studies/${study.slug}`}>
                       Read the {study.name} case study →
                     </Link>
                   </div>
@@ -616,9 +616,9 @@ export default function Home() {
 
         <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ The Experience Behind the Work</span>
+            <span className="eyebrow text-[#B45309]">✦ The Experience Behind the Work</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Multi-brand programs, run every month<span className="text-[#00bcd4]">.</span>
+              Multi-brand programs, run every month<span className="text-[#1E3FE0]">.</span>
             </h2>
             <p className="mt-4 max-w-[760px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               SearchForge Media's operators run SEO, AEO, and GEO programs across many live client sites, with a
@@ -654,9 +654,9 @@ export default function Home() {
 
         <section className="px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ Pricing</span>
+            <span className="eyebrow text-[#B45309]">✦ Pricing</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Monthly engagements, scoped on the audit call<span className="text-[#00bcd4]">.</span>
+              Monthly engagements, scoped on the audit call<span className="text-[#1E3FE0]">.</span>
             </h2>
             <p className="mt-4 max-w-[680px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               Every engagement starts with a free audit call. We scope the work to the problem in front of us, then
@@ -666,10 +666,10 @@ export default function Home() {
               {pricingTiers.map((tier) => (
                 <article
                   key={tier.name}
-                  className={`rounded-[24px] border p-8 ${tier.featured ? "border-[#00bcd4] bg-[var(--lcard)] shadow-[var(--lshadow)]" : "border-[var(--lborder)] bg-[var(--lcard)]"}`}
+                  className={`rounded-[24px] border p-8 ${tier.featured ? "border-[#1E3FE0] bg-[var(--lcard)] shadow-[var(--lshadow)]" : "border-[var(--lborder)] bg-[var(--lcard)]"}`}
                 >
                   {tier.featured ? (
-                    <span className="mb-4 inline-block rounded-full bg-[rgba(0,229,255,.14)] px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-[#00798c]">
+                    <span className="mb-4 inline-block rounded-full bg-[rgba(30,63,224,.10)] px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-[#1E3FE0]">
                       Most engagements start here
                     </span>
                   ) : null}
@@ -682,7 +682,7 @@ export default function Home() {
                   <ul className="mt-6 grid gap-3 text-[14px] leading-6">
                     {tier.features.map((feature) => (
                       <li key={feature} className="flex gap-2">
-                        <span aria-hidden="true" className="text-[#00798c]">✓</span>
+                        <span aria-hidden="true" className="text-[#1E3FE0]">✓</span>
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -698,9 +698,9 @@ export default function Home() {
 
         <section id="faq" className="px-7 py-20">
           <div className="sb-container">
-            <span className="eyebrow text-[#b94435]">✦ FAQ</span>
+            <span className="eyebrow text-[#B45309]">✦ FAQ</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Straight answers<span className="text-[#00bcd4]">.</span>
+              Straight answers<span className="text-[#1E3FE0]">.</span>
             </h2>
             <div className="mt-10 grid gap-4 lg:grid-cols-2">
               {homepageFaqs.map(([question, answer]) => (
@@ -717,12 +717,12 @@ export default function Home() {
           <div className="sb-container">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <span className="eyebrow text-[#b94435]">✦ Insights</span>
+                <span className="eyebrow text-[#B45309]">✦ Insights</span>
                 <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,44px)] font-extrabold tracking-[-.02em]">
-                  Latest from the blog<span className="text-[#00bcd4]">.</span>
+                  Latest from the blog<span className="text-[#1E3FE0]">.</span>
                 </h2>
               </div>
-              <Link className="text-[14px] font-semibold text-[#00798c] no-underline" href="/resources/blog">
+              <Link className="text-[14px] font-semibold text-[#1E3FE0] no-underline" href="/resources/blog">
                 All articles →
               </Link>
             </div>
@@ -731,12 +731,12 @@ export default function Home() {
                 <article key={post.slug} className="overflow-hidden rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)]">
                   <Image src={post.image} alt={post.imageAlt} width={1200} height={675} sizes="(max-width: 900px) 92vw, 30vw" className="h-auto w-full" />
                   <div className="p-6">
-                    <p className="text-[12px] font-bold uppercase tracking-wide text-[#00798c]">
+                    <p className="text-[12px] font-bold uppercase tracking-wide text-[#1E3FE0]">
                       {post.category} · {post.readTime}
                     </p>
                     <h3 className="font-display mt-2 text-[18px] font-bold leading-snug">{post.title}</h3>
                     <p className="mt-2 text-[13.5px] leading-6 text-[var(--lmuted)]">{post.description}</p>
-                    <Link className="mt-4 inline-block text-[14px] font-semibold text-[#00798c] no-underline" href={`/resources/blog/${post.slug}`}>
+                    <Link className="mt-4 inline-block text-[14px] font-semibold text-[#1E3FE0] no-underline" href={`/resources/blog/${post.slug}`}>
                       Read article →
                     </Link>
                   </div>
@@ -749,7 +749,7 @@ export default function Home() {
         <section className="px-7 py-20">
           <div className="sb-container rounded-[28px] border border-[var(--lborder)] bg-[var(--lcard)] px-8 py-14 text-center shadow-[var(--lshadow)]">
             <h2 className="font-display mx-auto max-w-[680px] text-[clamp(30px,4.5vw,44px)] font-extrabold tracking-[-.02em]">
-              Start with a free strategy call<span className="text-[#00bcd4]">.</span>
+              Start with a free strategy call<span className="text-[#1E3FE0]">.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-[620px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               Tell us where growth feels unclear. We will look at the problem first, show you the evidence, and map

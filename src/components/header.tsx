@@ -63,7 +63,7 @@ function Dropdown({
           {menuData[id].map((item) => (
             <a key={item.label} href={item.href} onClick={() => setOpen(null)}>
               <span className={item.badge ? "font-semibold text-[var(--ltext)]" : ""}>{item.label}</span>
-              {item.badge ? <span className="ml-[6px] text-[11px] text-[#00E5FF]">{item.badge}</span> : null}
+              {item.badge ? <span className="ml-[6px] text-[11px] text-[#1E3FE0]">{item.badge}</span> : null}
             </a>
           ))}
         </div>
@@ -139,7 +139,7 @@ export function Header() {
             </a>
           ))}
           <Link
-            className="mt-4 block rounded-[12px] bg-gradient-to-br from-[#00E5FF] to-[#3ad8ff] p-[13px] text-center font-bold text-[#0a0b1e] no-underline"
+            className="mt-4 block rounded-[12px] bg-[#1E3FE0] p-[13px] text-center font-bold text-white no-underline"
             href="/free-audit"
             onClick={() => setMobileOpen(false)}
           >
