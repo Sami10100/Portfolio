@@ -236,6 +236,15 @@ const performanceCards = [
   { value: "−53%", label: "Bounce Rate Reduction" },
 ] as const;
 
+const heroPills = [
+  "AI Visibility",
+  "Technical SEO",
+  "Content Systems",
+  "Automation",
+  "Web Design",
+  "Growth Strategy",
+] as const;
+
 const processSteps = [
   {
     title: "Discover",
@@ -288,34 +297,118 @@ const values = [
 
 const offerBlocks = [
   {
+    category: "Search Growth & AI Visibility",
     title: "AEO / GEO / AIO — AI Visibility (Flagship)",
     text: "Our core specialization. Entity clarity, answer-first content, structured data, and LLM visibility tracking that help ChatGPT, AI Overviews, Gemini, and Perplexity read, rank, and cite your content.",
     href: "/services/search-growth-ai-visibility",
+    metric: "4 AI surfaces",
+    metricCaption: "ChatGPT, AI Overviews, Gemini and Perplexity, tracked as one visibility programme.",
+    groups: [
+      {
+        heading: "AEO / GEO / AIO",
+        items: ["Answer-first content", "Entity and brand signals", "Structured data and llms.txt"],
+      },
+      {
+        heading: "Visibility measurement",
+        items: ["LLM visibility tracking", "Citation and mention checks", "Search Console reporting"],
+      },
+    ],
+    chips: ["Profound", "Writesonic GEO", "Ahrefs Brand Radar"],
   },
   {
+    category: "Search Growth & AI Visibility",
     title: "Technical SEO & Site Health",
     text: "Crawl, index, metadata, canonical, sitemap, and performance fixes that give every other service a clean foundation.",
     href: "/services/search-growth-ai-visibility",
+    metric: "Full-site audit",
+    metricCaption: "Every crawl, index and performance issue found, ranked and fixed in priority order.",
+    groups: [
+      {
+        heading: "Crawl and index",
+        items: ["Crawl budget and indexation", "Canonicals and sitemaps", "Internal linking structure"],
+      },
+      {
+        heading: "Performance",
+        items: ["Core Web Vitals fixes", "Metadata and headings", "Schema and structured data"],
+      },
+    ],
+    chips: ["Screaming Frog", "Search Console", "GA4"],
   },
   {
+    category: "Search Growth & AI Visibility",
     title: "Content Systems & Topical Authority",
     text: "Intent-mapped service pages, guides, and resources planned as one system instead of disconnected posts.",
     href: "/services/search-growth-ai-visibility",
+    metric: "1 topical map",
+    metricCaption: "Every page and guide planned against search intent, not published at random.",
+    groups: [
+      {
+        heading: "Planning",
+        items: ["Intent mapping", "Topical maps and briefs", "Content gap analysis"],
+      },
+      {
+        heading: "Production",
+        items: ["Service pages and guides", "Resource libraries", "Internal linking passes"],
+      },
+    ],
+    chips: ["Surfer SEO", "Clearscope", "SXO Master"],
   },
   {
+    category: "AI Automation & Integrations",
     title: "AI Automation & Workflow Integrations",
     text: "Lead capture, CRM updates, follow-up, and reporting connected into documented workflows with human review points.",
     href: "/services/ai-automation-integrations",
+    metric: "n8n workflows",
+    metricCaption: "Documented automations with owners, error handling and human review where it matters.",
+    groups: [
+      {
+        heading: "Lead flow",
+        items: ["Lead capture and routing", "Qualification steps", "CRM updates"],
+      },
+      {
+        heading: "Follow-up and reporting",
+        items: ["Notifications and follow-up", "Scheduled reports", "Human review points"],
+      },
+    ],
+    chips: ["n8n", "CRM sync", "Looker Studio"],
   },
   {
+    category: "Web Design & Development",
     title: "Conversion-Focused Web Design & Development",
     text: "Fast, accessible websites built around the path from first visit to enquiry, with SEO and tracking set up at launch.",
     href: "/services/web-design-development",
+    metric: "Built to convert",
+    metricCaption: "WordPress, WooCommerce, Shopify and custom builds, designed around the enquiry path.",
+    groups: [
+      {
+        heading: "Build",
+        items: ["New websites from scratch", "Full redesigns", "WooCommerce and Shopify"],
+      },
+      {
+        heading: "Launch",
+        items: ["Speed and accessibility", "SEO set up at launch", "Tracking and analytics wired in"],
+      },
+    ],
+    chips: ["WordPress", "Shopify", "Elementor"],
   },
   {
+    category: "Conversion & Growth Strategy",
     title: "Conversion Audits & Growth Roadmaps",
     text: "Audits of visibility, messaging, journeys, and tracking that end in a prioritised 90-day roadmap.",
     href: "/services/conversion-growth-strategy",
+    metric: "90-day roadmap",
+    metricCaption: "Priorities ranked by impact, effort and risk, with the evidence attached to each one.",
+    groups: [
+      {
+        heading: "Audit",
+        items: ["Visibility and messaging", "Journeys and conversion paths", "Tracking and data quality"],
+      },
+      {
+        heading: "Output",
+        items: ["Prioritised 90-day roadmap", "Written gap report", "Decision-ready next steps"],
+      },
+    ],
+    chips: ["Free audit call", "GA4", "Looker Studio"],
   },
 ] as const;
 
@@ -405,232 +498,321 @@ export default function Home() {
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
       <Header />
       <main>
-        <section className="px-7 pb-16 pt-20">
-          <div className="sb-container grid items-center gap-10 lg:grid-cols-[1.05fr_.95fr]">
-            <div className="home-hero-copy">
-              <span className="eyebrow text-[#B45309]">✦ Flagship: AEO · GEO · AIO — AI Search Optimization</span>
-              <h1 id="homepage-heading" className="font-display mt-5 text-[clamp(38px,5.6vw,62px)] font-extrabold leading-[1.05] tracking-[-.03em]">
-                Get your content found, ranked, and cited inside ChatGPT and AI answers<span className="text-[#1E3FE0]">.</span>
-              </h1>
-              <p className="mt-6 max-w-[560px] text-[16.5px] leading-8 text-[var(--lmuted)]">
-                That is our flagship specialization: AI search optimization (AEO, GEO, AIO) that helps search engines
-                and AI answer engines read, rank, and cite your content. Around it we run technical SEO, automation,
-                and conversion-focused websites as one system, and we attach evidence to every claim we publish.
-              </p>
-              <div className="mt-9 flex flex-wrap gap-3">
-                <a className="btn-cyan" href={siteConfig.calendlyUrl} target="_blank" rel="noopener noreferrer">
-                  Book a Free Strategy Call →
-                </a>
-                <Link
-                  className="rounded-[12px] border border-[var(--lborder)] px-[18px] py-[11px] text-[14px] font-semibold text-[var(--ltext)] no-underline"
-                  href="/free-audit"
-                >
-                  Get a Free Audit
-                </Link>
+        {/* HERO — full-bleed dark visual hero, stats integrated at its base (sample composition) */}
+        <section className="bg-[#060D24] px-7 pb-14 pt-16 text-white lg:pt-20">
+          <div className="sb-container">
+            <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_.92fr]">
+              <div className="home-hero-copy">
+                <span className="home-eyebrow home-eyebrow-dark">Flagship: AEO · GEO · AIO — AI Search Optimization</span>
+                <h1 id="homepage-heading" className="font-display mt-6 text-[clamp(42px,6.2vw,76px)] font-extrabold leading-[1.02] tracking-[-.03em]">
+                  Get your content found, ranked, and cited inside ChatGPT and AI answers<span className="text-[#7D97FF]">.</span>
+                </h1>
+                <p className="mt-6 max-w-[580px] text-[17px] leading-8 text-[#B9C4E4]">
+                  That is our flagship specialization: AI search optimization (AEO, GEO, AIO) that helps search engines
+                  and AI answer engines read, rank, and cite your content. Around it we run technical SEO, automation,
+                  and conversion-focused websites as one system, and we attach evidence to every claim we publish.
+                </p>
+                <div className="mt-9 flex flex-wrap gap-3">
+                  <a className="btn-cyan" href={siteConfig.calendlyUrl} target="_blank" rel="noopener noreferrer">
+                    Book a Free Strategy Call →
+                  </a>
+                  <Link
+                    className="rounded-full border border-[rgba(255,255,255,.28)] px-[22px] py-[13px] text-[14px] font-semibold text-white no-underline"
+                    href="/free-audit"
+                  >
+                    Get a Free Audit
+                  </Link>
+                </div>
+                <p className="mt-5 text-[13px] text-[#8FA3D9]">
+                  Every engagement starts with a free audit call. No generic packages, no guaranteed rankings.
+                </p>
+                <div className="mt-8 flex flex-wrap gap-2">
+                  {heroPills.map((pill) => (
+                    <span key={pill} className="rounded-full border border-[rgba(255,255,255,.16)] bg-[rgba(255,255,255,.06)] px-[13px] py-[6px] text-[12.5px] font-semibold text-[#DCE4FF]">
+                      {pill}
+                    </span>
+                  ))}
+                </div>
+                <ul className="mt-9 flex flex-wrap gap-x-7 gap-y-2 border-t border-[rgba(255,255,255,.14)] pt-6 text-[13px] font-medium text-[#DCE4FF]">
+                  <li>Serving clients in the USA, UK &amp; Canada</li>
+                  <li>Evidence attached to every published claim</li>
+                  <li>Written updates on a schedule</li>
+                  <li>No guaranteed rankings, ever</li>
+                </ul>
               </div>
-              <p className="mt-5 text-[13px] text-[var(--lmuted)]">
-                Every engagement starts with a free audit call. No generic packages, no guaranteed rankings.
-              </p>
-              <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--lborder)] pt-5 text-[13px] font-medium">
-                <li>Serving clients in the USA, UK &amp; Canada</li>
-                <li>Evidence attached to every published claim</li>
-                <li>Written updates on a schedule</li>
-                <li>No guaranteed rankings, ever</li>
-              </ul>
+              <div className="relative overflow-hidden rounded-[28px] border border-[rgba(255,255,255,.14)]">
+                <Image
+                  src="/assets/services/hero-growth-system.webp"
+                  alt="SearchForge Media growth system connecting search, AI, automation, and web"
+                  width={1188}
+                  height={1188}
+                  sizes="(max-width: 1000px) 92vw, 46vw"
+                  className="h-full w-full object-cover"
+                  priority
+                />
+              </div>
             </div>
-            <div className="overflow-hidden rounded-[24px] border border-[var(--lborder)] shadow-[var(--lshadow)]">
-              <Image
-                src="/assets/services/hero-growth-system.webp"
-                alt="SearchForge Media growth system connecting search, AI, automation, and web"
-                width={1188}
-                height={1188}
-                sizes="(max-width: 1000px) 92vw, 46vw"
-                className="h-auto w-full"
-                priority
-              />
-            </div>
-          </div>
-          <div className="sb-container mt-14">
-            <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+
+            <div className="mt-14 grid gap-8 border-t border-[rgba(255,255,255,.14)] pt-9 md:grid-cols-2 xl:grid-cols-4">
               {growthStats.map((stat) => (
-                <article key={stat.label} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-6 shadow-[var(--lshadow)]">
-                  <strong className="font-display block text-[34px] font-extrabold">{stat.value}</strong>
-                  <span className="mt-1 block text-[14px] font-semibold">{stat.label}</span>
-                  <span className="mt-1 block text-[12.5px] text-[var(--lmuted)]">{stat.note}</span>
-                </article>
-              ))}
-            </div>
-            <div className="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-              {performanceCards.map((card) => (
-                <article key={card.label} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-6">
-                  <strong className="font-display block text-[26px] font-extrabold text-[#1E3FE0]">{card.value}</strong>
-                  <span className="mt-1 block text-[13.5px] font-medium text-[var(--lmuted)]">{card.label}</span>
-                </article>
+                <div key={stat.label}>
+                  <strong className="font-display block text-[38px] font-extrabold leading-none">{stat.value}</strong>
+                  <span className="mt-2 block text-[14px] font-semibold">{stat.label}</span>
+                  <span className="mt-1 block text-[12.5px] text-[#8FA3D9]">{stat.note}</span>
+                </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-16">
+        {/* Performance strip — figures unchanged, boxed cards removed */}
+        <section className="px-7 py-10">
+          <div className="sb-container grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {performanceCards.map((card) => (
+              <div key={card.label} className="border-l-2 border-[#1E3FE0] pl-5">
+                <strong className="font-display block text-[28px] font-extrabold text-[#1E3FE0]">{card.value}</strong>
+                <span className="mt-1 block text-[13.5px] font-medium text-[var(--lmuted)]">{card.label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* STATEMENT — oversized type, italic accent, no box */}
+        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <p className="font-display max-w-[940px] text-[clamp(24px,3.4vw,36px)] font-bold leading-[1.3]">
+            <p className="font-display max-w-[1020px] text-[clamp(26px,3.9vw,44px)] font-bold leading-[1.28] tracking-[-.015em]">
               Buyers now ask ChatGPT, AI Overviews, and Perplexity before they ever visit a website. Our flagship
-              work makes sure your content is the answer they get. Around it, the same discipline applies: start
-              with the problem, put the evidence on the table, document the work, and report what changed, including
-              the parts that did not work.
+              work makes sure <em className="text-[#1E3FE0]">your content is the answer they get.</em> Around it, the
+              same discipline applies: start with the problem, put the evidence on the table, document the work, and
+              report what changed, including the parts that did not work.
             </p>
           </div>
         </section>
 
-        <section className="px-7 py-20">
+        {/* PROCESS — staggered ("wandering") cards with ghost numbers */}
+        <section className="px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ Our Process</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
+            <span className="home-eyebrow">Our Process</span>
+            <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold tracking-[-.02em]">
               Four steps, each with a deliverable<span className="text-[#1E3FE0]">.</span>
             </h2>
-            <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            <p className="mt-4 max-w-[640px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+              A four-step framework that takes you from the first audit call to a search and AI visibility system
+              that compounds. Nothing bolted on, nothing left undocumented.
+            </p>
+            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
               {processSteps.map((step, index) => (
-                <article key={step.title} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-7 shadow-[var(--lshadow)]">
-                  <span className="font-display text-[34px] font-extrabold text-[#1E3FE0]">{String(index + 1).padStart(2, "0")}</span>
-                  <h3 className="font-display mt-3 text-[19px] font-bold">{step.title}</h3>
-                  <p className="mt-2 text-[14px] leading-7 text-[var(--lmuted)]">{step.text}</p>
-                  <p className="mt-3 text-[13.5px] font-medium leading-6">You receive: {step.receives}</p>
+                <article
+                  key={step.title}
+                  className={`relative overflow-hidden rounded-[24px] border border-[var(--lborder)] bg-[var(--lcard)] p-8 shadow-[var(--lshadow)] ${index % 2 === 1 ? "xl:translate-y-10" : ""}`}
+                >
+                  <span aria-hidden="true" className="font-display pointer-events-none absolute -right-2 -top-4 select-none text-[92px] font-extrabold leading-none text-[rgba(30,63,224,.08)]">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-display relative text-[15px] font-extrabold tracking-[.14em] text-[#1E3FE0]">{String(index + 1).padStart(2, "0")}</span>
+                  <h3 className="font-display relative mt-3 text-[21px] font-bold">{step.title}</h3>
+                  <p className="relative mt-2 text-[14px] leading-7 text-[var(--lmuted)]">{step.text}</p>
+                  <p className="relative mt-4 border-t border-[var(--lborder)] pt-4 text-[13.5px] font-medium leading-6">
+                    <span className="font-bold text-[#1E3FE0]">You receive:</span> {step.receives}
+                  </p>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
-          <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ Our Values</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Working rules, not wall decoration<span className="text-[#1E3FE0]">.</span>
-            </h2>
-            <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {values.map((value) => (
-                <article key={value.title} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-7">
-                  <h3 className="font-display text-[18px] font-bold">{value.title}</h3>
-                  <p className="mt-2 text-[14px] leading-7 text-[var(--lmuted)]">{value.text}</p>
-                </article>
-              ))}
+        {/* VALUES — heading column + editorial stacked rows */}
+        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-24 lg:py-28">
+          <div className="sb-container grid gap-12 lg:grid-cols-[.85fr_1.15fr]">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <span className="home-eyebrow">Our Values</span>
+              <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold leading-[1.08] tracking-[-.02em]">
+                Working rules, not wall decoration<span className="text-[#1E3FE0]">.</span>
+              </h2>
+              <p className="mt-5 max-w-[440px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+                The rules that govern every engagement, on every account, whether the news is good or not. They are
+                how the work stays honest when the numbers are slow and how it stays useful when they are not.
+              </p>
             </div>
-          </div>
-        </section>
-
-        <section className="px-7 py-20">
-          <div className="sb-container grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
             <div>
-              <span className="eyebrow text-[#B45309]">✦ How Working With Us Feels</span>
-              <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,44px)] font-extrabold leading-[1.12] tracking-[-.02em]">
+              {values.map((value, index) => (
+                <article key={value.title} className="grid gap-2 border-t border-[var(--lborder)] py-7 first:border-t-0 first:pt-0 sm:grid-cols-[64px_1fr]">
+                  <span className="font-display text-[15px] font-extrabold tracking-[.14em] text-[#1E3FE0]">{String(index + 1).padStart(2, "0")}</span>
+                  <div>
+                    <h3 className="font-display text-[20px] font-bold">{value.title}</h3>
+                    <p className="mt-1.5 max-w-[560px] text-[14.5px] leading-7 text-[var(--lmuted)]">{value.text}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ACCOUNT MANAGER — one giant statement heading, then three plain columns */}
+        <section className="px-7 py-24 lg:py-28">
+          <div className="sb-container">
+            <div className="mx-auto max-w-[920px] text-center">
+              <span className="home-eyebrow">How Working With Us Feels</span>
+              <h2 className="font-display mt-5 text-[clamp(34px,5.2vw,58px)] font-extrabold leading-[1.08] tracking-[-.02em]">
                 One point of contact. The whole system behind them<span className="text-[#1E3FE0]">.</span>
               </h2>
-              <p className="mt-5 max-w-[540px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+              <p className="mx-auto mt-6 max-w-[700px] text-[16px] leading-8 text-[var(--lmuted)]">
                 You are not handed between departments. One point of contact knows your account, your roadmap, and
                 your numbers, and brings in the search, automation, and web work as one plan. Updates arrive on a
                 schedule, in writing, with the evidence attached.
               </p>
             </div>
-            <div className="grid gap-4">
+            <div className="mx-auto mt-14 grid max-w-[1080px] gap-10 md:grid-cols-3">
               {[
                 ["A named roadmap", "Priorities ranked by impact and evidence, reviewed with you on a schedule."],
                 ["Written updates", "What changed, why, and what we checked afterwards. Nothing important lives only in a call."],
                 ["Direct answers", "If we are not the right fit, or a tactic will not work, we say so plainly and early."],
               ].map(([title, text]) => (
-                <article key={title} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-6 shadow-[var(--lshadow)]">
-                  <h3 className="font-display text-[17px] font-bold">{title}</h3>
-                  <p className="mt-1.5 text-[14px] leading-7 text-[var(--lmuted)]">{text}</p>
+                <article key={title} className="border-t-[3px] border-[#1E3FE0] pt-6">
+                  <h3 className="font-display text-[19px] font-bold">{title}</h3>
+                  <p className="mt-2 text-[14.5px] leading-7 text-[var(--lmuted)]">{text}</p>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
+        {/* WHAT WE OFFER — full-width editorial rows like the sample */}
+        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ What We Offer</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Six offers, four services, one system<span className="text-[#1E3FE0]">.</span>
-            </h2>
-            <div className="mt-10 grid gap-4 md:grid-cols-2">
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <div>
+                <span className="home-eyebrow">What We Offer</span>
+                <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold tracking-[-.02em]">
+                  Six offers, four services, one system<span className="text-[#1E3FE0]">.</span>
+                </h2>
+              </div>
+              <Link className="text-[14.5px] font-semibold text-[#1E3FE0] no-underline" href="/services">
+                See all services →
+              </Link>
+            </div>
+
+            <div className="mt-6">
               {offerBlocks.map((block, index) => (
-                <article key={block.title} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-7">
-                  <span className="font-display text-[15px] font-extrabold text-[#1E3FE0]">{String(index + 1).padStart(2, "0")}</span>
-                  <h3 className="font-display mt-2 text-[20px] font-bold">{block.title}</h3>
-                  <p className="mt-2 text-[14.5px] leading-7 text-[var(--lmuted)]">{block.text}</p>
-                  <Link className="mt-4 inline-block text-[14px] font-semibold text-[#1E3FE0] no-underline" href={block.href}>
-                    See the service →
-                  </Link>
+                <article key={block.title} className="grid gap-8 border-t border-[var(--lborder)] py-12 lg:grid-cols-[120px_1fr_360px]">
+                  <span aria-hidden="true" className="font-display text-[64px] font-extrabold leading-none text-[rgba(30,63,224,.16)]">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <p className="text-[11.5px] font-bold uppercase tracking-[.16em] text-[#B45309]">{block.category}</p>
+                    <h3 className="font-display mt-2 text-[clamp(24px,3vw,32px)] font-extrabold leading-[1.15] tracking-[-.015em]">{block.title}</h3>
+                    <p className="mt-3 max-w-[560px] text-[15px] leading-8 text-[var(--lmuted)]">{block.text}</p>
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      {block.chips.map((chip) => (
+                        <span key={chip} className="home-chip">{chip}</span>
+                      ))}
+                    </div>
+                    <Link className="mt-6 inline-block text-[14.5px] font-semibold text-[#1E3FE0] no-underline" href={block.href}>
+                      Full service page →
+                    </Link>
+                  </div>
+                  <div>
+                    <p className="font-display text-[30px] font-extrabold leading-[1.1] tracking-[-.01em]">{block.metric}</p>
+                    <p className="mt-2 text-[13.5px] leading-6 text-[var(--lmuted)]">{block.metricCaption}</p>
+                    <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+                      {block.groups.map((group) => (
+                        <div key={group.heading}>
+                          <h4 className="font-display text-[14px] font-bold">{group.heading}</h4>
+                          <ul className="mt-2.5 grid gap-1.5 text-[13.5px] leading-6 text-[var(--lmuted)]">
+                            {group.items.map((item) => (
+                              <li key={item} className="flex gap-2">
+                                <span aria-hidden="true" className="text-[#1E3FE0]">–</span>
+                                <span>{item}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="px-7 py-20">
+        {/* CASE STUDIES — photo-forward cards with tag chips, figures unchanged */}
+        <section className="px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ Case Studies</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
+            <span className="home-eyebrow">Case Studies</span>
+            <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold tracking-[-.02em]">
               Documented work, with the evidence attached<span className="text-[#1E3FE0]">.</span>
             </h2>
-            <div className="mt-10 grid gap-4 lg:grid-cols-2">
+            <div className="mt-12 grid gap-6 lg:grid-cols-2">
               {caseStudies.map((study) => (
-                <article key={study.slug} className="overflow-hidden rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] shadow-[var(--lshadow)]">
+                <article key={study.slug} className="overflow-hidden rounded-[24px] border border-[var(--lborder)] bg-[var(--lcard)] shadow-[var(--lshadow)]">
                   <Image src={study.evidence[0].src} alt={study.evidence[0].alt} width={study.evidence[0].width} height={study.evidence[0].height} sizes="(max-width: 900px) 92vw, 46vw" className="h-auto w-full" />
-                  <div className="p-7">
+                  <div className="p-8">
                     <p className="text-[12px] font-bold uppercase tracking-wide text-[#1E3FE0]">{study.serviceLine}</p>
-                    <h3 className="font-display mt-2 text-[22px] font-bold">{study.headline}</h3>
-                    <div className="mt-5 grid grid-cols-2 gap-4">
+                    <h3 className="font-display mt-2 text-[24px] font-bold leading-snug">{study.headline}</h3>
+                    <div className="mt-6 grid grid-cols-2 gap-5">
                       {study.metrics.slice(0, 4).map((metric) => (
                         <div key={metric.label}>
-                          <strong className="font-display block text-[24px] font-extrabold">{metric.value}</strong>
+                          <strong className="font-display block text-[26px] font-extrabold">{metric.value}</strong>
                           <span className="text-[12.5px] text-[var(--lmuted)]">
                             {metric.label} · {metric.context}
                           </span>
                         </div>
                       ))}
                     </div>
-                    <p className="mt-4 text-[13px] text-[var(--lmuted)]">{study.period}</p>
-                    <Link className="mt-4 inline-block text-[14px] font-semibold text-[#1E3FE0] no-underline" href={`/case-studies/${study.slug}`}>
+                    <p className="mt-5 text-[13px] text-[var(--lmuted)]">{study.period}</p>
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      {study.serviceLine.split(",").map((tag) => (
+                        <span key={tag} className="home-chip">{tag.trim()}</span>
+                      ))}
+                    </div>
+                    <Link className="mt-6 inline-block text-[14.5px] font-semibold text-[#1E3FE0] no-underline" href={`/case-studies/${study.slug}`}>
                       Read the {study.name} case study →
                     </Link>
                   </div>
                 </article>
               ))}
             </div>
+          </div>
+        </section>
 
-            <div className="mt-10 rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-7">
-              <h3 className="font-display text-[19px] font-bold">The evidence behind these pages</h3>
-              <p className="mt-2 max-w-[720px] text-[14px] leading-7 text-[var(--lmuted)]">
-                We do not publish a reviews wall we cannot verify. Instead, here is the documented evidence, with its
-                source and window. The full screenshots sit inside each case study.
-              </p>
-              <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-                {evidenceTiles.map((tile) => (
-                  <div key={tile.label} className="rounded-[16px] border border-[var(--lborder)] bg-[var(--lsurface)] p-5">
-                    <strong className="font-display block text-[26px] font-extrabold">{tile.value}</strong>
-                    <span className="mt-1 block text-[13.5px] font-semibold">{tile.label}</span>
-                    <span className="mt-1 block text-[12.5px] leading-6 text-[var(--lmuted)]">{tile.note}</span>
-                  </div>
-                ))}
-              </div>
+        {/* EVIDENCE WALL — own full section, wall treatment (evidence, not reviews) */}
+        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-24 lg:py-28">
+          <div className="sb-container">
+            <span className="home-eyebrow">The Evidence</span>
+            <h2 className="font-display mt-5 max-w-[820px] text-[clamp(32px,4.6vw,50px)] font-extrabold leading-[1.1] tracking-[-.02em]">
+              Proof on the page, not promises<span className="text-[#1E3FE0]">.</span>
+            </h2>
+            <p className="mt-5 max-w-[760px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+              We do not publish a reviews wall we cannot verify. Instead, here is the documented evidence, with its
+              source and window. The full screenshots sit inside each case study.
+            </p>
+            <div className="mt-12 grid gap-5 md:grid-cols-2">
+              {evidenceTiles.map((tile) => (
+                <article key={tile.label} className="rounded-[24px] border border-[var(--lborder)] bg-[var(--lsurface)] p-8">
+                  <strong className="font-display block text-[clamp(36px,4.4vw,52px)] font-extrabold leading-none tracking-[-.02em]">{tile.value}</strong>
+                  <span className="mt-3 block text-[16px] font-bold">{tile.label}</span>
+                  <span className="mt-1.5 block max-w-[480px] text-[13.5px] leading-6 text-[var(--lmuted)]">{tile.note}</span>
+                </article>
+              ))}
             </div>
           </div>
         </section>
 
-        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
+        {/* EXPERIENCE — tint background, tiles unchanged */}
+        <section className="bg-[rgba(30,63,224,.045)] px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ The Experience Behind the Work</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
+            <span className="home-eyebrow">The Experience Behind the Work</span>
+            <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold tracking-[-.02em]">
               Multi-brand programs, run every month<span className="text-[#1E3FE0]">.</span>
             </h2>
-            <p className="mt-4 max-w-[760px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+            <p className="mt-5 max-w-[760px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               SearchForge Media's operators run SEO, AEO, and GEO programs across many live client sites, with a
               monthly rhythm of new pages, blogs, and technical SEO work. The sectors covered include healthcare,
               law firms, home services, real estate, insurance, e-commerce, B2B, and technology. Across those
               programs, our work has produced:
             </p>
-            <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
               {[
                 ["35%+", "Organic growth across client sites"],
                 ["50+", "Keywords ranked in top-10 positions"],
@@ -640,14 +822,14 @@ export default function Home() {
                 ["100/100", "PageSpeed score on a client site, with a 3/3 LLM optimization score"],
                 ["400+", "Professionals trained in search and AI visibility"],
               ].map(([value, label]) => (
-                <article key={label} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-6">
-                  <strong className="font-display block text-[28px] font-extrabold">{value}</strong>
-                  <span className="mt-1 block text-[13.5px] leading-6 text-[var(--lmuted)]">{label}</span>
+                <article key={label} className="rounded-[24px] border border-[var(--lborder)] bg-[var(--lcard)] p-7">
+                  <strong className="font-display block text-[30px] font-extrabold">{value}</strong>
+                  <span className="mt-1.5 block text-[13.5px] leading-6 text-[var(--lmuted)]">{label}</span>
                 </article>
               ))}
-              <article className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-6">
+              <article className="rounded-[24px] border border-[var(--lborder)] bg-[var(--lcard)] p-7">
                 <strong className="font-display block text-[17px] font-extrabold leading-snug">Measured with the tools the industry trusts</strong>
-                <span className="mt-1 block text-[13.5px] leading-6 text-[var(--lmuted)]">
+                <span className="mt-1.5 block text-[13.5px] leading-6 text-[var(--lmuted)]">
                   Semrush, Ahrefs, Search Console, GA4, Screaming Frog, Looker Studio, Surfer, Clearscope, Profound,
                   Writesonic GEO, and Ahrefs Brand Radar.
                 </span>
@@ -657,17 +839,17 @@ export default function Home() {
         </section>
 
         {PRICING_SECTION_ENABLED ? (
-        <section className="px-7 py-20">
+        <section className="px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ Pricing</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
+            <span className="home-eyebrow">Pricing</span>
+            <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold tracking-[-.02em]">
               Monthly engagements, scoped on the audit call<span className="text-[#1E3FE0]">.</span>
             </h2>
-            <p className="mt-4 max-w-[680px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+            <p className="mt-5 max-w-[680px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               Every engagement starts with a free audit call. We scope the work to the problem in front of us, then
               set the monthly figure. No generic package with services your business does not need.
             </p>
-            <div className="mt-10 grid gap-4 lg:grid-cols-3">
+            <div className="mt-12 grid gap-5 lg:grid-cols-3">
               {pricingTiers.map((tier) => (
                 <article
                   key={tier.name}
@@ -702,47 +884,54 @@ export default function Home() {
         </section>
         ) : null}
 
-        <section id="faq" className="px-7 py-20">
+        {/* FAQ — single-column accordion rows with hairline dividers */}
+        <section id="faq" className="border-t border-[var(--lborder)] px-7 py-24 lg:py-28">
           <div className="sb-container">
-            <span className="eyebrow text-[#B45309]">✦ FAQ</span>
-            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
-              Straight answers<span className="text-[#1E3FE0]">.</span>
-            </h2>
-            <div className="mt-10 grid gap-4 lg:grid-cols-2">
-              {homepageFaqs.map(([question, answer]) => (
-                <details key={question} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lcard)] p-6">
-                  <summary className="font-display cursor-pointer text-[16.5px] font-bold">{question}</summary>
-                  <p className="mt-3 text-[14px] leading-7 text-[var(--lmuted)]">{answer}</p>
-                </details>
-              ))}
+            <div className="mx-auto max-w-[880px]">
+              <span className="home-eyebrow">FAQ</span>
+              <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,50px)] font-extrabold tracking-[-.02em]">
+                Straight answers<span className="text-[#1E3FE0]">.</span>
+              </h2>
+              <div className="mt-10">
+                {homepageFaqs.map(([question, answer]) => (
+                  <details key={question} className="group border-b border-[var(--lborder)]">
+                    <summary className="font-display flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-[18px] font-bold [&::-webkit-details-marker]:hidden">
+                      <span>{question}</span>
+                      <span aria-hidden="true" className="text-[22px] font-extrabold leading-none text-[#1E3FE0] transition-transform group-open:rotate-45">+</span>
+                    </summary>
+                    <p className="max-w-[760px] pb-7 text-[14.5px] leading-7 text-[var(--lmuted)]">{answer}</p>
+                  </details>
+                ))}
+              </div>
             </div>
           </div>
         </section>
 
-        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
+        {/* INSIGHTS */}
+        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-24 lg:py-28">
           <div className="sb-container">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <span className="eyebrow text-[#B45309]">✦ Insights</span>
-                <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,44px)] font-extrabold tracking-[-.02em]">
+                <span className="home-eyebrow">Insights</span>
+                <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,48px)] font-extrabold tracking-[-.02em]">
                   Latest from the blog<span className="text-[#1E3FE0]">.</span>
                 </h2>
               </div>
-              <Link className="text-[14px] font-semibold text-[#1E3FE0] no-underline" href="/resources/blog">
+              <Link className="text-[14.5px] font-semibold text-[#1E3FE0] no-underline" href="/resources/blog">
                 All articles →
               </Link>
             </div>
-            <div className="mt-10 grid gap-4 md:grid-cols-3">
+            <div className="mt-12 grid gap-6 md:grid-cols-3">
               {latestBlogPosts.map((post) => (
-                <article key={post.slug} className="overflow-hidden rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)]">
+                <article key={post.slug} className="overflow-hidden rounded-[24px] border border-[var(--lborder)] bg-[var(--lsurface)]">
                   <Image src={post.image} alt={post.imageAlt} width={1200} height={675} sizes="(max-width: 900px) 92vw, 30vw" className="h-auto w-full" />
-                  <div className="p-6">
+                  <div className="p-7">
                     <p className="text-[12px] font-bold uppercase tracking-wide text-[#1E3FE0]">
                       {post.category} · {post.readTime}
                     </p>
-                    <h3 className="font-display mt-2 text-[18px] font-bold leading-snug">{post.title}</h3>
+                    <h3 className="font-display mt-2 text-[19px] font-bold leading-snug">{post.title}</h3>
                     <p className="mt-2 text-[13.5px] leading-6 text-[var(--lmuted)]">{post.description}</p>
-                    <Link className="mt-4 inline-block text-[14px] font-semibold text-[#1E3FE0] no-underline" href={`/resources/blog/${post.slug}`}>
+                    <Link className="mt-4 inline-block text-[14.5px] font-semibold text-[#1E3FE0] no-underline" href={`/resources/blog/${post.slug}`}>
                       Read article →
                     </Link>
                   </div>
@@ -752,29 +941,31 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="px-7 py-20">
-          <div className="sb-container rounded-[28px] border border-[var(--lborder)] bg-[var(--lcard)] px-8 py-14 text-center shadow-[var(--lshadow)]">
-            <h2 className="font-display mx-auto max-w-[680px] text-[clamp(30px,4.5vw,44px)] font-extrabold tracking-[-.02em]">
-              Start with a free strategy call<span className="text-[#1E3FE0]">.</span>
+        {/* FINAL CTA — full-bleed dark closing statement */}
+        <section className="bg-[#060D24] px-7 py-24 text-white lg:py-32">
+          <div className="sb-container">
+            <span className="home-eyebrow home-eyebrow-dark">Start Here</span>
+            <h2 className="font-display mt-6 max-w-[820px] text-[clamp(36px,5.6vw,64px)] font-extrabold leading-[1.05] tracking-[-.025em]">
+              Start with a free strategy call<span className="text-[#7D97FF]">.</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-[620px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+            <p className="mt-6 max-w-[640px] text-[16px] leading-8 text-[#B9C4E4]">
               Tell us where growth feels unclear. We will look at the problem first, show you the evidence, and map
               the first practical move across search, AI visibility, automation, and your website. After the call,
               you receive a written gap report: what we found, what it means, and the first moves we recommend,
               whether you hire us or not.
             </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <div className="mt-10 flex flex-wrap gap-3">
               <a className="btn-cyan" href={siteConfig.calendlyUrl} target="_blank" rel="noopener noreferrer">
                 Book a Free Strategy Call →
               </a>
               <Link
-                className="rounded-[12px] border border-[var(--lborder)] px-[18px] py-[11px] text-[14px] font-semibold text-[var(--ltext)] no-underline"
+                className="rounded-full border border-[rgba(255,255,255,.28)] px-[22px] py-[13px] text-[14px] font-semibold text-white no-underline"
                 href="/free-audit"
               >
                 Get a Free Audit
               </Link>
             </div>
-            <p className="mt-5 text-[13px] text-[var(--lmuted)]">
+            <p className="mt-7 text-[13.5px] text-[#8FA3D9]">
               Prefer email? Write to {siteConfig.email} or call {siteConfig.phone}.
             </p>
           </div>

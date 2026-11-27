@@ -125,12 +125,45 @@ input:focus-visible {
   letter-spacing: -0.025em;
 }
 
+.home-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--lborder);
+  border-radius: 999px;
+  background: var(--lcard);
+  color: var(--leyebrow);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  padding: 7px 14px;
+  text-transform: uppercase;
+}
+
+.home-eyebrow-dark {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--lamber);
+}
+
+.home-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--lborder);
+  border-radius: 999px;
+  background: var(--lchip);
+  color: var(--ltext);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+}
+
 .btn-cyan {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  border-radius: 12px;
+  border-radius: 999px;
   background: #1E3FE0;
   color: #ffffff;
   font-size: 14px;
@@ -586,7 +619,7 @@ footer {
 .sb-services-btn-primary,
 .sb-detail-btn-primary {
   border-color: transparent !important;
-  border-radius: 12px !important;
+  border-radius: 999px !important;
   background: #1E3FE0 !important;
   color: #ffffff !important;
   box-shadow: 0 14px 34px -14px rgba(30, 63, 224, 0.45) !important;
