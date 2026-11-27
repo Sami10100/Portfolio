@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { author, blogPosts, getBlogPost, getBlogPostPrimaryImage } from "@/content/blog-posts";
 import { siteConfig } from "@/config/site";
 import "./article.css";
@@ -65,11 +66,9 @@ function articleSchema(post: BlogPost) {
       datePublished: post.published,
       dateModified: post.updated,
       author: {
-        "@type": "Person",
+        "@type": "Organization",
         name: author.name,
-        jobTitle: author.role,
-        image: `${siteConfig.siteUrl}${author.image}`,
-        url: author.sameAs[0].href,
+        url: siteConfig.siteUrl,
         sameAs: author.sameAs.map((item) => item.href),
       },
       reviewedBy: {
@@ -158,7 +157,7 @@ function ArticleCta({ variant }: { variant: "audit" | "strategy" }) {
         <Link className="sb-cta-primary" href={isAudit ? "/free-audit" : siteConfig.calendlyUrl} target={isAudit ? undefined : "_blank"} rel={isAudit ? undefined : "noopener noreferrer"}>
           {isAudit ? "Get Free Audit" : "Book Strategy Call"}
         </Link>
-        <Link className="sb-cta-secondary" href="/services/ai-search-optimization">
+        <Link className="sb-cta-secondary" href="/services/search-growth-ai-visibility">
           View AI Search Service
         </Link>
       </div>
@@ -210,7 +209,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
 
   return (
     <div className="sb-article-page">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main>
         <header className="sb-article-hero">
           <div className="sb-article-wrap">
@@ -360,7 +359,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
 
               <aside id="author" className="sb-author-box">
                 <div className="sb-author-photo">
-                  <Image src={author.image} alt={`${author.name}, SearchForge Media author`} width={220} height={220} sizes="110px" />
+                  <Image src={author.image} alt={`${author.name} logo`} width={220} height={220} sizes="110px" />
                 </div>
                 <div>
                   <p className="sb-author-label">Written and reviewed for SearchForge Media</p>
@@ -380,7 +379,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
           </div>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       {schemas.map((schema, index) => (
         <script
           key={index}

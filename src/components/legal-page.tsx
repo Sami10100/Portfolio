@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 
 export type LegalSection = {
@@ -18,7 +19,7 @@ type LegalPageProps = {
 export function LegalPage({ eyebrow, title, introduction, sections }: LegalPageProps) {
   return (
     <div className="legal-page">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main>
         <header className="legal-hero">
           <div className="legal-wrap">
@@ -86,7 +87,7 @@ export function LegalPage({ eyebrow, title, introduction, sections }: LegalPageP
           </div>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
     </div>
   );
 }

@@ -12,21 +12,28 @@ export function Logo({
   className = "",
   markClassName = "",
   showText = true,
+  textClassName = "",
 }: LogoProps) {
-  const src = showText ? "/assets/sitesbrand-wordmark-transparent.webp" : "/assets/sitesbrand-icon-transparent.webp";
-  const width = showText ? 181 : 44;
-  const height = showText ? 48 : 54;
-
   return (
-    <span className={`inline-flex items-center text-inherit ${className}`}>
+    <span className={`inline-flex items-center gap-[10px] text-inherit ${className}`}>
       <Image
-        src={src}
-        alt="SearchForge Media"
-        width={width}
-        height={height}
+        src="/assets/sitesbrand-icon-transparent.webp"
+        alt=""
+        width={44}
+        height={54}
         preload
-        className={`block h-auto shrink-0 object-contain ${showText ? "w-[181px]" : "w-11"} ${markClassName}`}
+        className={`block h-auto w-9 shrink-0 object-contain ${markClassName}`}
       />
+      {showText ? (
+        <span
+          className={`font-display text-[19px] font-bold leading-none tracking-[-0.01em] ${textClassName}`}
+          aria-label="SearchForge Media"
+        >
+          SearchForge Media
+        </span>
+      ) : (
+        <span className="sr-only">SearchForge Media</span>
+      )}
     </span>
   );
 }

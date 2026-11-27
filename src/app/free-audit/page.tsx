@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import AuditForm from "@/components/AuditForm";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 import "./free-audit.css";
 
@@ -57,7 +58,7 @@ export default function FreeAuditPage() {
       name: "The GEO Accountability Checklist",
       description:
         "A buyer's guide for checking whether an agency's AI search, GEO, and answer-engine claims are measurable, verifiable, and tied to business outcomes.",
-      author: { "@type": "Person", name: "Hassam Shabbir" },
+      author: { "@type": "Organization", name: "SearchForge Media" },
       publisher: { "@id": `${siteConfig.siteUrl}/#organization` },
       inLanguage: "en",
       numberOfPages: 22,
@@ -96,9 +97,9 @@ export default function FreeAuditPage() {
 
   return (
     <>
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <AuditForm />
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       {schemas.map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       ))}

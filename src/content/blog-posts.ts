@@ -251,7 +251,7 @@ export const blogPosts: BlogPost[] = [
                   "An integrated strategy does not require unnecessary complexity. It requires a clear operating rhythm.",
                   "Start with audience and market research. Identify who you want to reach, what problems they care about, what alternatives they consider, and what language they use. Search data, customer interviews, sales notes, analytics, and competitor research should all contribute.",
                   "Next, map topics to the buyer journey. Not every keyword should become a blog post. Some belong on service pages, some belong in comparison content, some belong in FAQs, and some may be better suited for paid testing before organic investment.",
-                  "Then build campaigns around themes instead of isolated assets. For example, a theme like “[AI search optimization](/services/ai-search-optimization)” could include a core service page, supporting educational articles, LinkedIn posts, email sequences, a webinar, retargeting ads, and sales talking points.",
+                  "Then build campaigns around themes instead of isolated assets. For example, a theme like “[AI search optimization](/services/search-growth-ai-visibility)” could include a core service page, supporting educational articles, LinkedIn posts, email sequences, a webinar, retargeting ads, and sales talking points.",
                   "After launch, measure the full journey. Rankings and traffic matter, but they are not enough. You also need to know whether visitors engage, return, convert, and eventually become qualified opportunities.",
                   "Finally, feed learning back into the roadmap. The best SEO and digital marketing systems improve every cycle because they capture what worked, what failed, and what changed in the market."
               ]
@@ -328,7 +328,7 @@ export const blogPosts: BlogPost[] = [
               "body": [
                   "SEO performs best when it is connected to the rest of your marketing. Digital marketing performs best when it is guided by real search intent and buyer behavior.",
                   "If your current strategy feels fragmented, with one team focused on rankings, another on ads, another on design, and another on sales, the opportunity is to bring the system together.",
-                  "SearchForge Media helps ambitious brands connect [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), web development, and [conversion-focused design](/services/ui-ux-design) into strategy-led growth systems. If you want to uncover the gaps in your current funnel, start with a [free audit](/free-audit) and identify where SEO and digital marketing can work harder together."
+                  "SearchForge Media helps ambitious brands connect [SEO](/services/search-growth-ai-visibility), [AI search optimization](/services/search-growth-ai-visibility), [automation](/services/ai-automation-integrations), web development, and [conversion-focused design](/services/web-design-development) into strategy-led growth systems. If you want to uncover the gaps in your current funnel, start with a [free audit](/free-audit) and identify where SEO and digital marketing can work harder together."
               ]
           }
       ],
@@ -528,7 +528,7 @@ export const blogPosts: BlogPost[] = [
                   "Traffic is only valuable if the page gives visitors a clear next step. This is why modern SEO services should overlap with conversion strategy, UX, copywriting, and web development.",
                   "A visitor who lands on a page should quickly understand where they are, why the page is relevant, what problem is being solved, and what action to take next. If the page is vague, cluttered, slow, or disconnected from the search intent, the business may pay for SEO activity without capturing the full value of organic demand.",
                   "Conversion-focused SEO looks at page structure, messaging, trust signals, calls to action, forms, internal links, and offer alignment. A service page targeting high-intent searches might need proof points, clear positioning, client outcomes, a concise process, and a frictionless way to book a call. An educational article might need internal paths to related service pages, downloadable resources, newsletter capture, or contextual invitations to speak with an expert.",
-                  "This is one reason SearchForge Media approaches growth through [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), [design](/services/ui-ux-design), and development rather than treating SEO as an isolated task. When organic visibility connects to a persuasive website and clear follow-up systems, SEO has a better chance of turning into revenue."
+                  "This is one reason SearchForge Media approaches growth through [SEO](/services/search-growth-ai-visibility), [AI search optimization](/services/search-growth-ai-visibility), [automation](/services/ai-automation-integrations), [design](/services/web-design-development), and development rather than treating SEO as an isolated task. When organic visibility connects to a persuasive website and clear follow-up systems, SEO has a better chance of turning into revenue."
               ]
           },
           {
@@ -616,7 +616,7 @@ export const blogPosts: BlogPost[] = [
               "heading": "Turn organic search into a revenue system",
               "body": [
                   "Search engine optimization services drive revenue when they are built around buyer intent, technical performance, persuasive content, conversion-focused design, and clear measurement.",
-                  "If your organic strategy is producing traffic but not enough pipeline, it may be time to look beyond rankings and audit the full journey. SearchForge Media helps ambitious brands connect [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), [design](/services/ui-ux-design), and development into strategy-led growth systems. Start with a [free audit](/free-audit) to identify where organic search can create more measurable revenue for your business."
+                  "If your organic strategy is producing traffic but not enough pipeline, it may be time to look beyond rankings and audit the full journey. SearchForge Media helps ambitious brands connect [SEO](/services/search-growth-ai-visibility), [AI search optimization](/services/search-growth-ai-visibility), [automation](/services/ai-automation-integrations), [design](/services/web-design-development), and development into strategy-led growth systems. Start with a [free audit](/free-audit) to identify where organic search can create more measurable revenue for your business."
               ]
           }
       ],
@@ -734,7 +734,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "AI search optimization, answer engine optimization, and generative engine optimization are becoming normal parts of SEO services. The goal is to make your brand, content, and expertise easier for AI-assisted systems to understand and reference.",
           "This does not mean chasing every AI trend. It means creating clear, authoritative, well-structured information that answers real questions and reinforces your brand's relevance across the web.",
-          "Practical [AI search optimization](/services/ai-search-optimization) may include concise answer sections, stronger entity signals, consistent brand descriptions, structured data, expert-authored content, comparison pages, FAQ content, digital PR, review strategy, and content that earns citations from trusted sources.",
+          "Practical [AI search optimization](/services/search-growth-ai-visibility) may include concise answer sections, stronger entity signals, consistent brand descriptions, structured data, expert-authored content, comparison pages, FAQ content, digital PR, review strategy, and content that earns citations from trusted sources.",
         ],
         officialLinks: [{ label: "Google AI features guidance", href: "https://developers.google.com/search/docs/appearance/ai-features" }],
         image: {
@@ -775,7 +775,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "When you start working with an SEO provider, the first few months should create clarity and momentum. You should not expect overnight results, but you should expect a clear process.",
           "The exact timing varies, especially for larger websites or competitive markets. But if the first 90 days are filled with disconnected tasks and vague updates, that is a warning sign.",
-          "Ask for evidence, not just task names. In SearchForge Media's anonymized [case studies](/case-studies), the measured proof is operational: Trackora brought 8,347 shipments into a real-time view, Finovo tracked 1,246 invoices in one workflow, and Healthify supported 3,892 appointments plus 2,341 new-patient actions. Those numbers are not SEO guarantees; they show the kind of concrete baseline a serious growth project should be able to define.",
+          "Ask for evidence, not just task names. In SearchForge Media's published [case studies](/case-studies), the proof comes with its source and window attached: Accessify recorded 17.1K impressions and 428 clicks in its reported Search Console window, and ForensicPsychology.pro recorded 6.45K impressions in the first 21 days shown in Search Console. Those numbers are not SEO guarantees; they show the kind of concrete baseline a serious growth project should be able to define.",
         ],
         table: {
           headers: ["Timeframe", "Typical focus", "Expected output"],
@@ -790,8 +790,8 @@ export const blogPosts: BlogPost[] = [
         heading: "SEO services should include conversion thinking",
         body: [
           "Traffic without conversion is expensive, even when the traffic is organic. If your site attracts the right visitors but fails to explain your offer, build trust, or guide action, your SEO investment will underperform.",
-          "Modern SEO engagements often overlap with [UI/UX design](/services/ui-ux-design), landing page strategy, copywriting, analytics, and conversion rate optimization. This does not mean every SEO provider needs to be a full design agency. It does mean they should understand how organic visitors move from question to decision.",
-          "In a mature engagement, SEO strategy connects with [SEO growth engine](/services/seo-growth-engine) work, [web automation systems](/services/web-automation-system), analytics, sales handoff, and page-level conversion improvements only where those pieces directly support the search goal.",
+          "Modern SEO engagements often overlap with [UI/UX design](/services/web-design-development), landing page strategy, copywriting, analytics, and conversion rate optimization. This does not mean every SEO provider needs to be a full design agency. It does mean they should understand how organic visitors move from question to decision.",
+          "In a mature engagement, SEO strategy connects with [SEO growth engine](/services/search-growth-ai-visibility) work, [web automation systems](/services/ai-automation-integrations), analytics, sales handoff, and page-level conversion improvements only where those pieces directly support the search goal.",
         ],
         officialLinks: [{ label: "Nielsen Norman Group conversion rates", href: "https://www.nngroup.com/articles/conversion-rates/" }],
       },
@@ -1148,14 +1148,13 @@ export const blogPosts: BlogPost[] = [
 ];
 
 export const author = {
-  name: "Hassam Shabbir",
-  role: "Founder & CEO, SearchForge Media",
-  credential: "SXO, SEO, AI search optimization, automation, and conversion growth strategist",
-  image: "/assets/authors/hassam-shabbir.jpg",
+  name: "SearchForge Media",
+  role: "SearchForge Media",
+  credential: "Search, AI visibility, automation, and conversion growth agency",
+  image: "/assets/sitesbrand-icon-transparent.webp",
   bio:
-    "Hassam Shabbir leads SearchForge Media, a digital growth agency focused on SEO, AI search optimization, automation, conversion-focused design, and scalable web systems. His public case-study work spans logistics, fintech/SaaS, and healthcare growth systems, connecting technical audits, content strategy, analytics, and implementation roadmaps for brands that need search visibility to turn into qualified demand.",
+    "SearchForge Media is a digital growth agency that runs search growth and AI visibility, AI automation and integrations, conversion-focused web design and development, and growth strategy as one system. Its public case-study work is documented with Search Console and PageSpeed evidence, with the source and date window stated next to every figure.",
   sameAs: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/hassam-shabbir-sxo/" },
     { label: "SearchForge Media LinkedIn", href: siteConfig.social.linkedin },
     { label: "Facebook", href: siteConfig.social.facebook },
     { label: "WhatsApp", href: siteConfig.whatsappUrl },

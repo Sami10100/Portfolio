@@ -5,11 +5,10 @@ import { useEffect, useState, type KeyboardEvent } from "react";
 import { siteConfig } from "@/config/site";
 import { Logo } from "./logo";
 
-type MenuKey = "services" | "solutions" | "resources";
+type MenuKey = "services" | "resources";
 
 const menuData: Record<MenuKey, { label: string; href: string; badge?: string }[]> = {
   services: siteConfig.servicesMenu,
-  solutions: siteConfig.solutionsMenu,
   resources: siteConfig.resourcesMenu,
 };
 
@@ -93,17 +92,17 @@ export function Header() {
         </Link>
 
         <div className="desktop-nav ml-auto flex items-center gap-[6px]">
-          <Link className="nav-link" href="/services">
-            Services
-          </Link>
-          <Dropdown id="solutions" label="Solutions" open={open} setOpen={setOpen} />
-          <Link className="nav-link" href="/#cases">
+          <Dropdown id="services" label="Services" open={open} setOpen={setOpen} />
+          <Link className="nav-link" href="/case-studies">
             Case Studies
           </Link>
           <Link className="nav-link" href="/about">
             About
           </Link>
           <Dropdown id="resources" label="Resources" align="right" open={open} setOpen={setOpen} />
+          <Link className="nav-link" href="/contact">
+            Contact
+          </Link>
         </div>
 
         <div className="desktop-nav flex shrink-0 items-center gap-[10px]">

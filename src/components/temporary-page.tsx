@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 
 type TemporaryPageProps = {
@@ -21,7 +22,7 @@ type TemporaryPageProps = {
 export function TemporaryPage({ eyebrow, title, description, summary, sections = [], faqs = [] }: TemporaryPageProps) {
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main className="px-7 py-24">
         <section className="mx-auto max-w-[980px] overflow-hidden rounded-[28px] border border-[var(--lborder)] bg-[var(--lcard)] px-8 py-16 text-center shadow-[var(--lshadow)] sm:px-14">
           <span className="eyebrow text-[#b94435]">✦ {eyebrow}</span>
@@ -90,7 +91,7 @@ export function TemporaryPage({ eyebrow, title, description, summary, sections =
           </section>
         ) : null}
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 
 export type ResourceItem = {
@@ -115,7 +116,7 @@ export function ResourceHubPage({
 }: ResourceHubPageProps) {
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main className="px-7 py-16 sm:py-24">
         <section className="mx-auto max-w-[1120px]">
           <div className="grid gap-8 lg:grid-cols-[0.95fr_0.55fr] lg:items-end">
@@ -267,7 +268,7 @@ export function ResourceHubPage({
           </div>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
     </div>
   );
 }

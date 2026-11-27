@@ -100,14 +100,14 @@ function guidedReply(input: string) {
 
   if (/(process|work|kaise|kesy|steps|approach)/i.test(text)) {
     return urdu
-      ? "Process 6 steps ka hai: Discover, Diagnose, Strategize, Design and Develop, Automate, phir Optimize and Scale. Is se recommendations assumptions par nahi, aapke real goals aur evidence par banti hain."
-      : "The process has six steps: Discover, Diagnose, Strategize, Design and Develop, Automate, then Optimize and Scale. This keeps recommendations tied to your goals and evidence.";
+      ? "Process 4 steps ka hai: Discover, Diagnose and Prioritise, Build and Automate, phir Verify and Improve. Is se recommendations assumptions par nahi, aapke real goals aur evidence par banti hain."
+      : "The process has four steps: Discover, Diagnose and Prioritise, Build and Automate, then Verify and Improve. This keeps recommendations tied to your goals and evidence.";
   }
 
-  if (/(founder|owner|ceo|hassam|team|about)/i.test(text)) {
+  if (/(founder|owner|ceo|team|about)/i.test(text)) {
     return urdu
-      ? "SearchForge Media 2023 mein start hua aur Hassam Shabbir is ke Founder and CEO hain. Main sirf publicly confirmed company aur team information share karta hoon."
-      : "SearchForge Media started in 2023 and Hassam Shabbir is its Founder and CEO. I only share publicly confirmed company and team information.";
+      ? "SearchForge Media aik digital growth agency hai jo search growth, AI visibility, automation aur conversion-focused websites ko aik system ke tor par chalati hai. Main sirf publicly confirmed company information share karta hoon."
+      : "SearchForge Media is a digital growth agency that runs search growth, AI visibility, automation, and conversion-focused websites as one system. I only share publicly confirmed company information.";
   }
 
   if (/(contact|whatsapp|call|audit|book|start|email|phone)/i.test(text)) {

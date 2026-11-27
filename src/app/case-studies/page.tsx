@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 import { caseStudies } from "@/content/case-studies";
 import "./case-studies.css";
@@ -43,7 +44,7 @@ export default function CaseStudiesPage() {
 
   return (
     <div className="case-site-shell">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main>
         <section className="case-collection-hero">
           <div className="case-page-wrap case-collection-grid">
@@ -116,7 +117,7 @@ export default function CaseStudiesPage() {
           </div>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema).replace(/</g, "\\u003c") }} />
     </div>
   );

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AuditRequestForm } from "@/components/audit-request-form";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
@@ -95,7 +96,7 @@ const contactSchema = {
 export default function ContactPage() {
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main className="px-7 py-20">
         <section className="mx-auto max-w-[1080px]">
           <div className="text-center">
@@ -135,7 +136,7 @@ export default function ContactPage() {
           </section>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 import { caseStudies, getCaseStudy } from "@/content/case-studies";
 import "../case-studies.css";
@@ -77,7 +78,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
 
   return (
     <div className="case-site-shell" style={{ "--story-accent": study.accent } as React.CSSProperties}>
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main>
         <section className="case-detail-hero">
           <div className="case-page-wrap">
@@ -166,7 +167,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           </div>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
     </div>
   );

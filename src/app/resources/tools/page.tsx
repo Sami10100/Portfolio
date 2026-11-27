@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { siteConfig } from "@/config/site";
 
 const path = "/resources/tools";
@@ -152,7 +153,7 @@ export default function ToolsResourcesPage() {
 
   return (
     <div className="min-h-screen bg-[#f5f7fb] text-[#1a1b41]">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main>
         <section className="bg-[radial-gradient(circle_at_50%_0%,rgba(0,229,255,.13),transparent_34%),linear-gradient(180deg,#090d1e_0%,#070819_100%)] px-5 py-16 sm:px-7 sm:py-24">
           <div className="mx-auto max-w-[1180px] text-center">
@@ -224,7 +225,7 @@ export default function ToolsResourcesPage() {
           </div>
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       {pageSchemas.map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       ))}
