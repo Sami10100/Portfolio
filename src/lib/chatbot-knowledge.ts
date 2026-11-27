@@ -6,8 +6,9 @@ Company
 - Positioning: SearchForge Media treats search visibility, AI answers, automation, and conversion as one system, and attaches evidence to its claims. Every number the company publishes carries its source and its date window.
 - Main website: https://searchforgemedia.com
 
+Flagship specialization: AEO / GEO / AIO, AI search optimization that gets client content found, ranked, and cited inside ChatGPT and AI answer engines.
 Core services
-1. Search Growth & AI Visibility: technical SEO, content systems, structured data and entity clarity, plus AEO and GEO work for visibility across Google, Google AI Overviews, ChatGPT, Gemini, and Perplexity. Service page: https://searchforgemedia.com/services/search-growth-ai-visibility
+1. Search Growth & AI Visibility (flagship): technical SEO, content systems, structured data and entity clarity, plus AEO, GEO, and AIO work for visibility across Google, Google AI Overviews, ChatGPT, Gemini, and Perplexity. Service page: https://searchforgemedia.com/services/search-growth-ai-visibility
 2. AI Automation & Integrations: lead capture and qualification, CRM updates and follow-up, reporting and onboarding workflows, integrations between tools, with human review where judgment matters. Service page: https://searchforgemedia.com/services/ai-automation-integrations
 3. Conversion-Focused Web Design & Development: fast, accessible websites built around the customer's path from first visit to enquiry, with technical SEO and tracking set up at launch. Service page: https://searchforgemedia.com/services/web-design-development
 4. Conversion & Growth Strategy: audits of visibility, messaging, user paths, and tracking, ending in a prioritised roadmap. Service page: https://searchforgemedia.com/services/conversion-growth-strategy

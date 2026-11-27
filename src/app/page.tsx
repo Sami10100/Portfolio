@@ -288,13 +288,13 @@ const values = [
 
 const offerBlocks = [
   {
-    title: "Technical SEO & Site Health",
-    text: "Crawl, index, metadata, canonical, sitemap, and performance fixes that give every other service a clean foundation.",
+    title: "AEO / GEO / AIO — AI Visibility (Flagship)",
+    text: "Our core specialization. Entity clarity, answer-first content, structured data, and LLM visibility tracking that help ChatGPT, AI Overviews, Gemini, and Perplexity read, rank, and cite your content.",
     href: "/services/search-growth-ai-visibility",
   },
   {
-    title: "AEO / GEO / AI Visibility",
-    text: "Entity clarity, answer-first content, and structured data that help AI systems read, summarize, and cite your site accurately.",
+    title: "Technical SEO & Site Health",
+    text: "Crawl, index, metadata, canonical, sitemap, and performance fixes that give every other service a clean foundation.",
     href: "/services/search-growth-ai-visibility",
   },
   {
@@ -404,13 +404,14 @@ export default function Home() {
         <section className="px-7 pb-16 pt-20">
           <div className="sb-container grid items-center gap-10 lg:grid-cols-[1.05fr_.95fr]">
             <div className="home-hero-copy">
-              <span className="eyebrow text-[#b94435]">✦ Search Growth · AI Visibility · Automation · Web</span>
+              <span className="eyebrow text-[#b94435]">✦ Flagship: AEO · GEO · AIO — AI Search Optimization</span>
               <h1 id="homepage-heading" className="font-display mt-5 text-[clamp(38px,5.6vw,62px)] font-extrabold leading-[1.05] tracking-[-.03em]">
-                Get found in search and AI answers. Turn that attention into enquiries<span className="text-[#00bcd4]">.</span>
+                Get your content found, ranked, and cited inside ChatGPT and AI answers<span className="text-[#00bcd4]">.</span>
               </h1>
               <p className="mt-6 max-w-[560px] text-[16.5px] leading-8 text-[var(--lmuted)]">
-                SearchForge Media is a digital growth agency. We run search growth, AI visibility, automation, and
-                conversion-focused websites as one system, and we attach evidence to every claim we publish.
+                That is our flagship specialization: AI search optimization (AEO, GEO, AIO) that helps search engines
+                and AI answer engines read, rank, and cite your content. Around it we run technical SEO, automation,
+                and conversion-focused websites as one system, and we attach evidence to every claim we publish.
               </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <a className="btn-cyan" href={siteConfig.calendlyUrl} target="_blank" rel="noopener noreferrer">
@@ -463,8 +464,10 @@ export default function Home() {
         <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-16">
           <div className="sb-container">
             <p className="font-display max-w-[940px] text-[clamp(24px,3.4vw,36px)] font-bold leading-[1.3]">
-              Most agencies sell activity. We start with the problem, put the evidence on the table, document the
-              work, and report what changed, including the parts that did not work.
+              Buyers now ask ChatGPT, AI Overviews, and Perplexity before they ever visit a website. Our flagship
+              work makes sure your content is the answer they get. Around it, the same discipline applies: start
+              with the problem, put the evidence on the table, document the work, and report what changed, including
+              the parts that did not work.
             </p>
           </div>
         </section>
@@ -601,6 +604,44 @@ export default function Home() {
                   </div>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
+          <div className="sb-container">
+            <span className="eyebrow text-[#b94435]">✦ The Experience Behind the Work</span>
+            <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
+              Multi-brand programs, run every month<span className="text-[#00bcd4]">.</span>
+            </h2>
+            <p className="mt-4 max-w-[760px] text-[15.5px] leading-8 text-[var(--lmuted)]">
+              SearchForge Media's operators run SEO, AEO, and GEO programs across many live client sites, with a
+              monthly rhythm of new pages, blogs, and technical SEO work. The sectors covered include healthcare,
+              law firms, home services, real estate, insurance, e-commerce, B2B, and technology. Across those
+              programs, our work has produced:
+            </p>
+            <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+              {[
+                ["35%+", "Organic growth across client sites"],
+                ["50+", "Keywords ranked in top-10 positions"],
+                ["1,000+", "Articles planned, written, and published"],
+                ["45%", "Lift in time on page"],
+                ["25%", "Lead growth across programs"],
+                ["100/100", "PageSpeed score on a client site, with a 3/3 LLM optimization score"],
+                ["400+", "Professionals trained in search and AI visibility"],
+              ].map(([value, label]) => (
+                <article key={label} className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-6">
+                  <strong className="font-display block text-[28px] font-extrabold">{value}</strong>
+                  <span className="mt-1 block text-[13.5px] leading-6 text-[var(--lmuted)]">{label}</span>
+                </article>
+              ))}
+              <article className="rounded-[20px] border border-[var(--lborder)] bg-[var(--lsurface)] p-6">
+                <strong className="font-display block text-[17px] font-extrabold leading-snug">Measured with the tools the industry trusts</strong>
+                <span className="mt-1 block text-[13.5px] leading-6 text-[var(--lmuted)]">
+                  Semrush, Ahrefs, Search Console, GA4, Screaming Frog, Looker Studio, Surfer, Clearscope, Profound,
+                  Writesonic GEO, and Ahrefs Brand Radar.
+                </span>
+              </article>
             </div>
           </div>
         </section>

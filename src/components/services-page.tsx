@@ -25,7 +25,7 @@ const services: Service[] = [
   {
     id: "search-growth",
     title: "Search Growth & AI Visibility",
-    short: "Build technical SEO, content authority, entity clarity, and AI-search readiness as one connected visibility system.",
+    short: "Our flagship. AEO, GEO, and AIO: get your content found, ranked, and cited inside ChatGPT and AI answer engines, on a technical SEO foundation.",
     audience: "For brands that want qualified visibility across Google and AI-driven discovery.",
     image: cardAsset("seo-content"),
     accent: "cyan",
@@ -68,7 +68,7 @@ const services: Service[] = [
     audience: "For teams that need a clear, evidence-led growth roadmap before spending more on execution.",
     image: "/assets/services/cards/conversion-growth-strategy-icon-170-v2.avif",
     accent: "orange",
-    href: "/free-audit",
+    href: "/services/conversion-growth-strategy",
     includes: ["Website and funnel audits", "Messaging and positioning", "Conversion review", "Analytics review", "Opportunity prioritization", "90-day roadmap"],
     outcomes: ["Sharper priorities", "Less disconnected execution", "Clearer measurement", "A roadmap tied to commercial impact"],
     modalCopy:
@@ -198,7 +198,7 @@ export function ServicesPage() {
             Digital Growth Systems Built for <span>Search, AI, and Conversion.</span>
           </h1>
           <p>
-            We combine psychology, SEO, AI search optimization, automation, design, and development to help ambitious brands get found, trusted, and chosen.
+            Our flagship is AI search optimization: AEO, GEO, and AIO that get your content found, ranked, and cited inside ChatGPT and AI answer engines. Around it, we combine technical SEO, automation, design, and development to help ambitious brands get found, trusted, and chosen.
           </p>
           <div className="sb-services-actions">
             <Link className="sb-services-btn sb-services-btn-primary" href={siteConfig.calendlyUrl} target="_blank" rel="noopener noreferrer">

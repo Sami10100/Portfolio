@@ -73,7 +73,8 @@ export const serviceDetailPages = {
     proof: [
       "Accessify recovery: 17.1K impressions and 428 clicks in the reported Search Console window",
       "ForensicPsychology.pro: 6.45K impressions in the first 21 days shown in Search Console",
-      "Technical SEO, AEO, and GEO in one system",
+      "Across the multi-brand programs we run: top-10 rankings for 50+ keywords",
+      "Technical SEO, AEO, GEO, and AIO in one system",
     ],
     outcomes: [
       {
@@ -95,11 +96,11 @@ export const serviceDetailPages = {
     ],
     includes: [
       { title: "Technical audit", text: "Crawl, indexability, metadata, redirects, sitemap, robots, and page health review." },
-      { title: "Intent strategy", text: "Keyword clusters are mapped to service pages, resources, and buyer stages." },
-      { title: "On-page SEO", text: "Titles, headings, internal links, copy depth, and answer modules are improved." },
-      { title: "AEO strategy", text: "Buyer questions are mapped into answer-first content modules for direct answers." },
-      { title: "GEO optimization", text: "Content and entity signals are shaped for generative discovery and AI summarization." },
-      { title: "Structured data", text: "Service, FAQ, breadcrumb, and organization schema are planned and implemented." },
+      { title: "Topical maps & intent strategy", text: "Keyword clusters and topical maps are built around service pages, resources, and buyer stages." },
+      { title: "On-page SEO & SXO", text: "Titles, headings, internal links, copy depth, and answer modules are improved, then checked with our SXO Master content-analysis tool." },
+      { title: "AEO / GEO / AIO strategy", text: "Buyer questions are mapped into answer-first content modules, and content and entity signals are shaped for generative discovery and AI summarization." },
+      { title: "Structured data & entity clarity", text: "Service, FAQ, breadcrumb, and organization schema are planned and implemented so engines connect the content to your brand." },
+      { title: "LLM visibility measurement", text: "AI visibility is tracked with Profound, Writesonic GEO, Ahrefs Brand Radar, and Search Console, alongside Semrush, Ahrefs, and Screaming Frog for the SEO foundation." },
     ],
     process: [
       { title: "Diagnose", text: "Find technical, content, entity, and authority blockers using crawl and Search Console evidence." },
@@ -197,7 +198,7 @@ export const serviceDetailPages = {
     includes: [
       { title: "Workflow audit", text: "Map the current lead, reporting, and internal handoff process before anything is automated." },
       { title: "CRM automation", text: "Route leads, update stages, assign owners, and trigger notifications." },
-      { title: "Tool integrations", text: "Connect forms, calendars, WhatsApp, email, CRM, sheets, dashboards, and APIs." },
+      { title: "Tool integrations", text: "Connect forms, calendars, WhatsApp, email, CRM, sheets, dashboards, and APIs, with n8n workflows where a dedicated automation layer fits." },
       { title: "AI qualification", text: "Use assistant-style flows for summaries, tagging, scoring, and handoff notes." },
       { title: "Lead capture", text: "Forms, CTAs, booking links, and chat handoff designed for qualified inquiries." },
       { title: "Reporting dashboards", text: "Turn scattered activity into practical pipeline and conversion views." },
@@ -300,7 +301,7 @@ export const serviceDetailPages = {
       },
     ],
     includes: [
-      { title: "Website builds", text: "Modern service sites, landing pages, and resource pages with responsive UI." },
+      { title: "Website builds & redesigns", text: "Modern service sites, landing pages, and resource pages with responsive UI, on WordPress, WooCommerce, Shopify, and Elementor, or custom builds and redesigns." },
       { title: "UI/UX design", text: "Clear hierarchy, wireframes, visual systems, and journeys built around buyer confidence." },
       { title: "Design system", text: "Define colors, type, spacing, buttons, components, and reusable patterns." },
       { title: "Lead capture", text: "Forms, CTAs, booking links, and chat handoff designed for qualified inquiries." },
@@ -404,7 +405,7 @@ export const serviceDetailPages = {
       { title: "Website and funnel audits", text: "Review visibility, messaging, user paths, and tracking across the full journey." },
       { title: "Messaging and positioning", text: "Check whether the offer is stated in the words buyers actually use." },
       { title: "Conversion review", text: "Find where qualified visitors drop off between first visit and enquiry." },
-      { title: "Analytics review", text: "Check that events, sources, and reports measure meaningful actions, not activity." },
+      { title: "Analytics review", text: "Check that events, sources, and reports in GA4 and Looker Studio measure meaningful actions, not activity." },
       { title: "Opportunity prioritization", text: "Separate evidence from assumptions and rank what to fix first." },
       { title: "90-day roadmap", text: "A written plan with ownership, dependencies, review points, and documentation." },
     ],

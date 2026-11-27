@@ -218,7 +218,10 @@ export default function AboutPage() {
             <p className="mt-4 max-w-[680px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               Two documented projects stand behind this company: a site we built end to end, and a search recovery.
               Both are written up with their Search Console and PageSpeed evidence, and with the limits of that
-              evidence stated on the page.
+              evidence stated on the page. Behind them sits a wider operating record: multi-brand SEO, AEO, and GEO
+              programs across live client sites in healthcare, law firms, home services, real estate, insurance,
+              e-commerce, B2B, and technology, with 1,000+ articles published and 400+ professionals trained along
+              the way.
             </p>
             <div className="mt-10 grid gap-4 lg:grid-cols-2">
               {caseStudies.map((study) => (
