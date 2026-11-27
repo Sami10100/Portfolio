@@ -427,6 +427,12 @@ export default function Home() {
               <p className="mt-5 text-[13px] text-[var(--lmuted)]">
                 Every engagement starts with a free audit call. No generic packages, no guaranteed rankings.
               </p>
+              <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--lborder)] pt-5 text-[13px] font-medium">
+                <li>Serving clients in the USA, UK &amp; Canada</li>
+                <li>Evidence attached to every published claim</li>
+                <li>Written updates on a schedule</li>
+                <li>No guaranteed rankings, ever</li>
+              </ul>
             </div>
             <div className="overflow-hidden rounded-[24px] border border-[var(--lborder)] shadow-[var(--lshadow)]">
               <Image
@@ -646,7 +652,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="border-y border-[var(--lborder)] bg-[var(--lcard)] px-7 py-20">
+        <section className="px-7 py-20">
           <div className="sb-container">
             <span className="eyebrow text-[#b94435]">✦ Pricing</span>
             <h2 className="font-display mt-4 text-[clamp(30px,4.5vw,46px)] font-extrabold tracking-[-.02em]">
@@ -660,7 +666,7 @@ export default function Home() {
               {pricingTiers.map((tier) => (
                 <article
                   key={tier.name}
-                  className={`rounded-[24px] border p-8 ${tier.featured ? "border-[#00bcd4] bg-[var(--lsurface)] shadow-[var(--lshadow)]" : "border-[var(--lborder)] bg-[var(--lsurface)]"}`}
+                  className={`rounded-[24px] border p-8 ${tier.featured ? "border-[#00bcd4] bg-[var(--lcard)] shadow-[var(--lshadow)]" : "border-[var(--lborder)] bg-[var(--lcard)]"}`}
                 >
                   {tier.featured ? (
                     <span className="mb-4 inline-block rounded-full bg-[rgba(0,229,255,.14)] px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-[#00798c]">
@@ -747,7 +753,9 @@ export default function Home() {
             </h2>
             <p className="mx-auto mt-4 max-w-[620px] text-[15.5px] leading-8 text-[var(--lmuted)]">
               Tell us where growth feels unclear. We will look at the problem first, show you the evidence, and map
-              the first practical move across search, AI visibility, automation, and your website.
+              the first practical move across search, AI visibility, automation, and your website. After the call,
+              you receive a written gap report: what we found, what it means, and the first moves we recommend,
+              whether you hire us or not.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <a className="btn-cyan" href={siteConfig.calendlyUrl} target="_blank" rel="noopener noreferrer">
