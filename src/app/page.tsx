@@ -321,6 +321,10 @@ const offerBlocks = [
 
 // TODO (pricing): amounts are placeholders. Replace "Pricing on audit call"
 // with the real monthly figures for each tier before launch. Do not publish invented amounts.
+// NOTE (2026-11-28): pricing section is NOT rendered on the homepage for now
+// (Hassam's order). Data and render block kept intact; to restore the section,
+// set PRICING_SECTION_ENABLED to true below.
+const PRICING_SECTION_ENABLED = false;
 const pricingTiers = [
   {
     name: "Launch",
@@ -652,6 +656,7 @@ export default function Home() {
           </div>
         </section>
 
+        {PRICING_SECTION_ENABLED ? (
         <section className="px-7 py-20">
           <div className="sb-container">
             <span className="eyebrow text-[#B45309]">✦ Pricing</span>
@@ -695,6 +700,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+        ) : null}
 
         <section id="faq" className="px-7 py-20">
           <div className="sb-container">
