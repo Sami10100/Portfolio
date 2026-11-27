@@ -295,7 +295,7 @@ export function ServicesPage() {
               <SearchIcon />
             </Link>
           </div>
-          <div className="sb-services-final-proof" aria-label="SitesBrand service strengths">
+          <div className="sb-services-final-proof" aria-label="SearchForge Media service strengths">
             <span>Strategy-Led</span>
             <span>AI-Ready</span>
             <span>Conversion-Focused</span>

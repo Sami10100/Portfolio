@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { AuditRequestForm } from "@/components/audit-request-form";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact SitesBrand by Calendly, WhatsApp, email, phone, or LinkedIn.",
+  description: "Contact SearchForge Media by Calendly, WhatsApp, email, phone, or LinkedIn.",
   alternates: {
     canonical: "/contact",
   },
@@ -18,7 +18,7 @@ const contactOptions = [
   ["Chat on WhatsApp", "Start a quick conversation with our team.", siteConfig.whatsappUrl, "Open WhatsApp"],
   ["Send an email", siteConfig.email, `mailto:${siteConfig.email}`, siteConfig.email],
   ["Call us", siteConfig.phone, phoneHref, siteConfig.phone],
-  ["Connect on LinkedIn", "Follow SitesBrand and send us a message.", siteConfig.social.linkedin, "Open LinkedIn"],
+  ["Connect on LinkedIn", "Follow SearchForge Media and send us a message.", siteConfig.social.linkedin, "Open LinkedIn"],
 ] as const;
 
 const contactSchema = {
@@ -28,7 +28,7 @@ const contactSchema = {
       "@type": "ContactPage",
       "@id": `${siteConfig.siteUrl}/contact#contact-page`,
       url: `${siteConfig.siteUrl}/contact`,
-      name: "Contact SitesBrand",
+      name: "Contact SearchForge Media",
       description: metadata.description,
       isPartOf: {
         "@id": `${siteConfig.siteUrl}/#website`,
@@ -53,7 +53,7 @@ const contactSchema = {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Contact SitesBrand",
+          name: "Contact SearchForge Media",
           item: `${siteConfig.siteUrl}/contact`,
         },
       ],
@@ -68,7 +68,7 @@ const contactSchema = {
       sameAs: [
         siteConfig.social.linkedin,
         siteConfig.social.facebook,
-        "https://www.trustpilot.com/review/sitesbrand.com",
+        "https://www.trustpilot.com/review/searchforgemedia.com",
       ],
       contactPoint: [
         {
@@ -95,7 +95,7 @@ const contactSchema = {
 export default function ContactPage() {
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main className="px-7 py-20">
         <section className="mx-auto max-w-[1080px]">
           <div className="text-center">
@@ -135,7 +135,7 @@ export default function ContactPage() {
           </section>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

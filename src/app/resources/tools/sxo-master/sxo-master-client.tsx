@@ -188,7 +188,7 @@ export function SxoMasterClient() {
               <figure className="sxo-dashboard" data-sxo-tilt>
                 <div className="sxo-dashboard-bar">
                   <i style={{ background: "#ff6f59" }} /><i style={{ background: "#f7b955" }} /><i style={{ background: "#16b364" }} />
-                  <span>sitesbrand.com/wp-admin/admin.php?page=sxo-master</span>
+                  <span>searchforgemedia.com/wp-admin/admin.php?page=sxo-master</span>
                 </div>
                 <Image
                   src={screenshot}
@@ -218,7 +218,7 @@ export function SxoMasterClient() {
             <article className="sxo-answer-card sxo-reveal" id="what-is-sxo">
               <span className="sxo-eyebrow">What is SXO Master?</span>
               <h2 id="what-heading">SXO Master is a WordPress plugin for Search Experience Optimization.</h2>
-              <p>It analyzes and improves your website across SEO, UX, CRO, AI visibility, generative engine readiness, answer engine optimization, content structure, technical signals, and page experience in a single dashboard. Built by SitesBrand.</p>
+              <p>It analyzes and improves your website across SEO, UX, CRO, AI visibility, generative engine readiness, answer engine optimization, content structure, technical signals, and page experience in a single dashboard. Built by SearchForge Media.</p>
             </article>
           </div>
         </section>
@@ -354,7 +354,7 @@ export function SxoMasterClient() {
               ))}
               <details>
                 <summary>How can I get early access?</summary>
-                <p>Request early access through <Link href="/contact">SitesBrand contact</Link> or start with a <Link href="/free-audit">free website audit</Link>.</p>
+                <p>Request early access through <Link href="/contact">SearchForge Media contact</Link> or start with a <Link href="/free-audit">free website audit</Link>.</p>
               </details>
             </div>
           </div>

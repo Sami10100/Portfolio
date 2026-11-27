@@ -891,7 +891,7 @@ export function ServiceDetailPage({ page }: { page: ServiceDetailData }) {
               <ArrowIcon />
             </Link>
             <Link className="sb-detail-btn sb-detail-btn-ghost" href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer">
-              Message SitesBrand
+              Message SearchForge Media
             </Link>
           </div>
         </div>

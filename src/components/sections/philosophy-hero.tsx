@@ -19,7 +19,7 @@ export function PhilosophyHero() {
               Where Psychology Meets Design and Technology<span className="text-[#FF6F59]">.</span>
             </h1>
             <p className="mt-[18px] text-[14.5px] leading-[1.72] text-[#b6badd]">
-              At SitesBrand, we believe growth isn&apos;t accidental - it&apos;s engineered at the intersection of human behavior, beautiful design, and intelligent technology.
+              At SearchForge Media, we believe growth isn&apos;t accidental - it&apos;s engineered at the intersection of human behavior, beautiful design, and intelligent technology.
             </p>
             <div className="mt-[18px] flex items-start gap-3 rounded-[13px] border border-white/[.08] bg-white/[.04] p-[15px]">
               <span className="flex h-[34px] w-[34px] shrink-0 items-center justify-center rounded-[9px] bg-[rgba(0,229,255,.12)] text-[16px]">🚀</span>

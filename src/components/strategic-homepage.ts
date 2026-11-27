@@ -36,20 +36,20 @@ const strategicHero = `
       <div class="sbh-hero-copy" data-reveal>
         <span class="sbh-eyebrow">SEO, AI SEARCH, AUTOMATION &amp; CONVERSION</span>
         <h1 id="homepage-heading" aria-label="Be Easier to Find, Understand, and Choose Across Search and AI"><span aria-hidden="true">Be Easier to Find,</span><span aria-hidden="true">Understand, and Choose</span><span aria-hidden="true">Across Search and AI</span></h1>
-        <p>SitesBrand helps growth-focused businesses strengthen technical SEO, clarify their expertise for AI-driven discovery, automate critical workflows, and build conversion-focused websites.</p>
+        <p>SearchForge Media helps growth-focused businesses strengthen technical SEO, clarify their expertise for AI-driven discovery, automate critical workflows, and build conversion-focused websites.</p>
         <p>We start with the business problem, connect the right services, and measure what changes, so you get a practical growth system instead of disconnected marketing activity.</p>
         <div class="sbh-actions">
           <a class="sbh-btn sbh-btn-call" href="https://calendly.com/hassamshabbir/30min" target="_blank" rel="noopener noreferrer">Book a Strategy Call <span aria-hidden="true">→</span></a>
           <a class="sbh-btn sbh-btn-audit" href="/free-audit">Get a Free Audit</a>
         </div>
-        <ul class="sbh-proof-list" aria-label="How SitesBrand works">
+        <ul class="sbh-proof-list" aria-label="How SearchForge Media works">
           <li>People-first strategy</li>
           <li>Technical and entity clarity</li>
           <li>Measurable implementation</li>
         </ul>
       </div>
 
-      <div class="sbh-orbit" data-reveal aria-label="SitesBrand four-step growth system">
+      <div class="sbh-orbit" data-reveal aria-label="SearchForge Media four-step growth system">
         <div class="sbh-orbit-canvas">
           <div class="sbh-orbit-ring sbh-orbit-ring-outer"></div>
           <div class="sbh-orbit-ring sbh-orbit-ring-inner"></div>
@@ -58,7 +58,7 @@ const strategicHero = `
 
           <div class="sbh-orbit-logo">
             <span class="sbh-orbit-glow"></span>
-            <img src="/assets/sitesbrand-icon-transparent.webp" width="118" height="142" fetchpriority="high" decoding="async" alt="SitesBrand">
+            <img src="/assets/sitesbrand-icon-transparent.webp" width="118" height="142" fetchpriority="high" decoding="async" alt="SearchForge Media">
           </div>
 
           <div class="sbh-orbit-node sbh-orbit-top">
@@ -89,7 +89,7 @@ const strategicServicesTop = `
         <div>
           <span class="sbh-services-eyebrow">WHAT WE DO</span>
           <h2>Four Connected Services.<br>One Clear Growth System<span>.</span></h2>
-          <p>SitesBrand helps businesses build qualified visibility and stronger digital journeys through four connected services: Search Growth &amp; AI Visibility, AI Automation &amp; Integrations, Conversion-Focused Web Design &amp; Development, and Conversion &amp; Growth Strategy.</p>
+          <p>SearchForge Media helps businesses build qualified visibility and stronger digital journeys through four connected services: Search Growth &amp; AI Visibility, AI Automation &amp; Integrations, Conversion-Focused Web Design &amp; Development, and Conversion &amp; Growth Strategy.</p>
         </div>
         <div class="sbh-services-action">
           <a href="/services" data-secondary-cta>View All Services →</a>
@@ -100,7 +100,7 @@ const strategicServicesTop = `
         </div>
       </div>
 
-      <div class="sbh-core-services-grid" aria-label="SitesBrand core services">
+      <div class="sbh-core-services-grid" aria-label="SearchForge Media core services">
         <article class="svc-light sbh-core-card" data-reveal>
           <div class="sbh-core-visual sbh-search-visual" aria-hidden="true">
             <div class="sbh-search-bars"><i></i><i></i><i></i><i></i><i></i></div>
@@ -200,11 +200,11 @@ const strategicSections = `
       <div class="sbh-live-process-heading" data-reveal>
         <span>OUR PROCESS</span>
         <i aria-hidden="true"></i>
-        <h2 id="process-heading">How Does SitesBrand<br> Build Smarter Growth<span>?</span></h2>
+        <h2 id="process-heading">How Does SearchForge Media<br> Build Smarter Growth<span>?</span></h2>
         <p>We move from evidence to execution through a six-step system that connects search visibility, AI readiness, automation, web experience, conversion, and measurement.</p>
       </div>
 
-      <ol class="sbh-live-process-grid" aria-label="SitesBrand six-step growth process">
+      <ol class="sbh-live-process-grid" aria-label="SearchForge Media six-step growth process">
         <svg class="sbh-live-process-arrow" width="28" height="18" viewBox="0 0 28 18" fill="none" aria-hidden="true"><path d="M0 9H24M18 3L25 9L18 15" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         <li class="step sbh-live-process-step" data-reveal>
           <span class="sbh-live-process-number">01</span>
@@ -307,20 +307,20 @@ const strategicSections = `
     </div>
   </section>
 
-  <!-- ===== WHY SITESBRAND ===== -->
+  <!-- ===== WHY SEARCHFORGE MEDIA ===== -->
   <section class="sbh-section sbh-compare" id="why-sitesbrand" aria-labelledby="why-sitesbrand-heading">
     <div class="sbh-wrap">
       <div class="sbh-compare-heading" data-reveal>
-        <span class="sbh-eyebrow">WHY SITESBRAND</span>
+        <span class="sbh-eyebrow">WHY SEARCHFORGE MEDIA</span>
         <h2 id="why-sitesbrand-heading">Not All Growth <span>Agencies</span><br> Are The Same</h2>
       </div>
 
       <div class="sbh-compare-layout">
-        <div class="sbh-compare-table" role="table" aria-label="Typical agency and SitesBrand comparison" data-reveal>
+        <div class="sbh-compare-table" role="table" aria-label="Typical agency and SearchForge Media comparison" data-reveal>
           <div class="sbh-compare-row sbh-compare-head" role="row">
             <span role="columnheader">Capability</span>
             <span role="columnheader">Typical Agency</span>
-            <span role="columnheader">SitesBrand</span>
+            <span role="columnheader">SearchForge Media</span>
           </div>
           <div class="sbh-compare-row" role="row">
             <strong role="rowheader">Starting point</strong>
@@ -359,7 +359,7 @@ const strategicSections = `
           </div>
         </div>
 
-        <div class="sbh-compare-reasons" aria-label="Why teams choose SitesBrand">
+        <div class="sbh-compare-reasons" aria-label="Why teams choose SearchForge Media">
           <article class="sbh-compare-reason" data-reveal>
             <span><img src="/assets/icons/comparison/target.svg" width="28" height="28" alt=""></span>
             <div><h3>Problem-First Strategy</h3><p>Every recommendation starts with the business problem, audience, and meaningful growth goals.</p></div>
@@ -896,7 +896,7 @@ export const strategicHomepageCss = `
     color:#fff!important;
     border-top:1px solid rgba(0,229,255,.12)!important;
   }
-  footer[data-screen-label="Footer"] [data-footer-grid] img[alt="SitesBrand"]{
+  footer[data-screen-label="Footer"] [data-footer-grid] img[alt="SearchForge Media"]{
     width:210px!important;
     height:auto!important;
     filter:none!important;
@@ -927,7 +927,7 @@ export const strategicHomepageCss = `
     background:rgba(255,255,255,.06)!important;
     color:#fff!important;
   }
-  footer[data-screen-label="Footer"] a[aria-label="SitesBrand home"]{
+  footer[data-screen-label="Footer"] a[aria-label="SearchForge Media home"]{
     border:0!important;
     background:transparent!important;
     box-shadow:none!important;

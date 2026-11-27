@@ -1,6 +1,6 @@
 # Project Instructions
 
-This is a premium agency website for SitesBrand.
+This is a premium agency website for SearchForge Media.
 
 ## Strict Rules
 

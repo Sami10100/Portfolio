@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 import { caseStudies } from "@/content/case-studies";
 import "./case-studies.css";
 
 export const metadata: Metadata = {
   title: "Real SEO, AEO, GEO & Web Development Case Studies",
-  description: "Explore verified SitesBrand case studies across SEO recovery, AI search visibility, custom Astro development, and measurable organic growth.",
+  description: "Explore verified SearchForge Media case studies across SEO recovery, AI search visibility, custom Astro development, and measurable organic growth.",
   alternates: { canonical: "/case-studies" },
   openGraph: {
-    title: "Real Growth Case Studies | SitesBrand",
+    title: "Real Growth Case Studies | SearchForge Media",
     description: "Real project stories backed by supplied Google Search Console and PageSpeed evidence.",
     url: "/case-studies",
     type: "website",
@@ -22,9 +22,9 @@ const collectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "@id": `${siteConfig.siteUrl}/case-studies#webpage`,
-  name: "SitesBrand Case Studies",
+  name: "SearchForge Media Case Studies",
   url: `${siteConfig.siteUrl}/case-studies`,
-  description: "Verified SitesBrand project stories across SEO, AEO, GEO, recovery, design, and development.",
+  description: "Verified SearchForge Media project stories across SEO, AEO, GEO, recovery, design, and development.",
   isPartOf: { "@id": `${siteConfig.siteUrl}/#website` },
   mainEntity: {
     "@type": "ItemList",
@@ -43,7 +43,7 @@ export default function CaseStudiesPage() {
 
   return (
     <div className="case-site-shell">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main>
         <section className="case-collection-hero">
           <div className="case-page-wrap case-collection-grid">
@@ -116,7 +116,7 @@ export default function CaseStudiesPage() {
           </div>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema).replace(/</g, "\\u003c") }} />
     </div>
   );

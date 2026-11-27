@@ -22,14 +22,14 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "SitesBrand | SEO, AI Automation & Web Growth Agency",
-    template: "%s | SitesBrand",
+    default: "SearchForge Media | SEO, AI Automation & Web Growth Agency",
+    template: "%s | SearchForge Media",
   },
   description:
-    "SitesBrand builds psychology-driven, AI-powered digital growth systems across SEO, automation, web development, and conversion-focused design.",
-  applicationName: "SitesBrand",
+    "SearchForge Media builds psychology-driven, AI-powered digital growth systems across SEO, automation, web development, and conversion-focused design.",
+  applicationName: "SearchForge Media",
   keywords: [
-    "SitesBrand",
+    "SearchForge Media",
     "AI search optimization",
     "SEO agency",
     "AI automation",
@@ -37,30 +37,30 @@ export const metadata: Metadata = {
     "conversion optimization",
     "digital growth agency",
   ],
-  authors: [{ name: "SitesBrand" }],
-  creator: "SitesBrand",
-  publisher: "SitesBrand",
+  authors: [{ name: "SearchForge Media" }],
+  creator: "SearchForge Media",
+  publisher: "SearchForge Media",
   manifest: "/manifest.webmanifest",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "/",
-    siteName: "SitesBrand",
-    title: "SitesBrand | SEO, AI Automation & Web Growth Agency",
+    siteName: "SearchForge Media",
+    title: "SearchForge Media | SEO, AI Automation & Web Growth Agency",
     description:
-      "Premium agency website for SitesBrand, built for SEO, AI automation, web development, and smarter growth.",
+      "Premium agency website for SearchForge Media, built for SEO, AI automation, web development, and smarter growth.",
     images: [
       {
         url: "/assets/sitesbrand-wordmark-transparent.webp",
         width: 362,
         height: 96,
-        alt: "SitesBrand logo",
+        alt: "SearchForge Media logo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SitesBrand | SEO, AI Automation & Web Growth Agency",
+    title: "SearchForge Media | SEO, AI Automation & Web Growth Agency",
     description:
       "Psychology-driven strategy, conversion-focused design, and AI-powered development for ambitious brands.",
     images: ["/assets/sitesbrand-wordmark-transparent.webp"],
@@ -105,7 +105,7 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
     >
       <head>
-        <link rel="alternate" type="application/rss+xml" title="SitesBrand resources RSS" href="/rss.xml" />
+        <link rel="alternate" type="application/rss+xml" title="SearchForge Media resources RSS" href="/rss.xml" />
       </head>
       <body className="min-h-full" suppressHydrationWarning>
         {children}

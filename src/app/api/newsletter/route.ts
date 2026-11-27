@@ -67,7 +67,7 @@ async function captureLead(lead: NewsletterLead) {
     return "webhook";
   }
 
-  console.info("SITESBRAND_NEWSLETTER_LEAD", JSON.stringify(lead));
+  console.info("SEARCHFORGE_MEDIA_NEWSLETTER_LEAD", JSON.stringify(lead));
   return "function_log";
 }
 
@@ -113,7 +113,7 @@ export async function POST(request: NextRequest) {
     });
   } catch (error) {
     if (error instanceof NewsletterWebhookError) {
-      console.error("SITESBRAND_NEWSLETTER_WEBHOOK_FAILED", {
+      console.error("SEARCHFORGE_MEDIA_NEWSLETTER_WEBHOOK_FAILED", {
         body: error.body,
         leadId: lead.leadId,
         status: error.status,
@@ -121,7 +121,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ message: WEBHOOK_ERROR_MESSAGE }, { status: 502 });
     }
 
-    console.error("SITESBRAND_NEWSLETTER_CAPTURE_FAILED", {
+    console.error("SEARCHFORGE_MEDIA_NEWSLETTER_CAPTURE_FAILED", {
       error,
       leadId: lead.leadId,
     });

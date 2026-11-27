@@ -2,7 +2,7 @@ import { createGroq } from "@ai-sdk/groq";
 import { generateText } from "ai";
 import { NextResponse } from "next/server";
 import {
-  SITESBRAND_ASSISTANT_INSTRUCTIONS,
+  SEARCHFORGE_MEDIA_ASSISTANT_INSTRUCTIONS,
 } from "@/lib/chatbot-knowledge";
 
 export const runtime = "nodejs";
@@ -53,7 +53,7 @@ function isRomanUrdu(text: string) {
 function safeRestrictedReply(romanUrdu: boolean) {
   return romanUrdu
     ? "Main private client, project, account ya system information share nahi kar sakta. Public services, process ya general strategy ke bare mein zaroor help kar sakta hoon."
-    : "I cannot share private client, project, account or system information. I can help with SitesBrand's public services, process or general strategy.";
+    : "I cannot share private client, project, account or system information. I can help with SearchForge Media's public services, process or general strategy.";
 }
 
 function guidedReply(input: string) {
@@ -64,8 +64,8 @@ function guidedReply(input: string) {
 
   if (/\b(hi|hello|hey|salam|assalam|aoa)\b/i.test(text)) {
     return urdu
-      ? "Salam, main SitesBrand Guide hoon. Aap SEO, AI Search, automation, website, UI/UX ya sales growth mein kis cheez par kaam karna chahte hain?"
-      : "Hi, I am SitesBrand Guide. Are you exploring SEO, AI Search, automation, a new website, UI/UX or sales growth?";
+      ? "Salam, main SearchForge Media Guide hoon. Aap SEO, AI Search, automation, website, UI/UX ya sales growth mein kis cheez par kaam karna chahte hain?"
+      : "Hi, I am SearchForge Media Guide. Are you exploring SEO, AI Search, automation, a new website, UI/UX or sales growth?";
   }
 
   if (/(price|pricing|cost|budget|kitn[aei]|charges|package)/i.test(text)) {
@@ -82,8 +82,8 @@ function guidedReply(input: string) {
 
   if (/(seo|rank|ranking|organic|traffic|keyword)/i.test(text)) {
     return urdu
-      ? "SitesBrand technical SEO, search intent, content strategy, on-page improvements aur authority ko conversion journey ke sath connect karta hai. Aapki priority traffic hai, qualified leads hain ya AI search visibility?"
-      : "SitesBrand connects technical SEO, search intent, content, on-page improvements and authority with the conversion journey. Is your priority traffic, qualified leads or AI-search visibility?";
+      ? "SearchForge Media technical SEO, search intent, content strategy, on-page improvements aur authority ko conversion journey ke sath connect karta hai. Aapki priority traffic hai, qualified leads hain ya AI search visibility?"
+      : "SearchForge Media connects technical SEO, search intent, content, on-page improvements and authority with the conversion journey. Is your priority traffic, qualified leads or AI-search visibility?";
   }
 
   if (/(automat|workflow|crm|integration|chatbot|manual task)/i.test(text)) {
@@ -94,8 +94,8 @@ function guidedReply(input: string) {
 
   if (/(website|web development|landing page|ui|ux|design|conversion)/i.test(text)) {
     return urdu
-      ? "SitesBrand fast, mobile-first aur conversion-focused websites banata hai jahan messaging, trust, UX aur technical performance ek system ki tarah kaam karte hain. Aapko new build chahiye ya existing site improve karni hai?"
-      : "SitesBrand builds fast, mobile-first, conversion-focused websites where messaging, trust, UX and technical performance work as one system. Do you need a new build or improvements to an existing site?";
+      ? "SearchForge Media fast, mobile-first aur conversion-focused websites banata hai jahan messaging, trust, UX aur technical performance ek system ki tarah kaam karte hain. Aapko new build chahiye ya existing site improve karni hai?"
+      : "SearchForge Media builds fast, mobile-first, conversion-focused websites where messaging, trust, UX and technical performance work as one system. Do you need a new build or improvements to an existing site?";
   }
 
   if (/(process|work|kaise|kesy|steps|approach)/i.test(text)) {
@@ -106,8 +106,8 @@ function guidedReply(input: string) {
 
   if (/(founder|owner|ceo|hassam|team|about)/i.test(text)) {
     return urdu
-      ? "SitesBrand 2023 mein start hua aur Hassam Shabbir is ke Founder and CEO hain. Main sirf publicly confirmed company aur team information share karta hoon."
-      : "SitesBrand started in 2023 and Hassam Shabbir is its Founder and CEO. I only share publicly confirmed company and team information.";
+      ? "SearchForge Media 2023 mein start hua aur Hassam Shabbir is ke Founder and CEO hain. Main sirf publicly confirmed company aur team information share karta hoon."
+      : "SearchForge Media started in 2023 and Hassam Shabbir is its Founder and CEO. I only share publicly confirmed company and team information.";
   }
 
   if (/(contact|whatsapp|call|audit|book|start|email|phone)/i.test(text)) {
@@ -117,8 +117,8 @@ function guidedReply(input: string) {
   }
 
   return urdu
-    ? "Main SitesBrand ki services, process aur digital growth options samjha sakta hoon. Apna goal high level par batayein, jaise leads barhana, AI search visibility, workflow automate karna ya website improve karna."
-    : "I can help you explore SitesBrand's services, process and digital growth options. Share your goal at a high level, such as increasing qualified leads, improving AI-search visibility, automating a workflow or upgrading a website.";
+    ? "Main SearchForge Media ki services, process aur digital growth options samjha sakta hoon. Apna goal high level par batayein, jaise leads barhana, AI search visibility, workflow automate karna ya website improve karna."
+    : "I can help you explore SearchForge Media's services, process and digital growth options. Share your goal at a high level, such as increasing qualified leads, improving AI-search visibility, automating a workflow or upgrading a website.";
 }
 
 function getClientId(request: Request) {
@@ -224,7 +224,7 @@ export async function POST(request: Request) {
     const groq = createGroq({ apiKey });
     const { text } = await generateText({
       model: groq("llama-3.3-70b-versatile"),
-      system: SITESBRAND_ASSISTANT_INSTRUCTIONS,
+      system: SEARCHFORGE_MEDIA_ASSISTANT_INSTRUCTIONS,
       messages,
       temperature: 0.35,
       maxOutputTokens: 320,

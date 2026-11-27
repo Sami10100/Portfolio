@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { ServicesPage } from "@/components/services-page";
 import { siteConfig } from "@/config/site";
 import "./services.css";
@@ -7,12 +7,12 @@ import "./services.css";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Explore SitesBrand services for AI Search Optimization, GEO, AEO, SEO, automation, web development, UI/UX design, and lead generation.",
+    "Explore SearchForge Media services for AI Search Optimization, GEO, AEO, SEO, automation, web development, UI/UX design, and lead generation.",
   alternates: {
     canonical: "/services",
   },
   openGraph: {
-    title: "SitesBrand Services | AI Search, SEO, Automation & Web Growth",
+    title: "SearchForge Media Services | AI Search, SEO, Automation & Web Growth",
     description:
       "Digital growth systems built for search visibility, AI discovery, conversion, automation, and scalable business outcomes.",
     url: "/services",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: "/assets/services/1.webp",
         width: 1188,
         height: 1188,
-        alt: "SitesBrand services growth system",
+        alt: "SearchForge Media services growth system",
       },
     ],
   },
@@ -41,7 +41,7 @@ const servicesSchema = {
     {
       "@type": "CollectionPage",
       "@id": `${siteConfig.siteUrl}/services#webpage`,
-      name: "SitesBrand Services",
+      name: "SearchForge Media Services",
       url: `${siteConfig.siteUrl}/services`,
       description: metadata.description,
       isPartOf: { "@id": `${siteConfig.siteUrl}/#website` },
@@ -70,7 +70,7 @@ const servicesSchema = {
     {
       "@type": "ItemList",
       "@id": `${siteConfig.siteUrl}/services#service-list`,
-      name: "SitesBrand Services",
+      name: "SearchForge Media Services",
       url: `${siteConfig.siteUrl}/services`,
       itemListElement: services.map(([name, href], index) => ({
         "@type": "ListItem",
@@ -93,9 +93,9 @@ const servicesSchema = {
 export default function ServicesRoute() {
   return (
     <>
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <ServicesPage />
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

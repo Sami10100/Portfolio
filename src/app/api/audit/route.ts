@@ -49,7 +49,7 @@ async function fetchHtml(url: string): Promise<string> {
       signal: controller.signal,
       headers: {
         "User-Agent":
-          "Mozilla/5.0 (compatible; SitesBrandAuditBot/1.0; +https://sitesbrand.com)",
+          "Mozilla/5.0 (compatible; SearchForge MediaAuditBot/1.0; +https://searchforgemedia.com)",
         Accept: "text/html,application/xhtml+xml",
         "Accept-Language": "en-US,en;q=0.9",
       },

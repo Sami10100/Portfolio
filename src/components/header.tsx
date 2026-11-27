@@ -88,7 +88,7 @@ export function Header() {
   return (
     <header className="nav-shell" style={{ boxShadow: scrolled ? "0 10px 30px -16px rgba(26,27,65,.3)" : "none" }}>
       <nav className="sb-container flex items-center gap-7 px-7 py-[14px]">
-        <Link href="/" className="shrink-0 text-inherit no-underline" aria-label="SitesBrand home">
+        <Link href="/" className="shrink-0 text-inherit no-underline" aria-label="SearchForge Media home">
           <Logo />
         </Link>
 

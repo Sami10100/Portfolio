@@ -85,7 +85,7 @@ export function GeoChecklistGate() {
       <div className="grid gap-0 md:grid-cols-[.95fr_1.05fr]">
         <div className="bg-[radial-gradient(circle_at_50%_12%,rgba(0,229,255,.18),transparent_42%),linear-gradient(180deg,#102f3d_0%,#0a1424_100%)] p-6 md:p-8">
           <Image
-            alt="Cover of The GEO Accountability Checklist by SitesBrand"
+            alt="Cover of The GEO Accountability Checklist by SearchForge Media"
             className="mx-auto h-auto w-full max-w-[245px] rounded-[12px] shadow-[0_24px_70px_-38px_rgba(0,0,0,.9)]"
             height={842}
             sizes="245px"

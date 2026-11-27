@@ -45,7 +45,7 @@ export const caseStudies: readonly CaseStudy[] = [
     eyebrow: "Featured launch story",
     headline: "From a blank canvas to search and AI visibility in 21 days.",
     summary:
-      "SitesBrand planned, designed, wrote, and developed ForensicPsychology.pro as a custom Astro website—then built its SEO, AEO, and GEO foundations into the launch instead of treating discoverability as an afterthought.",
+      "SearchForge Media planned, designed, wrote, and developed ForensicPsychology.pro as a custom Astro website—then built its SEO, AEO, and GEO foundations into the launch instead of treating discoverability as an afterthought.",
     challenge:
       "The project needed more than a polished publishing site. It needed a fast, technically clean knowledge platform that could explain a specialist subject clearly, earn early search visibility, and remain easy for search and generative systems to interpret.",
     approach:
@@ -111,7 +111,7 @@ export const caseStudies: readonly CaseStudy[] = [
     eyebrow: "Algorithm recovery story",
     headline: "Restoring search momentum after an algorithm hit.",
     summary:
-      "Accessify had lost search momentum after a Google update. SitesBrand combined SEO, AEO, and GEO work to rebuild the site's discoverability across traditional and generative search surfaces.",
+      "Accessify had lost search momentum after a Google update. SearchForge Media combined SEO, AEO, and GEO work to rebuild the site's discoverability across traditional and generative search surfaces.",
     challenge:
       "The site was no longer earning the visibility it needed. The work had to go beyond chasing a single keyword or update: Accessify needed clearer search foundations, stronger content signals, and a structure that modern discovery systems could interpret.",
     approach:

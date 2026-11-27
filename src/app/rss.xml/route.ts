@@ -5,7 +5,7 @@ const updated = "Fri, 10 Jul 2026 00:00:00 GMT";
 
 const items = [
   {
-    title: "SitesBrand Blog for SEO, AEO, GEO, and Digital Growth",
+    title: "SearchForge Media Blog for SEO, AEO, GEO, and Digital Growth",
     path: "/resources/blog",
     description:
       "Practical articles on AI search optimization, answer engine optimization, SEO strategy, automation, and conversion-focused web growth.",
@@ -16,16 +16,16 @@ const items = [
     description: post.description,
   })),
   {
-    title: "SitesBrand Guides and eBooks for GEO, SEO, and AI Search",
+    title: "SearchForge Media Guides and eBooks for GEO, SEO, and AI Search",
     path: "/resources/guides",
     description:
-      "Published SitesBrand resources including The GEO Accountability Checklist and the modern search optimization eBook for SEO, AEO, GEO, AIO, and SXO.",
+      "Published SearchForge Media resources including The GEO Accountability Checklist and the modern search optimization eBook for SEO, AEO, GEO, AIO, and SXO.",
   },
   {
-    title: "SitesBrand Tools for SEO, AI Search, and Growth Operations",
+    title: "SearchForge Media Tools for SEO, AI Search, and Growth Operations",
     path: "/resources/tools",
     description:
-      "Published SitesBrand tools for SEO, AI search readiness, conversion, and growth operations.",
+      "Published SearchForge Media tools for SEO, AI search readiness, conversion, and growth operations.",
   },
 ];
 
@@ -43,7 +43,7 @@ export function GET() {
   <channel>
     <title>${escapeXml(siteConfig.name)} Resources</title>
     <link>${siteConfig.siteUrl}</link>
-    <description>${escapeXml("SEO, AI search, automation, and conversion resources from SitesBrand.")}</description>
+    <description>${escapeXml("SEO, AI search, automation, and conversion resources from SearchForge Media.")}</description>
     <language>en-us</language>
     <lastBuildDate>${updated}</lastBuildDate>
     ${items

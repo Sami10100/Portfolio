@@ -37,7 +37,7 @@ export function AuditRequestForm() {
         ? `audit-${crypto.randomUUID()}`
         : `audit-${Date.now()}`;
     const message = [
-      "Hi SitesBrand, I would like a free growth audit.",
+      "Hi SearchForge Media, I would like a free growth audit.",
       `Name: ${name}`,
       `Email: ${email}`,
       `Website: ${website}`,

@@ -1,7 +1,7 @@
 export const siteConfig = {
-  name: "SitesBrand",
-  siteUrl: "https://www.sitesbrand.com",
-  email: "info@sitesbrand.com",
+  name: "SearchForge Media",
+  siteUrl: "https://searchforgemedia.com",
+  email: "info@searchforgemedia.com",
   phone: "+92 317 870 2551",
   calendlyUrl: "https://calendly.com/hassamshabbir/30min",
   whatsappUrl: "https://wa.me/923178702551",
@@ -147,23 +147,23 @@ export const cases = [
 
 export const testimonials = [
   {
-    quote: "SitesBrand transformed our digital presence. Within 90 days, we saw a 3X increase in organic leads and a massive boost in conversions.",
+    quote: "SearchForge Media transformed our digital presence. Within 90 days, we saw a 3X increase in organic leads and a massive boost in conversions.",
     name: "Ayesha Malik",
     role: "Head of Growth",
   },
   {
-    quote: "The team at SitesBrand doesn't just deliver - they engineer growth. Our ROI improved by 210% in under 6 months.",
+    quote: "The team at SearchForge Media doesn't just deliver - they engineer growth. Our ROI improved by 210% in under 6 months.",
     name: "Hassan Raza",
     role: "Co-Founder & CEO",
     featured: true,
   },
   {
-    quote: "From strategy to execution, SitesBrand delivered beyond expectations. Their automation solutions saved us 120+ hours every month.",
+    quote: "From strategy to execution, SearchForge Media delivered beyond expectations. Their automation solutions saved us 120+ hours every month.",
     name: "Daniel Smith",
     role: "Marketing Director",
   },
   {
-    quote: "SitesBrand rebuilt our entire funnel with psychology-driven design. Conversions climbed steadily - and never looked back.",
+    quote: "SearchForge Media rebuilt our entire funnel with psychology-driven design. Conversions climbed steadily - and never looked back.",
     name: "Mei Tanaka",
     role: "VP Marketing",
   },
@@ -171,8 +171,8 @@ export const testimonials = [
 
 export const faqs = [
   [
-    "What exactly does SitesBrand do?",
-    "SitesBrand is a digital growth agency. We combine psychology, design, AI, automation, SEO, development, and sales systems into one engine - built to attract the right audience, convert them into customers, and scale your revenue predictably. In short: we don't just build websites, we build growth systems.",
+    "What exactly does SearchForge Media do?",
+    "SearchForge Media is a digital growth agency. We combine psychology, design, AI, automation, SEO, development, and sales systems into one engine - built to attract the right audience, convert them into customers, and scale your revenue predictably. In short: we don't just build websites, we build growth systems.",
   ],
   [
     "How is AI Search Optimization (AEO/GEO) different from traditional SEO?",

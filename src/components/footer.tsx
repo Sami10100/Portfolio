@@ -9,11 +9,11 @@ export function Footer() {
       <div className="sb-container">
         <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1.5fr]">
           <div>
-            <Link href="/" className="inline-flex text-inherit no-underline" aria-label="SitesBrand home">
+            <Link href="/" className="inline-flex text-inherit no-underline" aria-label="SearchForge Media home">
               <Logo />
             </Link>
             <p className="mt-4 max-w-[280px] text-[13px] leading-[1.7] text-[#5b5d77]">
-              SitesBrand builds psychology-led, design-forward, AI-powered growth systems for ambitious brands.
+              SearchForge Media builds psychology-led, design-forward, AI-powered growth systems for ambitious brands.
             </p>
           </div>
 
@@ -36,7 +36,7 @@ export function Footer() {
         </div>
 
         <div className="mt-9 flex flex-wrap items-center justify-between gap-4 border-t border-[rgba(26,27,65,.08)] pt-5">
-          <p className="m-0 text-[13px] text-[#5b5d77]">© 2026 SitesBrand. All rights reserved.</p>
+          <p className="m-0 text-[13px] text-[#5b5d77]">© 2026 SearchForge Media. All rights reserved.</p>
           <div className="flex gap-5">
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((label) => (
               <a key={label} className="text-[13px] text-[#5b5d77] no-underline" href="#">

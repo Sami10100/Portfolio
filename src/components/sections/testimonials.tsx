@@ -25,7 +25,7 @@ export function Testimonials() {
               Testimonials<span className="text-[#FF6F59]">.</span>
             </h2>
             <p className="mt-4 text-[14.5px] leading-[1.7] text-[#9aa0c4]">
-              Real results. Real partners. Real growth. See how ambitious brands trust SitesBrand to build, optimize, and scale with confidence.
+              Real results. Real partners. Real growth. See how ambitious brands trust SearchForge Media to build, optimize, and scale with confidence.
             </p>
             <div className="mt-6 flex items-center gap-4">
               <div className="font-display text-[28px] font-extrabold">

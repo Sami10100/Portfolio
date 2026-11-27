@@ -3,7 +3,7 @@ import { LegalPage, type LegalSection } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Cookie Policy",
-  description: "How SitesBrand uses cookies, local storage, and similar browser technologies.",
+  description: "How SearchForge Media uses cookies, local storage, and similar browser technologies.",
   alternates: { canonical: "/legal/cookies" },
 };
 
@@ -15,7 +15,7 @@ const sections: LegalSection[] = [
     ],
   },
   {
-    title: "What SitesBrand currently uses",
+    title: "What SearchForge Media currently uses",
     items: [
       <><strong>Consent preference:</strong> the key <code>sitesbrand-consent-v1</code> is stored in local storage so the website remembers whether you selected essential-only or allowed optional categories.</>,
       <><strong>Hosting and security:</strong> infrastructure providers may use request logs or strictly necessary technologies to deliver pages, prevent abuse, and maintain security.</>,
@@ -35,13 +35,13 @@ const sections: LegalSection[] = [
     title: "Your consent choices",
     paragraphs: [
       "On your first visit, you can choose essential-only or allow optional categories. The two choices are presented with equal prominence. You can later reopen Cookie preferences from the fixed control at the bottom of the website.",
-      "Changing your preference affects technologies controlled by SitesBrand after that change. It cannot automatically remove information already sent directly to an external service you chose to open.",
+      "Changing your preference affects technologies controlled by SearchForge Media after that change. It cannot automatically remove information already sent directly to an external service you chose to open.",
     ],
   },
   {
     title: "External websites",
     paragraphs: [
-      "Calendly, WhatsApp, LinkedIn, Facebook, and other linked websites may place their own cookies after you visit them. Their cookie and privacy practices are controlled by those providers, not by the SitesBrand consent panel.",
+      "Calendly, WhatsApp, LinkedIn, Facebook, and other linked websites may place their own cookies after you visit them. Their cookie and privacy practices are controlled by those providers, not by the SearchForge Media consent panel.",
     ],
   },
   {

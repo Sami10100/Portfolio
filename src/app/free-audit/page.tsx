@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import AuditForm from "@/components/AuditForm";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 import "./free-audit.css";
 
 export const metadata: Metadata = {
-  title: "Free Website Audit + GEO Checklist | SitesBrand",
+  title: "Free Website Audit + GEO Checklist | SearchForge Media",
   description:
     "Get an instant free website audit and the GEO Accountability Checklist for vetting AI-search, SEO, AEO, and GEO agency claims with measurable proof.",
   alternates: { canonical: "/free-audit" },
   openGraph: {
-    title: "Free Website Audit + GEO Accountability Checklist | SitesBrand",
+    title: "Free Website Audit + GEO Accountability Checklist | SearchForge Media",
     description: "Instant SEO, speed, AI-readiness audit plus a buyer checklist for vetting GEO and AI-search agency claims.",
     type: "website",
   },
@@ -96,9 +96,9 @@ export default function FreeAuditPage() {
 
   return (
     <>
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <AuditForm />
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       {schemas.map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       ))}

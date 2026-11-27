@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "SitesBrand",
-    short_name: "SitesBrand",
+    name: "SearchForge Media",
+    short_name: "SearchForge Media",
     description:
-      "SitesBrand builds SEO, AI search optimization, automation, web development, and conversion-focused growth systems.",
+      "SearchForge Media builds SEO, AI search optimization, automation, web development, and conversion-focused growth systems.",
     start_url: "/",
     scope: "/",
     display: "standalone",

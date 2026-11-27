@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 import { SxoMasterClient } from "./sxo-master-client";
 import "./sxo-master.css";
@@ -86,7 +86,7 @@ function schema() {
           "@type": "Offer",
           availability: "https://schema.org/PreOrder",
           url: `${siteConfig.siteUrl}/contact`,
-          description: "Early access and licensing. Contact SitesBrand for pricing.",
+          description: "Early access and licensing. Contact SearchForge Media for pricing.",
         },
         featureList: [
           "SEO Content Analysis",
@@ -135,9 +135,9 @@ function schema() {
 export default function SxoMasterPage() {
   return (
     <>
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <SxoMasterClient />
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema()).replace(/</g, "\\u003c") }}

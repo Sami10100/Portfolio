@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { author, blogPosts, getBlogPost, getBlogPostPrimaryImage } from "@/content/blog-posts";
 import { siteConfig } from "@/config/site";
 import "./article.css";
@@ -74,7 +74,7 @@ function articleSchema(post: BlogPost) {
       },
       reviewedBy: {
         "@type": "Organization",
-        name: "SitesBrand Growth Strategy",
+        name: "SearchForge Media Growth Strategy",
         url: siteConfig.siteUrl,
       },
       publisher: {
@@ -152,7 +152,7 @@ function ArticleCta({ variant }: { variant: "audit" | "strategy" }) {
     <aside className="sb-article-cta">
       <div>
         <p>{isAudit ? "Find the biggest growth blockers" : "Turn the roadmap into execution"}</p>
-        <h2>{isAudit ? "Get a free SEO, AI search, and SXO audit." : "Book a strategy call with SitesBrand."}</h2>
+        <h2>{isAudit ? "Get a free SEO, AI search, and SXO audit." : "Book a strategy call with SearchForge Media."}</h2>
       </div>
       <div>
         <Link className="sb-cta-primary" href={isAudit ? "/free-audit" : siteConfig.calendlyUrl} target={isAudit ? undefined : "_blank"} rel={isAudit ? undefined : "noopener noreferrer"}>
@@ -210,7 +210,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
 
   return (
     <div className="sb-article-page">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main>
         <header className="sb-article-hero">
           <div className="sb-article-wrap">
@@ -231,7 +231,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
               </span>
               <span className="sb-reviewed">
                 <span className="sb-check" aria-hidden="true">✓</span>
-                Reviewed by <Link href="#author">SitesBrand Growth Strategy</Link>
+                Reviewed by <Link href="#author">SearchForge Media Growth Strategy</Link>
               </span>
             </div>
             <div className="sb-article-hero-image">
@@ -360,10 +360,10 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
 
               <aside id="author" className="sb-author-box">
                 <div className="sb-author-photo">
-                  <Image src={author.image} alt={`${author.name}, SitesBrand author`} width={220} height={220} sizes="110px" />
+                  <Image src={author.image} alt={`${author.name}, SearchForge Media author`} width={220} height={220} sizes="110px" />
                 </div>
                 <div>
-                  <p className="sb-author-label">Written and reviewed for SitesBrand</p>
+                  <p className="sb-author-label">Written and reviewed for SearchForge Media</p>
                   <h2>{author.name}</h2>
                   <h3>{author.role}</h3>
                   <p>{author.bio}</p>
@@ -380,7 +380,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
           </div>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       {schemas.map((schema, index) => (
         <script
           key={index}

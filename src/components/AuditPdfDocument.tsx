@@ -574,14 +574,14 @@ export default function AuditPdfDocument({ data }: { data: AuditResult }) {
 
   return (
     <Document
-      title={`SitesBrand Audit — ${domain}`}
-      author="SitesBrand"
+      title={`SearchForge Media Audit — ${domain}`}
+      author="SearchForge Media"
       subject="Free Website Audit Report"
     >
       <Page size="A4" style={s.page}>
         {/* ── Header ── */}
         <View style={s.header}>
-          <Text style={s.brand}>SitesBrand</Text>
+          <Text style={s.brand}>SearchForge Media</Text>
           <Text style={s.reportTitle}>Free Website Audit Report</Text>
           <Text style={s.headerUrl}>{data.url}</Text>
           <Text style={s.headerDate}>
@@ -601,7 +601,7 @@ export default function AuditPdfDocument({ data }: { data: AuditResult }) {
           <View style={s.cta}>
             <Text style={s.ctaTitle}>Want an expert to fix these issues?</Text>
             <Text style={s.ctaSub}>
-              Book a free 30-minute strategy call with the SitesBrand team.
+              Book a free 30-minute strategy call with the SearchForge Media team.
             </Text>
             <Link src={process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/hassamshabbir/30min"}>
               <View style={s.ctaBtn}>
@@ -615,7 +615,7 @@ export default function AuditPdfDocument({ data }: { data: AuditResult }) {
         <Text
           style={s.pageNum}
           render={({ pageNumber, totalPages }) =>
-            `SitesBrand Audit Report  |  Page ${pageNumber} of ${totalPages}`
+            `SearchForge Media Audit Report  |  Page ${pageNumber} of ${totalPages}`
           }
           fixed
         />

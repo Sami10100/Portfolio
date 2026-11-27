@@ -21,7 +21,7 @@ export function Logo({
     <span className={`inline-flex items-center text-inherit ${className}`}>
       <Image
         src={src}
-        alt="SitesBrand"
+        alt="SearchForge Media"
         width={width}
         height={height}
         preload

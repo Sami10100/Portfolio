@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 
 const path = "/resources/tools";
@@ -11,7 +11,7 @@ const toolScreenshot = "/assets/tools/sxo-master-dashboard.webp";
 const tool = {
   title: "SXO Master",
   description:
-    "A SitesBrand WordPress tool for checking SEO, AEO, GEO, AIO, user experience, and conversion readiness in one audit dashboard.",
+    "A SearchForge Media WordPress tool for checking SEO, AEO, GEO, AIO, user experience, and conversion readiness in one audit dashboard.",
   href: "/resources/tools/sxo-master",
   image: toolScreenshot,
   imageAlt: "SXO Master WordPress dashboard showing SEO, AEO, GEO, AIO, and SXO audit scores",
@@ -22,19 +22,19 @@ const tool = {
 const tools = [tool];
 
 const faqs = [
-  ["What is SXO Master?", "SXO Master is a SitesBrand tool page for a WordPress plugin that audits SEO, AEO, GEO, AIO, SXO, UX, technical signals, and conversion readiness."],
+  ["What is SXO Master?", "SXO Master is a SearchForge Media tool page for a WordPress plugin that audits SEO, AEO, GEO, AIO, SXO, UX, technical signals, and conversion readiness."],
   ["Why does the tools card use this image?", "The tools card uses the actual SXO Master dashboard screenshot from the tool page, not a generic blog image."],
   ["Does this page include tool schema?", "Yes. It includes CollectionPage, SoftwareApplication, BreadcrumbList, and FAQPage JSON-LD for search engines and AI crawlers."],
-  ["Is SXO Master available as a public download?", "The current page presents the product and early access path. Users can open the tool page or request access through SitesBrand."],
+  ["Is SXO Master available as a public download?", "The current page presents the product and early access path. Users can open the tool page or request access through SearchForge Media."],
 ] as const;
 
 export const metadata: Metadata = {
   title: "Tools",
   description:
-    "Free SitesBrand tools for SEO, AEO, GEO, AIO, SXO, AI search readiness, and growth operations.",
+    "Free SearchForge Media tools for SEO, AEO, GEO, AIO, SXO, AI search readiness, and growth operations.",
   alternates: { canonical: path },
   openGraph: {
-    title: "SitesBrand Tools",
+    title: "SearchForge Media Tools",
     description:
       "Practical tools for modern search optimization, AI visibility, technical SEO, conversion, and lead automation.",
     url: path,
@@ -52,7 +52,7 @@ function schemas() {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "@id": `${url}#collection`,
-      name: "SitesBrand Tools",
+      name: "SearchForge Media Tools",
       description: metadata.description,
       url,
       dateModified: updated,
@@ -152,18 +152,18 @@ export default function ToolsResourcesPage() {
 
   return (
     <div className="min-h-screen bg-[#f5f7fb] text-[#1a1b41]">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main>
         <section className="bg-[radial-gradient(circle_at_50%_0%,rgba(0,229,255,.13),transparent_34%),linear-gradient(180deg,#090d1e_0%,#070819_100%)] px-5 py-16 sm:px-7 sm:py-24">
           <div className="mx-auto max-w-[1180px] text-center">
-            <p className="text-[12px] font-black uppercase tracking-[.18em] text-[#00e5ff]">SitesBrand Resources</p>
+            <p className="text-[12px] font-black uppercase tracking-[.18em] text-[#00e5ff]">SearchForge Media Resources</p>
             <h1 className="font-display mt-4 text-[clamp(44px,7vw,76px)] font-extrabold leading-[.96]">
               <span className="bg-gradient-to-r from-[#00e5ff] to-[#ff6f59] bg-clip-text text-transparent">Growth</span>
               <br />
               Tools
             </h1>
             <p className="mx-auto mt-5 max-w-[720px] text-[17px] leading-8 text-[#aeb6d5]">
-              SitesBrand tools for SEO, AI search, WordPress, conversion, and modern search experience optimization.
+              SearchForge Media tools for SEO, AI search, WordPress, conversion, and modern search experience optimization.
             </p>
           </div>
         </section>
@@ -197,7 +197,7 @@ export default function ToolsResourcesPage() {
             <div>
               <p className="text-[12px] font-black uppercase tracking-[.16em] text-[#00e5ff]">Need a real audit?</p>
               <h2 className="font-display mt-2 text-[clamp(26px,4vw,42px)] font-extrabold">Use tools, then prioritize what matters.</h2>
-              <p className="mt-3 max-w-[680px] text-[15px] leading-7 text-[#aeb6d5]">Get a free SitesBrand audit to turn SXO findings into a practical growth roadmap.</p>
+              <p className="mt-3 max-w-[680px] text-[15px] leading-7 text-[#aeb6d5]">Get a free SearchForge Media audit to turn SXO findings into a practical growth roadmap.</p>
             </div>
             <div className="flex flex-wrap gap-3 md:justify-end">
               <Link className="inline-flex min-h-12 items-center justify-center rounded-[12px] bg-gradient-to-r from-[#00e5ff] to-[#35d4ff] px-6 text-[14px] font-black text-[#070819] no-underline shadow-[0_18px_38px_-18px_rgba(0,229,255,.8)] transition hover:-translate-y-0.5" href="/free-audit">
@@ -224,7 +224,7 @@ export default function ToolsResourcesPage() {
           </div>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       {pageSchemas.map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       ))}

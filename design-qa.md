@@ -15,7 +15,7 @@
 - Mobile stacks the same content without horizontal overflow. Headline scale was reduced after QA so the first viewport is not overly crowded.
 - White-background assets were removed from the process section. Process now uses clean dark WebP assets: `18.webp`, `7.webp`, `16.webp`, `5.webp`, and `20.webp`.
 - Core service cards retain the supplied dark/neon design direction and now use direct eager WebP assets from `/assets/services/cards/*`, so the card visuals load visibly instead of blank lazy placeholders.
-- Shared site header and footer use the official transparent SitesBrand wordmark/icon assets. The homepage generated header Services link and mobile Services link point to `/services`.
+- Shared site header and footer use the official transparent SearchForge Media wordmark/icon assets. The homepage generated header Services link and mobile Services link point to `/services`.
 - Official brand logos were converted to WebP and rendered in a repeated glass marquee strip.
 
 ## Interaction Checks

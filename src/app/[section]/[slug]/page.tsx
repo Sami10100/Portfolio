@@ -25,7 +25,7 @@ const pages: Record<string, HoldingPageData> = {
     eyebrow: "Flagship Service",
     title: "AI Search Optimization for answer engines",
     description:
-      "SitesBrand helps ambitious brands become easier for Google AI Overviews, ChatGPT, Gemini, Perplexity, and traditional search engines to understand, trust, and recommend.",
+      "SearchForge Media helps ambitious brands become easier for Google AI Overviews, ChatGPT, Gemini, Perplexity, and traditional search engines to understand, trust, and recommend.",
     index: true,
     summary:
       "AI Search Optimization combines SEO, entity clarity, structured data, answer-first content, and authority signals so your brand can show up when buyers ask AI tools who to trust.",
@@ -63,7 +63,7 @@ const pages: Record<string, HoldingPageData> = {
     eyebrow: "Organic Growth",
     title: "SEO systems built for qualified demand",
     description:
-      "SitesBrand builds SEO systems that connect technical health, content strategy, authority signals, and conversion-focused landing pages into one growth engine.",
+      "SearchForge Media builds SEO systems that connect technical health, content strategy, authority signals, and conversion-focused landing pages into one growth engine.",
     index: true,
     summary:
       "Our SEO work is designed to attract buyers with intent, answer their questions clearly, and move them toward a practical next step instead of chasing traffic for its own sake.",
@@ -101,7 +101,7 @@ const pages: Record<string, HoldingPageData> = {
     eyebrow: "Web + Automation",
     title: "Websites and automations that turn attention into action",
     description:
-      "SitesBrand designs and develops fast, trustworthy web experiences connected to the automations, forms, CRM flows, and reporting systems that help teams scale.",
+      "SearchForge Media designs and develops fast, trustworthy web experiences connected to the automations, forms, CRM flows, and reporting systems that help teams scale.",
     index: true,
     summary:
       "We do not treat websites as static brochures. We build digital systems that clarify your offer, guide visitors, capture demand, and reduce manual work behind the scenes.",
@@ -137,7 +137,7 @@ const pages: Record<string, HoldingPageData> = {
   },
   "resources/blog": {
     eyebrow: "Insights",
-    title: "The SitesBrand blog is taking shape",
+    title: "The SearchForge Media blog is taking shape",
     description: "Fresh thinking on SEO, AI search, automation, conversion, and digital growth is on the way.",
   },
   "resources/guides": {
@@ -153,7 +153,7 @@ const pages: Record<string, HoldingPageData> = {
   "resources/news": {
     eyebrow: "Updates",
     title: "News and updates are coming soon",
-    description: "This space will hold SitesBrand announcements, launches, partnerships, and useful industry updates.",
+    description: "This space will hold SearchForge Media announcements, launches, partnerships, and useful industry updates.",
   },
   "company/careers": {
     eyebrow: "Careers",
@@ -168,12 +168,12 @@ const pages: Record<string, HoldingPageData> = {
   "social/x": {
     eyebrow: "Social",
     title: "Our X profile is not live yet",
-    description: "Follow SitesBrand on LinkedIn for current insights and announcements, or contact us directly to start a conversation.",
+    description: "Follow SearchForge Media on LinkedIn for current insights and announcements, or contact us directly to start a conversation.",
   },
   "social/tiktok": {
     eyebrow: "Social",
     title: "Our TikTok profile is not live yet",
-    description: "Follow SitesBrand on LinkedIn for current insights and announcements, or contact us directly to start a conversation.",
+    description: "Follow SearchForge Media on LinkedIn for current insights and announcements, or contact us directly to start a conversation.",
   },
 };
 
@@ -194,7 +194,7 @@ export async function generateMetadata({ params }: HoldingPageProps): Promise<Me
     },
     openGraph: page.index
       ? {
-          title: `${page.title} | SitesBrand`,
+          title: `${page.title} | SearchForge Media`,
           description: page.description,
           url: `/${section}/${slug}`,
           type: "website",

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 import { caseStudies, getCaseStudy } from "@/content/case-studies";
 import "../case-studies.css";
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: CaseStudyPageProps): Promise<
     description: study.summary,
     alternates: { canonical: path },
     openGraph: {
-      title: `${study.name} Case Study | SitesBrand`,
+      title: `${study.name} Case Study | SearchForge Media`,
       description: study.summary,
       url: path,
       type: "article",
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: CaseStudyPageProps): Promise<
     },
     twitter: {
       card: "summary_large_image",
-      title: `${study.name} Case Study | SitesBrand`,
+      title: `${study.name} Case Study | SearchForge Media`,
       description: study.summary,
       images: [`${siteConfig.siteUrl}${primaryEvidence.src}`],
     },
@@ -77,7 +77,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
 
   return (
     <div className="case-site-shell" style={{ "--story-accent": study.accent } as React.CSSProperties}>
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main>
         <section className="case-detail-hero">
           <div className="case-page-wrap">
@@ -126,7 +126,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
             </div>
 
             <div className="case-work-grid">
-              <div><p className="case-eyebrow case-eyebrow-dark">What SitesBrand delivered</p><h2>The work behind the result.</h2></div>
+              <div><p className="case-eyebrow case-eyebrow-dark">What SearchForge Media delivered</p><h2>The work behind the result.</h2></div>
               <ol>{study.work.map((item, index) => <li key={item}><span>{String(index + 1).padStart(2, "0")}</span><p>{item}</p></li>)}</ol>
             </div>
 
@@ -166,7 +166,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           </div>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
     </div>
   );

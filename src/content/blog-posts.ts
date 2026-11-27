@@ -212,7 +212,7 @@ export const blogPosts: BlogPost[] = [
                   "Content marketing without SEO can become a publishing calendar filled with opinions, trends, and internal priorities. SEO brings audience demand into the process.",
                   "Instead of asking, “What should we post this week?” an integrated team asks, “Which audience problem should we own, and what content is required to become the best answer?”",
                   "That shift leads to topic clusters, stronger internal linking, better content briefs, and clearer conversion paths. It also helps avoid isolated blog posts that attract traffic but do not support business goals.",
-                  "If you are building a broader knowledge base around SEO, AI search, automation, and digital growth, the [SitesBrand blog](/resources/blog) and [SEO tools guide](/resources/blog/best-search-engine-optimization-tools-for-2026) are designed around that kind of connected growth thinking.",
+                  "If you are building a broader knowledge base around SEO, AI search, automation, and digital growth, the [SearchForge Media blog](/resources/blog) and [SEO tools guide](/resources/blog/best-search-engine-optimization-tools-for-2026) are designed around that kind of connected growth thinking.",
                   "Social media gets better source material:",
                   "Social teams often need a constant stream of ideas. SEO research provides a reliable source of them.",
                   "A single search-optimized guide can become multiple LinkedIn posts, short videos, carousels, email snippets, or discussion prompts. Search data also reveals the exact questions people ask, which can make social content feel more practical and timely.",
@@ -328,7 +328,7 @@ export const blogPosts: BlogPost[] = [
               "body": [
                   "SEO performs best when it is connected to the rest of your marketing. Digital marketing performs best when it is guided by real search intent and buyer behavior.",
                   "If your current strategy feels fragmented, with one team focused on rankings, another on ads, another on design, and another on sales, the opportunity is to bring the system together.",
-                  "SitesBrand helps ambitious brands connect [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), web development, and [conversion-focused design](/services/ui-ux-design) into strategy-led growth systems. If you want to uncover the gaps in your current funnel, start with a [free audit](/free-audit) and identify where SEO and digital marketing can work harder together."
+                  "SearchForge Media helps ambitious brands connect [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), web development, and [conversion-focused design](/services/ui-ux-design) into strategy-led growth systems. If you want to uncover the gaps in your current funnel, start with a [free audit](/free-audit) and identify where SEO and digital marketing can work harder together."
               ]
           }
       ],
@@ -528,7 +528,7 @@ export const blogPosts: BlogPost[] = [
                   "Traffic is only valuable if the page gives visitors a clear next step. This is why modern SEO services should overlap with conversion strategy, UX, copywriting, and web development.",
                   "A visitor who lands on a page should quickly understand where they are, why the page is relevant, what problem is being solved, and what action to take next. If the page is vague, cluttered, slow, or disconnected from the search intent, the business may pay for SEO activity without capturing the full value of organic demand.",
                   "Conversion-focused SEO looks at page structure, messaging, trust signals, calls to action, forms, internal links, and offer alignment. A service page targeting high-intent searches might need proof points, clear positioning, client outcomes, a concise process, and a frictionless way to book a call. An educational article might need internal paths to related service pages, downloadable resources, newsletter capture, or contextual invitations to speak with an expert.",
-                  "This is one reason SitesBrand approaches growth through [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), [design](/services/ui-ux-design), and development rather than treating SEO as an isolated task. When organic visibility connects to a persuasive website and clear follow-up systems, SEO has a better chance of turning into revenue."
+                  "This is one reason SearchForge Media approaches growth through [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), [design](/services/ui-ux-design), and development rather than treating SEO as an isolated task. When organic visibility connects to a persuasive website and clear follow-up systems, SEO has a better chance of turning into revenue."
               ]
           },
           {
@@ -600,7 +600,7 @@ export const blogPosts: BlogPost[] = [
               "body": [
                   "In 2026, organic discovery is no longer limited to traditional blue links. Buyers use search engines, AI assistants, answer boxes, summaries, review platforms, communities, and comparison content to evaluate brands.",
                   "That does not make SEO less important. It makes SEO broader. Brands need content that is clear, credible, well-structured, and easy for both humans and AI systems to understand. Entity clarity, expert content, consistent brand positioning, structured information, and authoritative citations all matter more as search experiences become more answer-driven.",
-                  "AI search optimization, answer engine optimization, and generative engine optimization are part of this shift. If you want to explore these topics further, the [SitesBrand blog](/resources/blog), [modern SEO services guide](/resources/blog/what-to-expect-from-seo-services-in-2026), and [SEO tools guide](/resources/blog/best-search-engine-optimization-tools-for-2026) cover SEO, AEO, GEO, automation, and digital growth strategies for modern search behavior.",
+                  "AI search optimization, answer engine optimization, and generative engine optimization are part of this shift. If you want to explore these topics further, the [SearchForge Media blog](/resources/blog), [modern SEO services guide](/resources/blog/what-to-expect-from-seo-services-in-2026), and [SEO tools guide](/resources/blog/best-search-engine-optimization-tools-for-2026) cover SEO, AEO, GEO, automation, and digital growth strategies for modern search behavior.",
                   "The revenue opportunity is straightforward. If buyers ask AI-driven systems for recommendations, comparisons, or explanations, your brand needs to be discoverable, understandable, and trustworthy in those environments too."
               ]
           },
@@ -616,7 +616,7 @@ export const blogPosts: BlogPost[] = [
               "heading": "Turn organic search into a revenue system",
               "body": [
                   "Search engine optimization services drive revenue when they are built around buyer intent, technical performance, persuasive content, conversion-focused design, and clear measurement.",
-                  "If your organic strategy is producing traffic but not enough pipeline, it may be time to look beyond rankings and audit the full journey. SitesBrand helps ambitious brands connect [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), [design](/services/ui-ux-design), and development into strategy-led growth systems. Start with a [free audit](/free-audit) to identify where organic search can create more measurable revenue for your business."
+                  "If your organic strategy is producing traffic but not enough pipeline, it may be time to look beyond rankings and audit the full journey. SearchForge Media helps ambitious brands connect [SEO](/services/seo-growth-engine), [AI search optimization](/services/ai-search-optimization), [automation](/services/data-automation), [design](/services/ui-ux-design), and development into strategy-led growth systems. Start with a [free audit](/free-audit) to identify where organic search can create more measurable revenue for your business."
               ]
           }
       ],
@@ -775,7 +775,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "When you start working with an SEO provider, the first few months should create clarity and momentum. You should not expect overnight results, but you should expect a clear process.",
           "The exact timing varies, especially for larger websites or competitive markets. But if the first 90 days are filled with disconnected tasks and vague updates, that is a warning sign.",
-          "Ask for evidence, not just task names. In SitesBrand's anonymized [case studies](/case-studies), the measured proof is operational: Trackora brought 8,347 shipments into a real-time view, Finovo tracked 1,246 invoices in one workflow, and Healthify supported 3,892 appointments plus 2,341 new-patient actions. Those numbers are not SEO guarantees; they show the kind of concrete baseline a serious growth project should be able to define.",
+          "Ask for evidence, not just task names. In SearchForge Media's anonymized [case studies](/case-studies), the measured proof is operational: Trackora brought 8,347 shipments into a real-time view, Finovo tracked 1,246 invoices in one workflow, and Healthify supported 3,892 appointments plus 2,341 new-patient actions. Those numbers are not SEO guarantees; they show the kind of concrete baseline a serious growth project should be able to define.",
         ],
         table: {
           headers: ["Timeframe", "Typical focus", "Expected output"],
@@ -824,7 +824,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "SEO services in 2026 should help your business become visible, trusted, and chosen across a more complex search landscape. That requires more than keywords and monthly reports.",
           "The strongest SEO systems combine technical strength, expert content, AI search readiness, conversion-focused pages, automation where it helps, and measurement tied to real growth.",
-          "If you want a strategy-led approach, SitesBrand builds psychology-driven, AI-powered digital growth systems across SEO, AI search optimization, automation, web development, and conversion-focused design. Start with a clear audit, identify the highest-impact opportunities, and build an SEO system designed for the way customers search today.",
+          "If you want a strategy-led approach, SearchForge Media builds psychology-driven, AI-powered digital growth systems across SEO, AI search optimization, automation, web development, and conversion-focused design. Start with a clear audit, identify the highest-impact opportunities, and build an SEO system designed for the way customers search today.",
         ],
       },
     ],
@@ -904,7 +904,7 @@ export const blogPosts: BlogPost[] = [
           "Third, does it support implementation? Great SEO ideas often die in the backlog. The best search engine optimization tools help teams prioritize fixes, brief writers, hand requirements to developers, and report on outcomes.",
           "Fourth, does it account for AI search? In 2026, SEO teams need to think beyond classic blue links. Answer engines and AI summaries often rely on brand authority, entity clarity, structured content, topical depth, and third-party mentions. If your buyers use AI assistants during research, your tooling should help you monitor that visibility.",
           "Finally, does it fit your team? A solo founder does not need an enterprise crawl platform on day one. A large ecommerce site cannot rely on a browser extension and a monthly spreadsheet. Choose for your workflow, not for feature count.",
-          "For a deeper look at how SEO, AEO, GEO, and AI search optimization fit together, the SitesBrand growth blog covers these topics from a strategy and execution perspective.",
+          "For a deeper look at how SEO, AEO, GEO, and AI search optimization fit together, the SearchForge Media growth blog covers these topics from a strategy and execution perspective.",
         ],
       },
       {
@@ -932,7 +932,7 @@ export const blogPosts: BlogPost[] = [
           "Google Search Console should be the foundation of every SEO stack. It shows how Google sees your site, including queries, pages, impressions, clicks, average position, indexing status, sitemap signals, Core Web Vitals data, and manual actions.",
           "Its biggest advantage is that it gives you first-party data from Google Search. Third-party platforms can estimate search demand and ranking positions, but Search Console shows actual performance for your verified property.",
           "Use it to find pages with high impressions but low click-through rates, queries where you are close to page one, indexing issues that prevent pages from appearing, and content that is decaying over time. For 2026, it is also useful for understanding which pages still earn visibility even as search results become more dynamic.",
-          "At SitesBrand, a practical Search Console workflow starts with two exports: queries with rising impressions but weak clicks, and pages that lost clicks over the last 28 to 90 days. Those two views usually reveal whether the fix is a title and meta refresh, content expansion, internal linking, or a technical indexation check.",
+          "At SearchForge Media, a practical Search Console workflow starts with two exports: queries with rising impressions but weak clicks, and pages that lost clicks over the last 28 to 90 days. Those two views usually reveal whether the fix is a title and meta refresh, content expansion, internal linking, or a technical indexation check.",
           "The limitation is that Search Console is not a complete SEO strategy platform. It does not provide deep competitor workflows, editorial briefs, or advanced reporting by default. Treat it as your source of truth, then connect it to research and reporting tools.",
         ],
         officialLinks: [{ label: "Google Search Console", href: "https://search.google.com/search-console/about" }],
@@ -1118,7 +1118,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Turn SEO tools into a growth system",
         body: [
           "Search engine optimization tools can show you what is happening, but growth comes from strategy, prioritization, execution, and iteration. The winning stack is the one your team actually uses to improve visibility, conversions, and revenue.",
-          "If you want help turning SEO data into a practical growth roadmap, SitesBrand builds psychology-driven, AI-powered digital growth systems across SEO, automation, web development, and conversion-focused design. Start with a free audit or strategy call and identify which tools, fixes, and opportunities will move the needle fastest for your brand.",
+          "If you want help turning SEO data into a practical growth roadmap, SearchForge Media builds psychology-driven, AI-powered digital growth systems across SEO, automation, web development, and conversion-focused design. Start with a free audit or strategy call and identify which tools, fixes, and opportunities will move the needle fastest for your brand.",
         ],
       },
     ],
@@ -1149,14 +1149,14 @@ export const blogPosts: BlogPost[] = [
 
 export const author = {
   name: "Hassam Shabbir",
-  role: "Founder & CEO, SitesBrand",
+  role: "Founder & CEO, SearchForge Media",
   credential: "SXO, SEO, AI search optimization, automation, and conversion growth strategist",
   image: "/assets/authors/hassam-shabbir.jpg",
   bio:
-    "Hassam Shabbir leads SitesBrand, a digital growth agency focused on SEO, AI search optimization, automation, conversion-focused design, and scalable web systems. His public case-study work spans logistics, fintech/SaaS, and healthcare growth systems, connecting technical audits, content strategy, analytics, and implementation roadmaps for brands that need search visibility to turn into qualified demand.",
+    "Hassam Shabbir leads SearchForge Media, a digital growth agency focused on SEO, AI search optimization, automation, conversion-focused design, and scalable web systems. His public case-study work spans logistics, fintech/SaaS, and healthcare growth systems, connecting technical audits, content strategy, analytics, and implementation roadmaps for brands that need search visibility to turn into qualified demand.",
   sameAs: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/hassam-shabbir-sxo/" },
-    { label: "SitesBrand LinkedIn", href: siteConfig.social.linkedin },
+    { label: "SearchForge Media LinkedIn", href: siteConfig.social.linkedin },
     { label: "Facebook", href: siteConfig.social.facebook },
     { label: "WhatsApp", href: siteConfig.whatsappUrl },
     { label: "Email", href: `mailto:${siteConfig.email}` },

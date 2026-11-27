@@ -2,7 +2,7 @@ import { siteConfig } from "@/config/site";
 
 export function GET() {
   return Response.json({
-    host: "www.sitesbrand.com",
+    host: "searchforgemedia.com",
     key: siteConfig.indexNowKey,
     keyLocation: `${siteConfig.siteUrl}/${siteConfig.indexNowKey}.txt`,
     urls: [

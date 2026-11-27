@@ -442,7 +442,7 @@ export default function AuditForm() {
           {/* CTA */}
           <div className="sb-audit-result-cta rounded-2xl p-6 text-center">
             <p className="text-white font-bold text-lg mb-1">Want a human expert to fix these issues?</p>
-            <p className="text-[#b6badd] text-sm mb-4">Book a free 30-min strategy call with the SitesBrand team.</p>
+            <p className="text-[#b6badd] text-sm mb-4">Book a free 30-min strategy call with the SearchForge Media team.</p>
             <a
               href={process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/hassamshabbir/30min"}
               target="_blank"
@@ -590,7 +590,7 @@ export default function AuditForm() {
         </div>
 
         <p className="text-center text-xs text-slate-400 mt-6">
-          Powered by <span className="font-semibold text-[#1A1B41]">SitesBrand</span> · Real data only · No fabricated scores
+          Powered by <span className="font-semibold text-[#1A1B41]">SearchForge Media</span> · Real data only · No fabricated scores
         </p>
 
         <GeoChecklistGate />

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { blogPosts } from "@/content/blog-posts";
 
 const coreSearchablePages = [
@@ -42,7 +42,7 @@ const coreSearchablePages = [
   },
   {
     title: "Services",
-    description: "The full SitesBrand services hub for search, AI, design, automation, and growth.",
+    description: "The full SearchForge Media services hub for search, AI, design, automation, and growth.",
     href: "/services",
     tags: ["services", "digital growth", "design", "lead generation"],
   },
@@ -98,7 +98,7 @@ function normalizeSearchText(value: string) {
 
 export const metadata: Metadata = {
   title: "Search",
-  description: "Search SitesBrand services, resources, guides, tools, and case studies.",
+  description: "Search SearchForge Media services, resources, guides, tools, and case studies.",
   alternates: { canonical: "/search" },
   robots: {
     index: false,
@@ -118,11 +118,11 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main className="mx-auto max-w-[980px] px-7 py-20">
         <span className="eyebrow text-[#006f7c]">Site search</span>
         <h1 className="font-display mt-4 text-[clamp(38px,6vw,70px)] font-extrabold leading-[1.04] tracking-[-.035em]">
-          Search SitesBrand resources<span className="text-[#00bcd4]">.</span>
+          Search SearchForge Media resources<span className="text-[#00bcd4]">.</span>
         </h1>
         <form className="mt-8 flex flex-col gap-3 rounded-[22px] border border-[var(--lborder)] bg-[var(--lcard)] p-4 shadow-[var(--lshadow)] sm:flex-row" action="/search">
           <input
@@ -160,7 +160,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           )}
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
     </div>
   );
 }

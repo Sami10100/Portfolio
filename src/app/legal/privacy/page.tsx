@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How SitesBrand collects, uses, shares, and protects information.",
+  description: "How SearchForge Media collects, uses, shares, and protects information.",
   alternates: { canonical: "/legal/privacy" },
 };
 
@@ -12,7 +12,7 @@ const sections: LegalSection[] = [
   {
     title: "Scope of this policy",
     paragraphs: [
-      "This Privacy Policy explains how SitesBrand handles information connected with this website, business inquiries, audit requests, and conversations started through our listed contact channels.",
+      "This Privacy Policy explains how SearchForge Media handles information connected with this website, business inquiries, audit requests, and conversations started through our listed contact channels.",
       "A signed proposal, service agreement, or client-specific privacy notice may contain additional terms. Those documents control where they conflict with this general website policy.",
     ],
   },
@@ -20,7 +20,7 @@ const sections: LegalSection[] = [
     title: "Information we may receive",
     items: [
       <><strong>Information you choose to provide:</strong> your name, business contact details, website URL, company information, project needs, messages, and files you send to us.</>,
-      <><strong>Free Audit form:</strong> the website prepares your answers for WhatsApp. The form is not submitted to or stored in a SitesBrand website database. WhatsApp receives the information only when you continue and send the message.</>,
+      <><strong>Free Audit form:</strong> the website prepares your answers for WhatsApp. The form is not submitted to or stored in a SearchForge Media website database. WhatsApp receives the information only when you continue and send the message.</>,
       <><strong>External booking and social services:</strong> Calendly, WhatsApp, LinkedIn, Facebook, email, and telephone providers process information under their own terms and privacy policies.</>,
       <><strong>Basic technical information:</strong> our hosting and security providers may process IP address, browser, device, request time, referring page, and diagnostic or security logs needed to deliver and protect the website.</>,
       <><strong>Cookie preferences:</strong> this site stores your privacy choice in your browser so the consent notice does not need to appear on every visit.</>,
@@ -53,14 +53,14 @@ const sections: LegalSection[] = [
   {
     title: "International services",
     paragraphs: [
-      "SitesBrand and the vendors linked from this website may process information in more than one country. Privacy protections may differ by location. Where required, appropriate contractual or legal safeguards should be used by the relevant provider.",
+      "SearchForge Media and the vendors linked from this website may process information in more than one country. Privacy protections may differ by location. Where required, appropriate contractual or legal safeguards should be used by the relevant provider.",
     ],
   },
   {
     title: "Your choices and requests",
     paragraphs: [
       <>Depending on applicable law, you may be able to request access, correction, deletion, restriction, objection, withdrawal of consent, or a copy of information associated with you. Contact <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>. We may need to verify your identity and may retain information where legally permitted or required.</>,
-      "SitesBrand does not knowingly sell or share personal information for cross-context behavioural advertising through this website. If our practices change, this policy and the consent controls will be updated before those technologies are enabled.",
+      "SearchForge Media does not knowingly sell or share personal information for cross-context behavioural advertising through this website. If our practices change, this policy and the consent controls will be updated before those technologies are enabled.",
     ],
   },
   {

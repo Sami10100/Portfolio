@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { author, blogPosts, getBlogPostPrimaryImage, type BlogPost } from "@/content/blog-posts";
 import { siteConfig } from "@/config/site";
 
@@ -10,7 +10,7 @@ const updated = "2026-07-10";
 const articles = blogPosts;
 
 const faqs = [
-  ["What does the SitesBrand blog cover?", "The blog covers SEO, AEO, GEO, AIO, AI search optimization, technical SEO, automation, conversion design, and digital growth systems."],
+  ["What does the SearchForge Media blog cover?", "The blog covers SEO, AEO, GEO, AIO, AI search optimization, technical SEO, automation, conversion design, and digital growth systems."],
   ["Which image is used for each blog card?", "Each blog card uses the first image defined inside that article. If an article has no internal image, it falls back to the article feature image."],
   ["Does the blog include structured data?", "Yes. The blog page includes Blog, CollectionPage, BreadcrumbList, and FAQPage schema. Individual articles include Article and FAQ schema."],
   ["How often will new articles appear?", "New articles should be added only when they are real published resources with their own article content, image, metadata, and schema signals."],
@@ -19,10 +19,10 @@ const faqs = [
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Read SitesBrand articles on SEO, AEO, GEO, AIO, AI search optimization, automation, technical SEO, conversion, and digital growth.",
+    "Read SearchForge Media articles on SEO, AEO, GEO, AIO, AI search optimization, automation, technical SEO, conversion, and digital growth.",
   alternates: { canonical: path },
   openGraph: {
-    title: "SitesBrand Blog | SEO, AEO, GEO, AI Search and Growth",
+    title: "SearchForge Media Blog | SEO, AEO, GEO, AI Search and Growth",
     description:
       "Practical articles and topic clusters for SEO, answer engines, generative search, automation, conversion, and web growth.",
     url: path,
@@ -46,7 +46,7 @@ function blogSchemas() {
       "@context": "https://schema.org",
       "@type": "Blog",
       "@id": `${url}#blog`,
-      name: "SitesBrand Blog",
+      name: "SearchForge Media Blog",
       description: metadata.description,
       url,
       dateModified: updated,
@@ -76,7 +76,7 @@ function blogSchemas() {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "@id": `${url}#collection`,
-      name: "SitesBrand Blog",
+      name: "SearchForge Media Blog",
       description: metadata.description,
       url,
       dateModified: updated,
@@ -172,18 +172,18 @@ export default function BlogResourcesPage() {
 
   return (
     <div className="min-h-screen bg-[#f5f7fb] text-[#1a1b41]">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main>
         <section className="bg-[radial-gradient(circle_at_50%_0%,rgba(0,229,255,.13),transparent_34%),linear-gradient(180deg,#090d1e_0%,#070819_100%)] px-5 py-16 sm:px-7 sm:py-24">
           <div className="mx-auto max-w-[1180px] text-center">
-            <p className="text-[12px] font-black uppercase tracking-[.18em] text-[#00e5ff]">SitesBrand Resources</p>
+            <p className="text-[12px] font-black uppercase tracking-[.18em] text-[#00e5ff]">SearchForge Media Resources</p>
             <h1 className="font-display mt-4 text-[clamp(44px,7vw,76px)] font-extrabold leading-[.96]">
               <span className="bg-gradient-to-r from-[#00e5ff] to-[#ff6f59] bg-clip-text text-transparent">Blog</span>
               <br />
               Articles
             </h1>
             <p className="mx-auto mt-5 max-w-[720px] text-[17px] leading-8 text-[#aeb6d5]">
-              Practical SEO, AEO, GEO, AIO, SXO, automation, and conversion articles from the SitesBrand team.
+              Practical SEO, AEO, GEO, AIO, SXO, automation, and conversion articles from the SearchForge Media team.
             </p>
           </div>
         </section>
@@ -246,7 +246,7 @@ export default function BlogResourcesPage() {
           </div>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       {schemas.map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       ))}

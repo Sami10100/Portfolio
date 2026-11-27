@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSitesBrand } from "@/components/exact-sitesbrand";
+import { ExactSearchForge Media } from "@/components/exact-sitesbrand";
 import type { HomepageBlogPost } from "@/components/strategic-homepage";
 import { siteConfig } from "@/config/site";
 import { blogPosts } from "@/content/blog-posts";
@@ -7,7 +7,7 @@ import { blogPosts } from "@/content/blog-posts";
 export const metadata: Metadata = {
   title: "SEO, AI Search, Automation & Web Growth Agency",
   description:
-    "SitesBrand helps businesses grow through technical SEO, AI search optimization, workflow automation, conversion-focused websites, and practical growth strategy.",
+    "SearchForge Media helps businesses grow through technical SEO, AI search optimization, workflow automation, conversion-focused websites, and practical growth strategy.",
   alternates: {
     canonical: "/",
   },
@@ -22,8 +22,8 @@ const organizationSchema = {
   "@type": "Organization",
   "@id": organizationId,
   name: siteConfig.name,
-  alternateName: "Sites Brand",
-  legalName: "SitesBrand",
+  alternateName: "SearchForge Media",
+  legalName: "SearchForge Media",
   url: siteConfig.siteUrl,
   logo: {
     "@type": "ImageObject",
@@ -32,7 +32,7 @@ const organizationSchema = {
     contentUrl: `${siteConfig.siteUrl}/assets/sitesbrand-icon-transparent.webp`,
     width: 118,
     height: 142,
-    caption: "SitesBrand",
+    caption: "SearchForge Media",
   },
   image: {
     "@id": `${siteConfig.siteUrl}/#logo`,
@@ -42,7 +42,7 @@ const organizationSchema = {
   foundingDate: "2023",
   slogan: "Where Psychology Meets Design and Technology",
   description:
-    "SitesBrand is a digital growth agency specializing in search visibility, AI search optimization, workflow automation, conversion-focused websites, and practical growth strategy.",
+    "SearchForge Media is a digital growth agency specializing in search visibility, AI search optimization, workflow automation, conversion-focused websites, and practical growth strategy.",
   areaServed: "Worldwide",
   knowsAbout: [
     "AI Search Optimization",
@@ -57,7 +57,7 @@ const organizationSchema = {
   sameAs: [
     siteConfig.social.linkedin,
     siteConfig.social.facebook,
-    "https://www.trustpilot.com/review/sitesbrand.com",
+    "https://www.trustpilot.com/review/searchforgemedia.com",
   ],
   founder: {
     "@id": `${siteConfig.siteUrl}/about#hassam-shabbir`,
@@ -71,7 +71,7 @@ const organizationSchema = {
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "SitesBrand Growth Services",
+    name: "SearchForge Media Growth Services",
     itemListElement: [
       {
         "@type": "Offer",
@@ -126,7 +126,7 @@ const websiteSchema = {
   "@id": websiteId,
   url: siteConfig.siteUrl,
   name: siteConfig.name,
-  alternateName: "Sites Brand",
+  alternateName: "SearchForge Media",
   inLanguage: "en",
   publisher: {
     "@id": organizationId,
@@ -142,9 +142,9 @@ const webpageSchema = {
   "@type": "WebPage",
   "@id": webpageId,
   url: siteConfig.siteUrl,
-  name: "SitesBrand | SEO, AI Search, Automation & Web Growth Agency",
+  name: "SearchForge Media | SEO, AI Search, Automation & Web Growth Agency",
   description:
-    "SitesBrand helps businesses grow through technical SEO, AI search optimization, workflow automation, conversion-focused websites, and practical growth strategy.",
+    "SearchForge Media helps businesses grow through technical SEO, AI search optimization, workflow automation, conversion-focused websites, and practical growth strategy.",
   isPartOf: {
     "@id": websiteId,
   },
@@ -167,8 +167,8 @@ const webpageSchema = {
 
 const homepageFaqs = [
   [
-    "What exactly does SitesBrand do?",
-    "SitesBrand is a digital growth agency focused on four connected services: Search Growth and AI Visibility, AI Automation and Integrations, Conversion-Focused Web Design and Development, and Conversion and Growth Strategy. We diagnose the business problem first, then combine only the services needed to improve qualified visibility, customer journeys, operational efficiency, and measurement.",
+    "What exactly does SearchForge Media do?",
+    "SearchForge Media is a digital growth agency focused on four connected services: Search Growth and AI Visibility, AI Automation and Integrations, Conversion-Focused Web Design and Development, and Conversion and Growth Strategy. We diagnose the business problem first, then combine only the services needed to improve qualified visibility, customer journeys, operational efficiency, and measurement.",
   ],
   [
     "How is AI Search Optimization (AEO/GEO) different from traditional SEO?",
@@ -191,8 +191,8 @@ const homepageFaqs = [
     "Most likely, if the problem matches our expertise. We work with service businesses, SaaS, ecommerce, healthcare, finance, logistics, professional services, and agencies, from growing teams to established organizations. The strategy changes by market, risk, data access, sales cycle, and implementation capacity, so every engagement starts with discovery.",
   ],
   [
-    "Can SitesBrand work with our existing team?",
-    "Yes. SitesBrand can lead strategy and implementation, provide specialist support, or work alongside your developers, marketers, writers, designers, sales team, and leadership. We define ownership, dependencies, review points, and documentation early so the engagement strengthens your existing team instead of creating a parallel workflow.",
+    "Can SearchForge Media work with our existing team?",
+    "Yes. SearchForge Media can lead strategy and implementation, provide specialist support, or work alongside your developers, marketers, writers, designers, sales team, and leadership. We define ownership, dependencies, review points, and documentation early so the engagement strengthens your existing team instead of creating a parallel workflow.",
   ],
   [
     "What does working with you actually look like?",
@@ -203,12 +203,12 @@ const homepageFaqs = [
     "No credible agency can guarantee rankings, AI citations, conversions, or revenue because search systems, competition, demand, implementation, and customer behavior remain outside one provider's control. We commit to evidence-based strategy, professional execution, transparent measurement, documented assumptions, and clear reporting on what changed, what did not, and what should happen next.",
   ],
   [
-    "How much do SitesBrand services cost?",
+    "How much do SearchForge Media services cost?",
     "Pricing depends on the problem, scope, technical complexity, number of pages or workflows, implementation responsibility, and level of ongoing support. We start with a strategy call or audit, define the highest-impact work, then provide a scoped recommendation. You should not pay for a generic package containing services your business does not need.",
   ],
   [
     "How do we get started?",
-    "Book a strategy call or request a free audit. Share your goals, current bottlenecks, website or workflow context, and any useful data. We will identify the likely problem, explain the most practical next step, and tell you when SitesBrand is not the right fit. There is no obligation to buy every service.",
+    "Book a strategy call or request a free audit. Share your goals, current bottlenecks, website or workflow context, and any useful data. We will identify the likely problem, explain the most practical next step, and tell you when SearchForge Media is not the right fit. There is no obligation to buy every service.",
   ],
 ] as const;
 
@@ -216,7 +216,7 @@ const faqSchema = {
   "@type": "FAQPage",
   "@id": faqId,
   url: `${siteConfig.siteUrl}/#faq`,
-  name: "SitesBrand Frequently Asked Questions",
+  name: "SearchForge Media Frequently Asked Questions",
   isPartOf: {
     "@id": webpageId,
   },
@@ -257,7 +257,7 @@ export default function Home() {
 
   return (
     <>
-      <ExactSitesBrand
+      <ExactSearchForge Media
         latestBlogPosts={latestBlogPosts}
         homepageFaqs={homepageFaqs}
       />

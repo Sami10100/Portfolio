@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { buildServiceDetailSchemas, ServiceDetailPage, serviceDetailPages } from "@/components/service-detail-page";
 import "../service-detail.css";
 
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: `/services/${page.slug}`,
   },
   openGraph: {
-    title: `${page.title} ${page.titleAccent} | SitesBrand`,
+    title: `${page.title} ${page.titleAccent} | SearchForge Media`,
     description: page.description,
     url: `/services/${page.slug}`,
     type: "website",
@@ -36,9 +36,9 @@ export default function DataAutomationRoute() {
 
   return (
     <>
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <ServiceDetailPage page={page} />
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

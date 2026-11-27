@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSitesBrandFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig, team } from "@/config/site";
 import "./about.css";
 
 export const metadata: Metadata = {
-  title: "About SitesBrand | Psychology, Design & Technology",
+  title: "About SearchForge Media | Psychology, Design & Technology",
   description:
-    "Learn how SitesBrand blends psychology, design, SEO, AI search optimization, automation, and development to build growth systems for ambitious brands.",
+    "Learn how SearchForge Media blends psychology, design, SEO, AI search optimization, automation, and development to build growth systems for ambitious brands.",
   alternates: {
     canonical: "/about",
   },
@@ -126,7 +126,7 @@ const aboutSchema = {
       "@type": "AboutPage",
       "@id": `${siteConfig.siteUrl}/about#about-page`,
       url: `${siteConfig.siteUrl}/about`,
-      name: "About SitesBrand",
+      name: "About SearchForge Media",
       description: metadata.description,
       isPartOf: {
         "@id": `${siteConfig.siteUrl}/#website`,
@@ -151,7 +151,7 @@ const aboutSchema = {
         {
           "@type": "ListItem",
           position: 2,
-          name: "About SitesBrand",
+          name: "About SearchForge Media",
           item: `${siteConfig.siteUrl}/about`,
         },
       ],
@@ -167,7 +167,7 @@ const aboutSchema = {
       foundingDate: "2023",
       slogan: "Where Psychology Meets Design and Technology",
       description:
-        "SitesBrand blends psychology, design, SEO, AI search optimization, automation, and development to build measurable digital growth systems.",
+        "SearchForge Media blends psychology, design, SEO, AI search optimization, automation, and development to build measurable digital growth systems.",
       sameAs: [siteConfig.social.linkedin, siteConfig.social.facebook],
     },
     ...team.map(([name, role, profile]) => ({
@@ -225,18 +225,18 @@ function ImageStage({
 export default function AboutPage() {
   return (
     <div className="about-page">
-      <ExactSitesBrandFragment part="nav" />
+      <ExactSearchForge MediaFragment part="nav" />
       <main>
         <section className="about-band about-dark about-hero">
           <div className="about-wrap about-split hero-split">
             <div className="about-copy hero-copy">
-              <SectionLabel>About SitesBrand</SectionLabel>
+              <SectionLabel>About SearchForge Media</SectionLabel>
               <h1>
                 Where Psychology Meets Design and Technology<span>.</span>
               </h1>
               <div className="about-rich-text">
                 <p>
-                  In <strong>2023</strong>, we started SitesBrand with nothing but belief,
+                  In <strong>2023</strong>, we started SearchForge Media with nothing but belief,
                   no clients, no roadmap, just rejection after rejection. Every proposal
                   was ignored. Every pitch met with silence.
                 </p>
@@ -254,7 +254,7 @@ export default function AboutPage() {
                   See Our Story
                 </Link>
               </div>
-              <div className="about-proof-row" aria-label="SitesBrand strengths">
+              <div className="about-proof-row" aria-label="SearchForge Media strengths">
                 <span>Strategy-Led</span>
                 <span>AI-Driven</span>
                 <span>Conversion-Focused</span>
@@ -262,7 +262,7 @@ export default function AboutPage() {
             </div>
             <ImageStage
               src="/assets/about-clean-1.webp"
-              alt="SitesBrand psychology, design, and technology orbit"
+              alt="SearchForge Media psychology, design, and technology orbit"
               preload
               className="hero-stage"
             />
@@ -283,7 +283,7 @@ export default function AboutPage() {
                   and what actually moves them to act.
                 </p>
                 <p>
-                  Today, SitesBrand combines psychology, design, SEO, AI search
+                  Today, SearchForge Media combines psychology, design, SEO, AI search
                   optimization, automation, and development to help ambitious brands grow
                   with clarity.
                 </p>
@@ -304,7 +304,7 @@ export default function AboutPage() {
             </div>
             <ImageStage
               src="/assets/about-clean-2.webp"
-              alt="SitesBrand story system with psychology, design, and technology"
+              alt="SearchForge Media story system with psychology, design, and technology"
               className="light-stage"
             />
           </div>
@@ -336,7 +336,7 @@ export default function AboutPage() {
             </div>
             <ImageStage
               src="/assets/about-clean-3.webp"
-              alt="SitesBrand human insight, AI search, conversion design, and scalable systems orbit"
+              alt="SearchForge Media human insight, AI search, conversion design, and scalable systems orbit"
               className="choice-stage"
             />
           </div>
@@ -412,7 +412,7 @@ export default function AboutPage() {
             </div>
             <ImageStage
               src="/assets/about-clean-4.avif"
-              alt="SitesBrand mission, values, insight, and growth system"
+              alt="SearchForge Media mission, values, insight, and growth system"
               className="values-stage"
               quality={60}
             />
@@ -427,7 +427,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <ExactSitesBrandFragment part="team" />
+        <ExactSearchForge MediaFragment part="team" />
 
         <section className="about-band about-light about-final">
           <div className="about-wrap final-card">
@@ -450,7 +450,7 @@ export default function AboutPage() {
             </div>
             <Image
               src="/assets/about-cta-dashboard.webp"
-              alt="SitesBrand growth engine dashboard"
+              alt="SearchForge Media growth engine dashboard"
               width={1448}
               height={1086}
               sizes="(max-width: 768px) 92vw, 46vw"
@@ -460,7 +460,7 @@ export default function AboutPage() {
           </div>
         </section>
       </main>
-      <ExactSitesBrandFragment part="footer" />
+      <ExactSearchForge MediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -20,7 +20,7 @@ const welcomeMessage: ChatMessage = {
   id: "welcome",
   role: "assistant",
   content:
-    "Hi, I am SitesBrand Guide. Tell me what you want to improve and I will point you in the right direction.",
+    "Hi, I am SearchForge Media Guide. Tell me what you want to improve and I will point you in the right direction.",
 };
 
 const quickPrompts = [
@@ -159,7 +159,7 @@ export function SiteChatbot() {
       {open ? (
         <section
           className="site-chatbot-panel"
-          aria-label="SitesBrand AI assistant"
+          aria-label="SearchForge Media AI assistant"
         >
           <header className="site-chatbot-header">
             <div className="site-chatbot-avatar" aria-hidden="true">
@@ -167,7 +167,7 @@ export function SiteChatbot() {
               <span />
             </div>
             <div>
-              <strong>SitesBrand Guide</strong>
+              <strong>SearchForge Media Guide</strong>
               <span>AI assistant • Online</span>
             </div>
             <button
@@ -212,7 +212,7 @@ export function SiteChatbot() {
             {loading ? (
               <div
                 className="site-chatbot-message site-chatbot-message-assistant site-chatbot-typing"
-                aria-label="SitesBrand Guide is typing"
+                aria-label="SearchForge Media Guide is typing"
               >
                 <span />
                 <span />
@@ -240,7 +240,7 @@ export function SiteChatbot() {
               value={input}
               maxLength={500}
               placeholder="Ask about your growth goal..."
-              aria-label="Message SitesBrand Guide"
+              aria-label="Message SearchForge Media Guide"
               disabled={loading}
               onChange={(event) => setInput(event.target.value)}
               onKeyDown={handleInputKeyDown}
@@ -255,7 +255,7 @@ export function SiteChatbot() {
           </form>
           <p className="site-chatbot-privacy">
             AI can make mistakes. Do not share sensitive data. Chats are not
-            stored by SitesBrand.
+            stored by SearchForge Media.
           </p>
         </section>
       ) : null}
@@ -263,7 +263,7 @@ export function SiteChatbot() {
       <button
         type="button"
         className="site-chatbot-launcher"
-        aria-label={open ? "Close SitesBrand Guide" : "Open SitesBrand Guide"}
+        aria-label={open ? "Close SearchForge Media Guide" : "Open SearchForge Media Guide"}
         aria-expanded={open}
         onClick={() => setOpen((current) => !current)}
       >
@@ -271,7 +271,7 @@ export function SiteChatbot() {
           {open ? "×" : <ChatIcon />}
         </span>
         <span className="site-chatbot-launcher-copy">
-          <strong>Ask SitesBrand</strong>
+          <strong>Ask SearchForge Media</strong>
           <small>Get a quick answer</small>
         </span>
       </button>

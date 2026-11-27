@@ -1,7 +1,7 @@
 import type { AuditResult } from "@/types/audit";
 import { Resend } from "resend";
 
-const FROM = process.env.RESEND_FROM ?? "SitesBrand Reports <reports@sitesbrand.com>";
+const FROM = process.env.RESEND_FROM ?? "SearchForge Media Reports <reports@searchforgemedia.com>";
 const CALENDLY = process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/hassamshabbir/30min";
 
 function statusLabel(status: string): string {
@@ -48,7 +48,7 @@ function buildHtml(result: AuditResult): string {
 
   <!-- Header -->
   <tr><td style="background:#1A1B41;padding:32px;border-radius:12px 12px 0 0;text-align:center;">
-    <div style="color:#00E5FF;font-size:20px;font-weight:bold;margin-bottom:6px;">SitesBrand</div>
+    <div style="color:#00E5FF;font-size:20px;font-weight:bold;margin-bottom:6px;">SearchForge Media</div>
     <div style="color:#ffffff;font-size:22px;font-weight:bold;margin-bottom:4px;">Your Free Audit Report is Ready</div>
     <div style="color:#9af4ff;font-size:13px;">${domain}</div>
     <div style="color:#b6badd;font-size:12px;margin-top:4px;">Generated ${date}</div>
@@ -81,14 +81,14 @@ function buildHtml(result: AuditResult): string {
     <!-- CTA -->
     <div style="background:#1A1B41;border-radius:10px;padding:28px;text-align:center;margin:32px 0 0;">
       <div style="color:#ffffff;font-size:17px;font-weight:bold;margin-bottom:6px;">Want an expert to fix these issues?</div>
-      <div style="color:#b6badd;font-size:13px;margin-bottom:18px;">Book a free 30-minute strategy call with the SitesBrand team.</div>
+      <div style="color:#b6badd;font-size:13px;margin-bottom:18px;">Book a free 30-minute strategy call with the SearchForge Media team.</div>
       <a href="${CALENDLY}" style="background:#00E5FF;color:#0a0b1e;text-decoration:none;padding:13px 28px;border-radius:8px;font-weight:bold;font-size:15px;display:inline-block;">Book a Free Strategy Call →</a>
     </div>
   </td></tr>
 
   <!-- Footer -->
   <tr><td style="padding:16px;text-align:center;border-radius:0 0 12px 12px;background:#F4F5F6;">
-    <p style="color:#9aa0c4;font-size:11px;margin:0;">SitesBrand · Real data only · No fabricated scores<br>
+    <p style="color:#9aa0c4;font-size:11px;margin:0;">SearchForge Media · Real data only · No fabricated scores<br>
     The full report is attached as a PDF.</p>
   </td></tr>
 
