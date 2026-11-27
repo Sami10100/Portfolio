@@ -1,44 +1,33 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { blogPosts } from "@/content/blog-posts";
 
 const coreSearchablePages = [
   {
-    title: "AI Search Optimization",
-    description: "AEO, GEO, LLM SEO, entity clarity, and AI-search-ready service content.",
-    href: "/services/ai-search-optimization",
-    tags: ["ai search", "aeo", "geo", "llm seo", "answer engine"],
+    title: "Search Growth & AI Visibility",
+    description: "Technical SEO, content systems, AEO, GEO, structured data, and entity clarity for Google and AI answer engines.",
+    href: "/services/search-growth-ai-visibility",
+    tags: ["seo", "ai search", "aeo", "geo", "llm seo", "answer engine", "technical seo", "content strategy"],
   },
   {
-    title: "SEO Growth Engine",
-    description: "Technical SEO, content strategy, authority building, and organic growth systems.",
-    href: "/services/seo-growth-engine",
-    tags: ["seo", "organic growth", "technical seo", "content strategy"],
+    title: "AI Automation & Integrations",
+    description: "Lead capture, CRM workflows, lead routing, follow-up, reporting dashboards, and tool integrations.",
+    href: "/services/ai-automation-integrations",
+    tags: ["automation", "crm", "data", "workflows", "dashboard", "integrations"],
   },
   {
-    title: "Web Development",
-    description: "Conversion-focused websites, landing pages, technical SEO, performance, and tracking.",
-    href: "/services/web-automation-system",
-    tags: ["web development", "landing pages", "conversion", "performance"],
+    title: "Web Design & Development",
+    description: "Conversion-focused websites, landing pages, UI/UX, technical SEO, performance, and tracking.",
+    href: "/services/web-design-development",
+    tags: ["web design", "web development", "landing pages", "ui", "ux", "conversion", "performance"],
   },
   {
-    title: "Data & Automation",
-    description: "CRM workflows, lead routing, reporting dashboards, AI-assisted handoff, and tool integrations.",
-    href: "/services/data-automation",
-    tags: ["automation", "crm", "data", "workflows", "dashboard"],
-  },
-  {
-    title: "UI/UX & Design",
-    description: "Premium UI, UX audits, wireframes, design systems, and conversion-focused digital experiences.",
-    href: "/services/ui-ux-design",
-    tags: ["ui", "ux", "design", "wireframes", "brand"],
-  },
-  {
-    title: "Sales & Business Development",
-    description: "Lead generation, outreach, qualification, CRM pipeline support, and sales reporting.",
-    href: "/services/sales-business-development",
-    tags: ["sales", "lead generation", "business development", "outreach", "pipeline"],
+    title: "Conversion & Growth Strategy",
+    description: "Website and funnel audits, messaging, conversion and analytics review, and a prioritised 90-day roadmap.",
+    href: "/services/conversion-growth-strategy",
+    tags: ["strategy", "audit", "conversion", "roadmap", "growth"],
   },
   {
     title: "Services",
@@ -118,7 +107,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <main className="mx-auto max-w-[980px] px-7 py-20">
         <span className="eyebrow text-[#006f7c]">Site search</span>
         <h1 className="font-display mt-4 text-[clamp(38px,6vw,70px)] font-extrabold leading-[1.04] tracking-[-.035em]">
@@ -160,7 +149,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           )}
         </section>
       </main>
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
     </div>
   );
 }

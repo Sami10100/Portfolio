@@ -29,7 +29,7 @@ const services: Service[] = [
     audience: "For brands that want qualified visibility across Google and AI-driven discovery.",
     image: cardAsset("seo-content"),
     accent: "cyan",
-    href: "/services/seo-growth-engine",
+    href: "/services/search-growth-ai-visibility",
     includes: ["Technical SEO and architecture", "Content systems and topical authority", "Structured data and entity clarity", "AEO and GEO readiness", "Internal linking", "Implementation QA"],
     outcomes: ["Better crawl and index clarity", "Answer-ready service pages", "Stronger trust and citation paths", "Visibility built for people and AI systems"],
     modalCopy:
@@ -42,7 +42,7 @@ const services: Service[] = [
     audience: "For teams that want to save time and scale smarter.",
     image: cardAsset("ai-automation"),
     accent: "cyan",
-    href: "/services/data-automation",
+    href: "/services/ai-automation-integrations",
     includes: ["CRM automation", "Lead qualification flows", "AI chatbot systems", "Workflow automation", "Reporting dashboards", "Process optimization"],
     outcomes: ["Faster response times", "Less manual follow-up", "Cleaner lead routing", "Operational time saved every month"],
     modalCopy:
@@ -55,7 +55,7 @@ const services: Service[] = [
     audience: "For businesses that need a website built around understanding, trust, search, and conversion.",
     image: cardAsset("web-dev"),
     accent: "teal",
-    href: "/services/web-automation-system",
+    href: "/services/web-design-development",
     includes: ["Positioning-led architecture", "UI/UX and page structure", "Custom websites", "Mobile-first performance", "Technical SEO", "Tracking and launch QA"],
     outcomes: ["Faster page experiences", "Clearer service architecture", "Better CTA flow", "Web systems that support SEO and analytics"],
     modalCopy:
@@ -77,12 +77,10 @@ const services: Service[] = [
 ];
 
 const processSteps = [
-  ["Discover", "Align goals, audiences, priority offers, and meaningful conversion actions.", asset("18")],
-  ["Diagnose", "Audit search, AI readiness, entity signals, journeys, data, and workflows.", asset("7")],
-  ["Prioritize", "Rank opportunities by impact, evidence, effort, dependencies, and risk.", asset("16")],
-  ["Build & Implement", "Create accessible, crawlable experiences with clear content and conversion paths.", asset("5")],
-  ["Integrate & Automate", "Connect forms, CRM stages, follow-up, reporting, and human review.", asset("20")],
-  ["Measure & Improve", "Track agreed outcomes, validate changes, and improve the system over time.", asset("12")],
+  ["Discover", "We learn your business, audience, priority offers, and the actions that count as success.", asset("10")],
+  ["Diagnose & Prioritise", "We audit technical SEO, AI readiness, journeys, and data, then rank opportunities by impact and evidence.", asset("11")],
+  ["Build & Automate", "We create the pages, content systems, and workflows the plan calls for, with documentation as we go.", asset("12")],
+  ["Verify & Improve", "We check the implementation, measure what changed, and improve the next round.", asset("13")],
 ] as const;
 
 const trustPoints = [

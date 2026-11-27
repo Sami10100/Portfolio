@@ -35,6 +35,17 @@ const nextConfig: NextConfig = {
     qualities: [60, 72, 75],
     minimumCacheTTL: 86400,
   },
+  async redirects() {
+    return [
+      { source: "/services/ai-search-optimization", destination: "/services/search-growth-ai-visibility", permanent: true },
+      { source: "/services/seo-growth-engine", destination: "/services/search-growth-ai-visibility", permanent: true },
+      { source: "/services/web-automation-system", destination: "/services/ai-automation-integrations", permanent: true },
+      { source: "/services/data-automation", destination: "/services/ai-automation-integrations", permanent: true },
+      { source: "/services/ui-ux-design", destination: "/services/web-design-development", permanent: true },
+      { source: "/services/sales-business-development", destination: "/services/conversion-growth-strategy", permanent: true },
+      { source: "/tools/sxo-master", destination: "/resources/tools/sxo-master", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

@@ -54,119 +54,27 @@ export type ServiceDetailData = {
 };
 
 export const serviceDetailPages = {
-  "ai-search-optimization": {
-    slug: "ai-search-optimization",
-    eyebrow: "AI Search Optimization",
-    title: "AI Search Optimization for",
-    titleAccent: "Answer Engines",
+  "search-growth-ai-visibility": {
+    slug: "search-growth-ai-visibility",
+    eyebrow: "Search Growth & AI Visibility",
+    title: "Search Growth & AI Visibility for",
+    titleAccent: "Search and Answer Engines",
     description:
-      "Make your brand easier for Google AI Overviews, ChatGPT, Gemini, Perplexity, and traditional search systems to understand, trust, and recommend.",
-    metaTitle: "AI Search Optimization Service",
+      "Build the technical SEO, content, and entity system that helps buyers find, understand, trust, and choose your brand in Google search, AI Overviews, ChatGPT, Gemini, and Perplexity.",
+    metaTitle: "Search Growth & AI Visibility Service | SEO, AEO & GEO",
     metaDescription:
-      "AI Search Optimization for AEO, GEO, LLM SEO, schema, entity clarity, and answer-ready service pages built for modern discovery.",
+      "Search growth and AI visibility systems: technical SEO, content strategy, AEO, GEO, structured data, and entity clarity for Google and AI answer engines.",
     heroImage: "/assets/services/15.webp",
     heroImageAlt: "3D AI search dashboard with magnifier and search interface",
-    supportImage: "/assets/services/cards/ai-search.webp",
-    supportImageAlt: "3D AI search card showing modern discovery signals",
+    supportImage: "/assets/services/cards/seo-content.webp",
+    supportImageAlt: "3D SEO content dashboard with search and growth elements",
     ctaImage: "/assets/services/19.webp",
-    ctaImageAlt: "3D rocket and growth dashboard for AI search growth",
-    proof: ["AEO and GEO strategy", "Entity and schema mapping", "Answer-ready content", "AI visibility roadmap"],
-    outcomes: [
-      {
-        title: "Clearer brand entities",
-        text: "Your services, locations, proof, and expertise become easier for search systems to connect.",
-      },
-      {
-        title: "Stronger answer eligibility",
-        text: "Pages are structured around concise answers, definitions, comparisons, FAQs, and proof signals.",
-      },
-      {
-        title: "Better citation paths",
-        text: "Trust signals, authoritativeness, and internal links support how AI systems interpret the brand.",
-      },
+    ctaImageAlt: "3D rocket and growth dashboard for search growth",
+    proof: [
+      "Accessify recovery: 17.1K impressions and 428 clicks in the reported Search Console window",
+      "ForensicPsychology.pro: 6.45K impressions in the first 21 days shown in Search Console",
+      "Technical SEO, AEO, and GEO in one system",
     ],
-    includes: [
-      { title: "AEO strategy", text: "Buyer questions are mapped into answer-first content modules." },
-      { title: "GEO optimization", text: "Content is shaped for generative discovery and AI summarization." },
-      { title: "LLM SEO", text: "Entity, intent, and passage clarity are improved for assistant-style answers." },
-      { title: "Structured data", text: "Service, FAQ, breadcrumb, organization, and proof schema are planned." },
-      { title: "Content architecture", text: "Service pages are organized so humans and crawlers find the same answer quickly." },
-      { title: "Measurement plan", text: "Queries, pages, leads, and AI-search opportunities are tracked with priorities." },
-    ],
-    process: [
-      { title: "Audit", text: "Review crawlability, index signals, schema, existing answers, and competitor coverage." },
-      { title: "Map", text: "Define buyer questions, service entities, proof gaps, and topical clusters." },
-      { title: "Build", text: "Rewrite sections, add structured data, tighten links, and publish answer-ready assets." },
-      { title: "Improve", text: "Monitor discovery patterns and update pages as AI and search results change." },
-    ],
-    definitions: [
-      {
-        term: "AEO",
-        description: "Answer Engine Optimization makes pages easier to quote, summarize, and select for direct answers.",
-      },
-      {
-        term: "GEO",
-        description: "Generative Engine Optimization improves how AI systems understand and explain your offer.",
-      },
-      {
-        term: "LLM SEO",
-        description: "LLM SEO aligns content, entities, and proof so language models can represent the brand accurately.",
-      },
-    ],
-    comparison: [
-      {
-        signal: "Service clarity",
-        before: "Broad copy with unclear buyer fit",
-        after: "Specific offer, audience, outcome, and proof",
-      },
-      {
-        signal: "Answer format",
-        before: "Long paragraphs only",
-        after: "Definitions, FAQs, lists, tables, and concise summaries",
-      },
-      {
-        signal: "Trust evidence",
-        before: "Proof hidden or disconnected",
-        after: "Visible credentials, examples, schema, and internal references",
-      },
-    ],
-    faqs: [
-      {
-        question: "What is AI Search Optimization?",
-        answer:
-          "AI Search Optimization helps a website become easier for AI answer engines and search systems to understand, summarize, cite, and recommend.",
-      },
-      {
-        question: "Is AI Search Optimization different from SEO?",
-        answer:
-          "Yes. SEO is still the foundation, but AI Search Optimization adds entity clarity, answer formatting, structured data, and citation-ready proof.",
-      },
-      {
-        question: "Which platforms does this help with?",
-        answer:
-          "It supports visibility work for Google AI Overviews, ChatGPT, Gemini, Perplexity, and traditional organic search.",
-      },
-    ],
-    ctaTitle: "Ready to make your site answer-engine friendly?",
-    ctaText: "We can audit your current visibility and turn the highest-impact fixes into a practical AI-search roadmap.",
-  },
-  "seo-growth-engine": {
-    slug: "seo-growth-engine",
-    eyebrow: "SEO Growth Engine",
-    title: "SEO Systems Built for",
-    titleAccent: "Qualified Demand",
-    description:
-      "Build a technical and content system that helps buyers find, understand, trust, and choose your brand through organic search.",
-    metaTitle: "SEO Growth Engine Service",
-    metaDescription:
-      "SEO growth systems for technical SEO, search intent, content strategy, internal links, schema, and organic conversion.",
-    heroImage: "/assets/services/cards/seo-content.webp",
-    heroImageAlt: "3D SEO content dashboard with search and growth elements",
-    supportImage: "/assets/services/19.webp",
-    supportImageAlt: "3D rocket and analytics dashboard for SEO growth",
-    ctaImage: "/assets/services/20.webp",
-    ctaImageAlt: "3D trust shield and checklist for SEO quality control",
-    proof: ["Technical SEO cleanup", "Keyword and intent map", "Content growth plan", "Conversion tracking"],
     outcomes: [
       {
         title: "Cleaner crawl and index signals",
@@ -177,36 +85,40 @@ export const serviceDetailPages = {
         text: "Pages and resources match what buyers are actually searching before they contact a provider.",
       },
       {
-        title: "Organic growth tied to leads",
-        text: "SEO decisions connect to calls, form submissions, demo requests, and real pipeline movement.",
+        title: "Stronger answer eligibility",
+        text: "Pages are structured around concise answers, definitions, comparisons, FAQs, and proof signals that AI systems can quote and cite.",
+      },
+      {
+        title: "Clearer brand entities",
+        text: "Your services, proof, and expertise become easier for search and AI systems to connect to your name.",
       },
     ],
     includes: [
       { title: "Technical audit", text: "Crawl, indexability, metadata, redirects, sitemap, robots, and page health review." },
       { title: "Intent strategy", text: "Keyword clusters are mapped to service pages, resources, and buyer stages." },
       { title: "On-page SEO", text: "Titles, headings, internal links, copy depth, and answer modules are improved." },
-      { title: "Content planning", text: "A practical roadmap prioritizes pages with demand, relevance, and conversion value." },
-      { title: "Authority signals", text: "Proof, case studies, local signals, and backlinks are organized into a growth plan." },
-      { title: "Reporting", text: "Ranking, traffic, lead, and conversion insights are translated into next actions." },
+      { title: "AEO strategy", text: "Buyer questions are mapped into answer-first content modules for direct answers." },
+      { title: "GEO optimization", text: "Content and entity signals are shaped for generative discovery and AI summarization." },
+      { title: "Structured data", text: "Service, FAQ, breadcrumb, and organization schema are planned and implemented." },
     ],
     process: [
-      { title: "Diagnose", text: "Find technical, content, and authority blockers using crawl and report evidence." },
-      { title: "Prioritize", text: "Rank fixes by impact, speed, confidence, and connection to revenue pages." },
-      { title: "Publish", text: "Improve existing pages and create new assets around buyer intent." },
-      { title: "Compound", text: "Use data to refine links, content depth, CTAs, and authority building." },
+      { title: "Diagnose", text: "Find technical, content, entity, and authority blockers using crawl and Search Console evidence." },
+      { title: "Prioritize", text: "Rank fixes by impact, effort, confidence, and connection to the pages that earn enquiries." },
+      { title: "Build", text: "Improve existing pages, publish answer-ready assets, add structured data, and tighten internal links." },
+      { title: "Improve", text: "Monitor discovery patterns and update pages as search and AI results change." },
     ],
     definitions: [
       {
+        term: "AEO",
+        description: "Answer Engine Optimization makes pages easier to quote, summarize, and select for direct answers.",
+      },
+      {
+        term: "GEO",
+        description: "Generative Engine Optimization improves how AI systems understand, explain, and cite your offer.",
+      },
+      {
         term: "Technical SEO",
         description: "The crawl, index, metadata, performance, and site-architecture work that helps search engines access pages.",
-      },
-      {
-        term: "Search intent",
-        description: "The reason behind a query, such as researching, comparing, buying, or solving a specific problem.",
-      },
-      {
-        term: "Organic conversion",
-        description: "A visitor action from unpaid search, such as booking a call, submitting a form, or starting a chat.",
       },
     ],
     comparison: [
@@ -216,9 +128,9 @@ export const serviceDetailPages = {
         after: "Canonical, sitemap, metadata, and link signals align",
       },
       {
-        signal: "Content coverage",
-        before: "Pages target broad terms without depth",
-        after: "Service and resource pages answer complete buyer questions",
+        signal: "Answer format",
+        before: "Long paragraphs only",
+        after: "Definitions, FAQs, lists, tables, and concise summaries",
       },
       {
         signal: "Business impact",
@@ -230,47 +142,157 @@ export const serviceDetailPages = {
       {
         question: "How long does SEO take?",
         answer:
-          "Technical improvements can help quickly, while meaningful organic growth usually compounds over several months depending on competition, site health, and content depth.",
+          "Technical improvements can help quickly, while meaningful organic growth usually compounds over several months depending on competition, site health, and content depth. We define baselines and review points so progress is measurable without a promised ranking date.",
       },
       {
-        question: "Do you only write content?",
+        question: "Is AI Search Optimization different from SEO?",
         answer:
-          "No. The growth engine combines technical SEO, content strategy, internal linking, schema, proof, reporting, and conversion improvements.",
+          "Yes. SEO is still the foundation, but AI visibility work adds entity clarity, answer formatting, structured data, and citation-ready proof. Google states the same core SEO practices remain relevant for AI Overviews and AI Mode, so we treat AEO and GEO as extensions of SEO, not replacements.",
       },
       {
-        question: "Can this work with AI Search Optimization?",
+        question: "Which platforms does this help with?",
         answer:
-          "Yes. Strong SEO foundations make AI-search work more effective because search systems need crawlable, credible, and well-structured content.",
+          "It supports visibility work for Google search, Google AI Overviews, ChatGPT, Gemini, and Perplexity.",
+      },
+      {
+        question: "Do you guarantee rankings or AI citations?",
+        answer:
+          "No. Search systems, competition, demand, and customer behaviour sit outside any agency's control. We commit to evidence-based strategy, documented work, and clear reporting on what changed and what did not.",
       },
     ],
-    ctaTitle: "Need SEO fixes that actually move demand?",
-    ctaText: "We can turn your audit issues into a prioritized roadmap for rankings, content, and conversion.",
+    ctaTitle: "Want search and AI visibility built on evidence?",
+    ctaText: "We can audit your current visibility and turn the highest-impact fixes into a practical roadmap, with the source and window behind every number.",
   },
-  "web-automation-system": {
-    slug: "web-automation-system",
-    eyebrow: "Web Development",
-    title: "Web Development Systems",
-    titleAccent: "Built to Convert",
+  "ai-automation-integrations": {
+    slug: "ai-automation-integrations",
+    eyebrow: "AI Automation & Integrations",
+    title: "Automation Systems That",
+    titleAccent: "Save Team Time",
     description:
-      "Launch a fast, modern, conversion-focused website with clean architecture, strong CTAs, responsive UI, and measurable performance.",
-    metaTitle: "Web Development Service",
+      "Connect your forms, CRM, calendars, reports, and notifications so leads move faster, follow-up happens on time, and repetitive work gets handled cleanly, with human review where judgment matters.",
+    metaTitle: "AI Automation & Integrations Service",
     metaDescription:
-      "Conversion-focused web development for fast websites, landing pages, responsive UI, technical SEO, analytics, and performance.",
+      "AI automation and integration systems for lead capture, CRM workflows, lead routing, follow-up, reporting dashboards, and tool integrations.",
+    heroImage: "/assets/services/cards/ai-automation.webp",
+    heroImageAlt: "3D automation dashboard with connected workflow elements",
+    supportImage: "/assets/services/5.webp",
+    supportImageAlt: "3D automation workflow interface",
+    ctaImage: "/assets/services/20.webp",
+    ctaImageAlt: "3D checklist and shield for automation quality control",
+    proof: ["CRM workflows", "Lead routing", "AI-assisted handoff", "Reporting dashboards"],
+    outcomes: [
+      {
+        title: "Faster lead response",
+        text: "New inquiries can trigger the right notifications, CRM updates, and follow-up steps without delay.",
+      },
+      {
+        title: "Cleaner operational visibility",
+        text: "Dashboards and structured data make it easier to see what is stuck, what is moving, and what needs attention.",
+      },
+      {
+        title: "Less repetitive admin work",
+        text: "Manual copy-paste, status updates, reminders, and routine summaries are replaced with reliable workflows.",
+      },
+    ],
+    includes: [
+      { title: "Workflow audit", text: "Map the current lead, reporting, and internal handoff process before anything is automated." },
+      { title: "CRM automation", text: "Route leads, update stages, assign owners, and trigger notifications." },
+      { title: "Tool integrations", text: "Connect forms, calendars, WhatsApp, email, CRM, sheets, dashboards, and APIs." },
+      { title: "AI qualification", text: "Use assistant-style flows for summaries, tagging, scoring, and handoff notes." },
+      { title: "Lead capture", text: "Forms, CTAs, booking links, and chat handoff designed for qualified inquiries." },
+      { title: "Reporting dashboards", text: "Turn scattered activity into practical pipeline and conversion views." },
+    ],
+    process: [
+      { title: "Map", text: "Document the tools, handoffs, data fields, owners, and manual bottlenecks." },
+      { title: "Design", text: "Define the workflow logic, triggers, fallbacks, human review points, and reporting outputs." },
+      { title: "Connect", text: "Build the integrations and automations with clear testing checkpoints." },
+      { title: "Monitor", text: "Review workflow performance, fix missed cases, and improve the system over time." },
+    ],
+    definitions: [
+      {
+        term: "Workflow automation",
+        description: "Rules and integrations that move data, trigger actions, and reduce repetitive manual steps.",
+      },
+      {
+        term: "Lead routing",
+        description: "The logic that sends each inquiry to the right person, channel, CRM stage, or follow-up sequence.",
+      },
+      {
+        term: "Operational dashboard",
+        description: "A reporting view that turns activity from multiple tools into clearer decisions and priorities.",
+      },
+    ],
+    comparison: [
+      {
+        signal: "Lead handling",
+        before: "Manual checking and delayed replies",
+        after: "Automated routing, alerts, ownership, and follow-up context",
+      },
+      {
+        signal: "Data quality",
+        before: "Scattered notes and inconsistent fields",
+        after: "Structured records with cleaner stages and source visibility",
+      },
+      {
+        signal: "Reporting",
+        before: "Separate tools with unclear performance",
+        after: "Dashboards showing pipeline, sources, actions, and blockers",
+      },
+    ],
+    faqs: [
+      {
+        question: "What can you automate?",
+        answer:
+          "Common automations include lead capture, qualification, routing, CRM updates, follow-up, onboarding, reporting, notifications, data synchronization, and AI-assisted responses.",
+      },
+      {
+        question: "Do we need to change our tools?",
+        answer:
+          "Not always. We first map your current stack and then recommend whether to connect, simplify, or replace specific tools.",
+      },
+      {
+        question: "Can AI be included safely?",
+        answer:
+          "Yes. AI is used where it helps with summaries, routing, qualification, and reporting, with clear rules, safeguards, and human review where judgment or sensitive information is involved.",
+      },
+      {
+        question: "Do you automate a process before mapping it?",
+        answer:
+          "No. We do not automate a broken process before mapping it. Each workflow includes ownership, error handling, and documentation.",
+      },
+    ],
+    ctaTitle: "Want fewer manual tasks and faster lead handoff?",
+    ctaText: "We can map your workflow and show which automations will save the most time without breaking your process.",
+  },
+  "web-design-development": {
+    slug: "web-design-development",
+    eyebrow: "Web Design & Development",
+    title: "Websites Designed for",
+    titleAccent: "Trust and Action",
+    description:
+      "Fast, accessible websites built around the customer's path from first visit to enquiry, with technical SEO, structured data, and tracking set up at launch instead of bolted on later.",
+    metaTitle: "Conversion-Focused Web Design & Development Service",
+    metaDescription:
+      "Conversion-focused web design and development: fast websites, landing pages, UI/UX, technical SEO, performance, and tracking, built as one system.",
     heroImage: "/assets/services/hero-growth-system.webp",
-    heroImageAlt: "3D digital growth system with connected automation elements",
-    supportImage: "/assets/services/cards/ai-automation.webp",
-    supportImageAlt: "3D automation dashboard with workflow elements",
-    ctaImage: "/assets/services/cards/web-dev.webp",
-    ctaImageAlt: "3D web development interface for conversion-focused sites",
-    proof: ["Fast websites", "Landing pages", "Technical SEO ready", "Conversion tracking"],
+    heroImageAlt: "3D digital growth system with connected website elements",
+    supportImage: "/assets/services/cards/web-dev.webp",
+    supportImageAlt: "3D web development interface for conversion-focused sites",
+    ctaImage: "/assets/services/cards/uiux-brand.webp",
+    ctaImageAlt: "3D UI UX card for brand and interface design",
+    proof: [
+      "ForensicPsychology.pro: planned, designed, written, and developed end to end by SearchForge Media",
+      "Documented build performance: 99 mobile and 100 desktop PageSpeed Performance scores",
+      "Technical SEO and tracking set up at launch",
+    ],
     outcomes: [
       {
         title: "A website that explains fast",
         text: "Visitors understand the offer, proof, and next action without digging through clutter.",
       },
       {
-        title: "Less manual lead handling",
-        text: "Forms, booking links, and contact paths are easy to use, easy to track, and easy to improve.",
+        title: "Clearer user decisions",
+        text: "Structure, hierarchy, and proof placement help visitors understand what you do, who it is for, and why they should trust you, faster.",
       },
       {
         title: "A measurable conversion path",
@@ -279,11 +301,11 @@ export const serviceDetailPages = {
     ],
     includes: [
       { title: "Website builds", text: "Modern service sites, landing pages, and resource pages with responsive UI." },
-      { title: "UI/UX design", text: "Clear hierarchy, premium visuals, and journeys built around buyer confidence." },
+      { title: "UI/UX design", text: "Clear hierarchy, wireframes, visual systems, and journeys built around buyer confidence." },
+      { title: "Design system", text: "Define colors, type, spacing, buttons, components, and reusable patterns." },
       { title: "Lead capture", text: "Forms, CTAs, booking links, and chat handoff designed for qualified inquiries." },
-      { title: "Technical SEO", text: "Clean markup, metadata, schema-ready sections, sitemap alignment, and indexable pages." },
       { title: "Performance", text: "Fast loading, stable layout, optimized images, and mobile-first implementation." },
-      { title: "Analytics", text: "Conversion events and reporting hooks that make performance easier to improve." },
+      { title: "Technical SEO & analytics", text: "Clean markup, metadata, schema-ready sections, sitemap alignment, and conversion events." },
     ],
     process: [
       { title: "Map", text: "Document the offer, audience, lead journey, tool stack, and operational gaps." },
@@ -293,8 +315,8 @@ export const serviceDetailPages = {
     ],
     definitions: [
       {
-        term: "Conversion system",
-        description: "A website structure that guides visitors from problem awareness to a measurable action.",
+        term: "Conversion design",
+        description: "Design choices that reduce doubt and make the next action feel clear and credible.",
       },
       {
         term: "Performance-ready build",
@@ -338,297 +360,110 @@ export const serviceDetailPages = {
         answer:
           "No. Existing sites can be improved with better sections, page speed, CTAs, forms, analytics, and conversion-focused layouts.",
       },
-    ],
-    ctaTitle: "Want a website that feels premium and converts?",
-    ctaText: "We can review your current pages and show which sections, CTAs, speed fixes, and tracking updates matter first.",
-  },
-  "data-automation": {
-    slug: "data-automation",
-    eyebrow: "Data & Automation",
-    title: "Automation Systems That",
-    titleAccent: "Save Team Time",
-    description:
-      "Connect your forms, CRM, reports, notifications, and AI-assisted workflows so leads move faster and repetitive work gets handled cleanly.",
-    metaTitle: "Data & Automation Service",
-    metaDescription:
-      "Data and automation systems for CRM workflows, lead routing, reporting dashboards, AI-assisted follow-up, and tool integrations.",
-    heroImage: "/assets/services/cards/ai-automation.webp",
-    heroImageAlt: "3D automation dashboard with connected workflow elements",
-    supportImage: "/assets/services/5.webp",
-    supportImageAlt: "3D automation workflow interface",
-    ctaImage: "/assets/services/20.webp",
-    ctaImageAlt: "3D checklist and shield for automation quality control",
-    proof: ["CRM workflows", "Lead routing", "AI-assisted handoff", "Reporting dashboards"],
-    outcomes: [
-      {
-        title: "Faster lead response",
-        text: "New inquiries can trigger the right notifications, CRM updates, and follow-up steps without delay.",
-      },
-      {
-        title: "Cleaner operational visibility",
-        text: "Dashboards and structured data make it easier to see what is stuck, what is moving, and what needs attention.",
-      },
-      {
-        title: "Less repetitive admin work",
-        text: "Manual copy-paste, status updates, reminders, and routine summaries are replaced with reliable workflows.",
-      },
-    ],
-    includes: [
-      { title: "Workflow audit", text: "Map the current lead, sales, reporting, and internal handoff process." },
-      { title: "CRM automation", text: "Route leads, update stages, assign owners, and trigger notifications." },
-      { title: "AI qualification", text: "Use assistant-style flows for summaries, tagging, scoring, and handoff notes." },
-      { title: "Tool integrations", text: "Connect forms, calendars, WhatsApp, email, CRM, sheets, dashboards, and APIs." },
-      { title: "Reporting dashboards", text: "Turn scattered activity into practical pipeline and conversion views." },
-      { title: "QA and documentation", text: "Test edge cases and document how each workflow should behave." },
-    ],
-    process: [
-      { title: "Map", text: "Document the tools, handoffs, data fields, owners, and manual bottlenecks." },
-      { title: "Design", text: "Define the workflow logic, triggers, fallbacks, and reporting outputs." },
-      { title: "Connect", text: "Build the integrations and automations with clear testing checkpoints." },
-      { title: "Monitor", text: "Review workflow performance, fix missed cases, and improve the system over time." },
-    ],
-    definitions: [
-      {
-        term: "Workflow automation",
-        description: "Rules and integrations that move data, trigger actions, and reduce repetitive manual steps.",
-      },
-      {
-        term: "Lead routing",
-        description: "The logic that sends each inquiry to the right person, channel, CRM stage, or follow-up sequence.",
-      },
-      {
-        term: "Operational dashboard",
-        description: "A reporting view that turns activity from multiple tools into clearer decisions and priorities.",
-      },
-    ],
-    comparison: [
-      {
-        signal: "Lead handling",
-        before: "Manual checking and delayed replies",
-        after: "Automated routing, alerts, ownership, and follow-up context",
-      },
-      {
-        signal: "Data quality",
-        before: "Scattered notes and inconsistent fields",
-        after: "Structured records with cleaner stages and source visibility",
-      },
-      {
-        signal: "Reporting",
-        before: "Separate tools with unclear performance",
-        after: "Dashboards showing pipeline, sources, actions, and blockers",
-      },
-    ],
-    faqs: [
-      {
-        question: "What can you automate?",
-        answer:
-          "Common automations include lead routing, CRM updates, email or WhatsApp handoff, notifications, reporting, summaries, qualification, and repetitive admin tasks.",
-      },
-      {
-        question: "Do we need to change our tools?",
-        answer:
-          "Not always. We first map your current stack and then recommend whether to connect, simplify, or replace specific tools.",
-      },
-      {
-        question: "Can AI be included safely?",
-        answer:
-          "Yes. AI is used where it helps with summaries, routing, qualification, and reporting, with clear rules and review points.",
-      },
-    ],
-    ctaTitle: "Want fewer manual tasks and faster lead handoff?",
-    ctaText: "We can map your workflow and show which automations will save the most time without breaking your process.",
-  },
-  "ui-ux-design": {
-    slug: "ui-ux-design",
-    eyebrow: "UI/UX & Design",
-    title: "Interfaces Designed for",
-    titleAccent: "Trust and Action",
-    description:
-      "Design premium digital experiences that make your offer easier to understand, your brand easier to trust, and your next step easier to take.",
-    metaTitle: "UI/UX Design Service",
-    metaDescription:
-      "UI/UX and brand design for websites, landing pages, service pages, wireframes, prototypes, design systems, and conversion-focused experiences.",
-    heroImage: "/assets/services/cards/uiux-brand.webp",
-    heroImageAlt: "3D UI UX design interface with premium brand elements",
-    supportImage: "/assets/services/16.webp",
-    supportImageAlt: "3D design system and creative interface",
-    ctaImage: "/assets/services/cards/uiux-brand.webp",
-    ctaImageAlt: "3D UI UX card for brand and interface design",
-    proof: ["UX research", "Wireframes", "Visual systems", "Conversion design"],
-    outcomes: [
-      {
-        title: "Clearer user decisions",
-        text: "Visitors can understand what you do, who it is for, and why they should trust you faster.",
-      },
-      {
-        title: "A more premium brand experience",
-        text: "Typography, spacing, hierarchy, imagery, and interaction patterns feel intentional across the journey.",
-      },
-      {
-        title: "Better conversion flow",
-        text: "Pages guide users from first impression to proof, comparison, confidence, and action.",
-      },
-    ],
-    includes: [
-      { title: "UX audit", text: "Find friction, unclear hierarchy, weak proof, and confusing page decisions." },
-      { title: "Wireframes", text: "Structure the page before visual polish so messaging and flow are solid." },
-      { title: "Visual design", text: "Create polished sections, cards, forms, CTAs, and responsive states." },
-      { title: "Design system", text: "Define colors, type, spacing, buttons, components, and reusable patterns." },
-      { title: "Prototype support", text: "Prepare flows that make key interactions and states easier to review." },
-      { title: "Developer handoff", text: "Provide practical specs and assets so implementation stays faithful." },
-    ],
-    process: [
-      { title: "Research", text: "Understand user doubts, page goals, brand tone, and current conversion barriers." },
-      { title: "Structure", text: "Plan the page hierarchy, content flow, proof placement, and CTA rhythm." },
-      { title: "Design", text: "Create high-fidelity responsive UI with a consistent visual system." },
-      { title: "Refine", text: "Review readability, states, spacing, accessibility, and implementation details." },
-    ],
-    definitions: [
-      {
-        term: "UX design",
-        description: "The structure and decision flow that helps users understand, compare, trust, and act.",
-      },
-      {
-        term: "UI design",
-        description: "The visual system of layouts, buttons, typography, color, spacing, imagery, and components.",
-      },
-      {
-        term: "Conversion design",
-        description: "Design choices that reduce doubt and make the next action feel clear and credible.",
-      },
-    ],
-    comparison: [
-      {
-        signal: "First impression",
-        before: "Generic layout with weak hierarchy",
-        after: "Premium visual system with clear offer and action",
-      },
-      {
-        signal: "User journey",
-        before: "Sections feel disconnected",
-        after: "Flow builds understanding, proof, confidence, and conversion",
-      },
-      {
-        signal: "Implementation",
-        before: "One-off styles and inconsistent states",
-        after: "Reusable components, responsive rules, and cleaner handoff",
-      },
-    ],
-    faqs: [
-      {
-        question: "Do you design only websites?",
-        answer:
-          "No. We design websites, landing pages, service pages, dashboards, forms, marketing sections, brand systems, and reusable UI components.",
-      },
       {
         question: "Can you redesign an existing page?",
         answer:
-          "Yes. We can audit the current page, keep what works, remove friction, and redesign the experience around clarity and conversion.",
-      },
-      {
-        question: "Will the design be developer-friendly?",
-        answer:
-          "Yes. We design with implementation in mind: responsive constraints, reusable components, realistic assets, and clear states.",
+          "Yes. We audit the current page, keep what works, remove friction, and redesign the experience around clarity and conversion.",
       },
     ],
-    ctaTitle: "Want your site to feel premium and easier to choose?",
-    ctaText: "We can review your current experience and show exactly where design is creating doubt or slowing conversions.",
+    ctaTitle: "Want a website that is easier to choose?",
+    ctaText: "We can review your current pages and show which sections, CTAs, speed fixes, and tracking updates matter first.",
   },
-  "sales-business-development": {
-    slug: "sales-business-development",
-    eyebrow: "Sales & Business Development",
-    title: "Sales Systems for",
-    titleAccent: "Qualified Pipeline",
+  "conversion-growth-strategy": {
+    slug: "conversion-growth-strategy",
+    eyebrow: "Conversion & Growth Strategy",
+    title: "Growth Strategy Built on",
+    titleAccent: "Evidence, Not Guesswork",
     description:
-      "Build a practical outbound and follow-up engine that targets the right accounts, qualifies opportunities, and keeps your pipeline moving.",
-    metaTitle: "Sales & Business Development Service",
+      "Find the highest-impact gaps across visibility, messaging, user journeys, tracking, and sales before spending more on execution, and leave with a prioritised roadmap instead of a generic package.",
+    metaTitle: "Conversion & Growth Strategy Service",
     metaDescription:
-      "Sales and business development systems for lead generation, outreach, qualification, CRM pipeline support, follow-up, and reporting.",
-    heroImage: "/assets/services/cards/sales-growth.webp",
-    heroImageAlt: "3D sales growth dashboard with pipeline and lead generation elements",
-    supportImage: "/assets/services/19.webp",
-    supportImageAlt: "3D rocket and analytics dashboard for pipeline growth",
-    ctaImage: "/assets/services/cards/sales-growth.webp",
-    ctaImageAlt: "3D sales growth card for qualified pipeline",
-    proof: ["ICP targeting", "Outbound campaigns", "Lead qualification", "CRM pipeline support"],
+      "Conversion and growth strategy: website and funnel audits, messaging and positioning, conversion and analytics review, and a prioritised 90-day roadmap.",
+    heroImage: "/assets/services/cards/conversion-growth-strategy-icon-170-v2.avif",
+    heroImageAlt: "3D conversion and growth strategy dashboard",
+    supportImage: "/assets/services/16.webp",
+    supportImageAlt: "3D strategy and planning interface",
+    ctaImage: "/assets/services/20.webp",
+    ctaImageAlt: "3D trust shield and checklist for strategy quality control",
+    proof: ["Website and funnel audits", "Evidence-ranked priorities", "90-day roadmap", "Measurement defined before execution"],
     outcomes: [
       {
-        title: "Sharper prospect targeting",
-        text: "Outreach focuses on accounts and roles that match your offer, market, budget, and timing.",
+        title: "Sharper priorities",
+        text: "Opportunities are ranked by impact, evidence, effort, dependencies, and risk, so the first work is the work that matters.",
       },
       {
-        title: "Cleaner qualification",
-        text: "Leads are evaluated against fit, need, urgency, authority, and next-step readiness.",
+        title: "Less disconnected execution",
+        text: "Visibility, messaging, journeys, and tracking are diagnosed together instead of as separate tasks.",
       },
       {
-        title: "More visible pipeline movement",
-        text: "CRM stages, notes, follow-ups, and reporting make sales activity easier to manage and improve.",
+        title: "Clearer measurement",
+        text: "Baselines, leading indicators, and conversion events are defined before execution, so progress can be judged honestly.",
       },
     ],
     includes: [
-      { title: "ICP and list strategy", text: "Define the industries, company types, roles, and buyer signals worth targeting." },
-      { title: "Lead generation", text: "Build focused prospect lists with useful context for outreach." },
-      { title: "Outbound messaging", text: "Create cold email, LinkedIn, and follow-up messaging aligned to your offer." },
-      { title: "Qualification flows", text: "Score and route leads based on fit, intent, problem, and next-step clarity." },
-      { title: "CRM hygiene", text: "Keep stages, ownership, notes, and follow-ups clean enough for decision-making." },
-      { title: "Pipeline reporting", text: "Track activity, replies, meetings, opportunities, blockers, and next priorities." },
+      { title: "Website and funnel audits", text: "Review visibility, messaging, user paths, and tracking across the full journey." },
+      { title: "Messaging and positioning", text: "Check whether the offer is stated in the words buyers actually use." },
+      { title: "Conversion review", text: "Find where qualified visitors drop off between first visit and enquiry." },
+      { title: "Analytics review", text: "Check that events, sources, and reports measure meaningful actions, not activity." },
+      { title: "Opportunity prioritization", text: "Separate evidence from assumptions and rank what to fix first." },
+      { title: "90-day roadmap", text: "A written plan with ownership, dependencies, review points, and documentation." },
     ],
     process: [
-      { title: "Position", text: "Clarify the offer, market, ideal customer, pain points, and proof." },
-      { title: "Target", text: "Build prospect criteria, list sources, segmentation, and outreach angles." },
-      { title: "Launch", text: "Run focused outreach and qualification with clean CRM tracking." },
-      { title: "Improve", text: "Refine lists, messaging, objections, follow-ups, and reporting based on response data." },
+      { title: "Discover", text: "Align on goals, current bottlenecks, website and workflow context, and any useful data." },
+      { title: "Diagnose", text: "Audit visibility, messaging, journeys, tracking, and sales handoff for the gaps that cost enquiries." },
+      { title: "Prioritize", text: "Rank opportunities by impact, evidence, effort, dependencies, and risk." },
+      { title: "Roadmap", text: "Deliver the prioritised plan and the most practical next step, including when we are not the right fit." },
     ],
     definitions: [
       {
-        term: "ICP",
-        description: "Ideal Customer Profile: the company type, role, need, and buying context most likely to convert.",
+        term: "Conversion audit",
+        description: "A structured review of where qualified visitors hesitate, drop off, or fail to act, and why.",
       },
       {
-        term: "Lead qualification",
-        description: "The process of deciding whether a prospect is a good fit and ready for a meaningful next step.",
+        term: "Prioritised roadmap",
+        description: "A sequenced plan that ranks work by expected impact and evidence, with owners and review points.",
       },
       {
-        term: "Pipeline support",
-        description: "The CRM, follow-up, reporting, and coordination work that keeps opportunities from going cold.",
+        term: "Measurement baseline",
+        description: "The starting numbers and definitions that later results are honestly compared against.",
       },
     ],
     comparison: [
       {
-        signal: "Prospecting",
-        before: "Broad lists and generic outreach",
-        after: "Focused ICP, segmented angles, and better fit signals",
+        signal: "Starting point",
+        before: "A generic package of services",
+        after: "The business problem, diagnosed first",
       },
       {
-        signal: "Follow-up",
-        before: "Missed reminders and scattered notes",
-        after: "Clear stages, owners, next steps, and timely follow-ups",
+        signal: "Priorities",
+        before: "Activity chosen by habit or opinion",
+        after: "Work ranked by impact, evidence, and effort",
       },
       {
-        signal: "Pipeline",
-        before: "Activity without clear opportunity view",
-        after: "Qualified meetings, CRM visibility, and reporting priorities",
+        signal: "Reporting",
+        before: "Activity counts without conclusions",
+        after: "Measurement tied to leads, calls, and booked meetings",
       },
     ],
     faqs: [
       {
-        question: "Do you handle lead generation?",
+        question: "What does the strategy engagement cover?",
         answer:
-          "Yes. We help with ICP definition, prospect lists, outreach messaging, qualification, follow-up structure, and pipeline reporting.",
+          "Audits of visibility, messaging, user journeys, tracking, and sales handoff, ending in a prioritised roadmap. The strategy changes by market, risk, data access, sales cycle, and implementation capacity, so every engagement starts with discovery.",
       },
       {
-        question: "Is this only cold outreach?",
+        question: "How is pricing set?",
         answer:
-          "No. It can include outbound, LinkedIn, lead qualification, CRM support, follow-up processes, and sales reporting.",
+          "Pricing depends on the problem, scope, technical complexity, number of pages or workflows, implementation responsibility, and level of ongoing support. We start with a free audit, define the highest-impact work, then provide a scoped recommendation. You should not pay for a generic package containing services your business does not need.",
       },
       {
-        question: "Can this connect with website leads?",
+        question: "Can you work with our existing team?",
         answer:
-          "Yes. Website inquiries can be routed into the same qualification and CRM process so sales has context from the first touch.",
+          "Yes. We can lead strategy and implementation, provide specialist support, or work alongside your developers, marketers, writers, designers, sales team, and leadership, with ownership and review points defined early.",
       },
     ],
-    ctaTitle: "Need a cleaner sales engine and better-qualified leads?",
-    ctaText: "We can review your offer, target market, CRM flow, and outreach process to identify the fastest pipeline fixes.",
+    ctaTitle: "Need the gaps named before you spend more?",
+    ctaText: "Start with a free audit. We will identify the likely problem, explain the most practical next step, and tell you when SearchForge Media is not the right fit.",
   },
 } satisfies Record<string, ServiceDetailData>;
 

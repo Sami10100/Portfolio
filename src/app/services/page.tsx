@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
 import { ServicesPage } from "@/components/services-page";
 import { siteConfig } from "@/config/site";
 import "./services.css";
@@ -29,10 +30,10 @@ export const metadata: Metadata = {
 };
 
 const services = [
-  ["Search Growth and AI Visibility", "/services/seo-growth-engine"],
-  ["AI Automation and Integrations", "/services/data-automation"],
-  ["Conversion-Focused Web Design and Development", "/services/web-automation-system"],
-  ["Conversion and Growth Strategy", "/free-audit"],
+  ["Search Growth and AI Visibility", "/services/search-growth-ai-visibility"],
+  ["AI Automation and Integrations", "/services/ai-automation-integrations"],
+  ["Conversion-Focused Web Design and Development", "/services/web-design-development"],
+  ["Conversion and Growth Strategy", "/services/conversion-growth-strategy"],
 ] as const;
 
 const servicesSchema = {
@@ -93,9 +94,9 @@ const servicesSchema = {
 export default function ServicesRoute() {
   return (
     <>
-      <ExactSearchForgeMediaFragment part="nav" />
+      <Header />
       <ServicesPage />
-      <ExactSearchForgeMediaFragment part="footer" />
+      <Footer />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
