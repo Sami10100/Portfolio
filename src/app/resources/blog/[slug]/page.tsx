@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { author, blogPosts, getBlogPost, getBlogPostPrimaryImage } from "@/content/blog-posts";
 import { siteConfig } from "@/config/site";
 import "./article.css";
@@ -210,7 +210,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
 
   return (
     <div className="sb-article-page">
-      <ExactSearchForge MediaFragment part="nav" />
+      <ExactSearchForgeMediaFragment part="nav" />
       <main>
         <header className="sb-article-hero">
           <div className="sb-article-wrap">
@@ -380,7 +380,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
           </div>
         </section>
       </main>
-      <ExactSearchForge MediaFragment part="footer" />
+      <ExactSearchForgeMediaFragment part="footer" />
       {schemas.map((schema, index) => (
         <script
           key={index}

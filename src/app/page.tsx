@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSearchForge Media } from "@/components/exact-sitesbrand";
+import { ExactSearchForgeMedia } from "@/components/exact-sitesbrand";
 import type { HomepageBlogPost } from "@/components/strategic-homepage";
 import { siteConfig } from "@/config/site";
 import { blogPosts } from "@/content/blog-posts";
@@ -257,7 +257,7 @@ export default function Home() {
 
   return (
     <>
-      <ExactSearchForge Media
+      <ExactSearchForgeMedia
         latestBlogPosts={latestBlogPosts}
         homepageFaqs={homepageFaqs}
       />

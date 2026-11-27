@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { buildServiceDetailSchemas, ServiceDetailPage, serviceDetailPages } from "@/components/service-detail-page";
 import "../service-detail.css";
 
@@ -36,9 +36,9 @@ export default function SalesBusinessDevelopmentRoute() {
 
   return (
     <>
-      <ExactSearchForge MediaFragment part="nav" />
+      <ExactSearchForgeMediaFragment part="nav" />
       <ServiceDetailPage page={page} />
-      <ExactSearchForge MediaFragment part="footer" />
+      <ExactSearchForgeMediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

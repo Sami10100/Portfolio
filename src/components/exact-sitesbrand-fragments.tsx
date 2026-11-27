@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef } from "react";
-import { exactExportCss, exactStabilityCss, getExactSearchForge MediaHtml } from "@/components/exact-sitesbrand";
+import { exactExportCss, exactStabilityCss, getExactSearchForgeMediaHtml } from "@/components/exact-sitesbrand";
 import { strategicHomepageCss } from "@/components/strategic-homepage";
 import { attachNewsletterSignup } from "@/lib/newsletter-dom";
 
@@ -16,7 +16,7 @@ const marker = {
 };
 
 function getFragment(part: ExactFragmentPart) {
-  const html = getExactSearchForge MediaHtml();
+  const html = getExactSearchForgeMediaHtml();
 
   if (part === "nav") {
     const start = html.indexOf(marker.nav);
@@ -41,7 +41,7 @@ function getFragment(part: ExactFragmentPart) {
   return html.slice(start, end);
 }
 
-export function ExactSearchForge MediaFragment({ part }: { part: ExactFragmentPart }) {
+export function ExactSearchForgeMediaFragment({ part }: { part: ExactFragmentPart }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const html = useMemo(() => getFragment(part), [part]);
 

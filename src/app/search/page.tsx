@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { blogPosts } from "@/content/blog-posts";
 
 const coreSearchablePages = [
@@ -118,7 +118,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <div className="min-h-screen bg-[var(--lsurface)] text-[var(--ltext)]">
-      <ExactSearchForge MediaFragment part="nav" />
+      <ExactSearchForgeMediaFragment part="nav" />
       <main className="mx-auto max-w-[980px] px-7 py-20">
         <span className="eyebrow text-[#006f7c]">Site search</span>
         <h1 className="font-display mt-4 text-[clamp(38px,6vw,70px)] font-extrabold leading-[1.04] tracking-[-.035em]">
@@ -160,7 +160,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           )}
         </section>
       </main>
-      <ExactSearchForge MediaFragment part="footer" />
+      <ExactSearchForgeMediaFragment part="footer" />
     </div>
   );
 }

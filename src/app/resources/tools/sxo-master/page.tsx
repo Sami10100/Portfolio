@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 import { SxoMasterClient } from "./sxo-master-client";
 import "./sxo-master.css";
@@ -135,9 +135,9 @@ function schema() {
 export default function SxoMasterPage() {
   return (
     <>
-      <ExactSearchForge MediaFragment part="nav" />
+      <ExactSearchForgeMediaFragment part="nav" />
       <SxoMasterClient />
-      <ExactSearchForge MediaFragment part="footer" />
+      <ExactSearchForgeMediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema()).replace(/</g, "\\u003c") }}

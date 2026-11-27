@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig, team } from "@/config/site";
 import "./about.css";
 
@@ -212,7 +212,7 @@ function ImageStage({
 export default function AboutPage() {
   return (
     <div className="about-page">
-      <ExactSearchForge MediaFragment part="nav" />
+      <ExactSearchForgeMediaFragment part="nav" />
       <main>
         <section className="about-band about-dark about-hero">
           <div className="about-wrap about-split hero-split">
@@ -433,7 +433,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <ExactSearchForge MediaFragment part="team" />
+        <ExactSearchForgeMediaFragment part="team" />
 
         <section className="about-band about-light about-final">
           <div className="about-wrap final-card">
@@ -468,7 +468,7 @@ export default function AboutPage() {
           </div>
         </section>
       </main>
-      <ExactSearchForge MediaFragment part="footer" />
+      <ExactSearchForgeMediaFragment part="footer" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

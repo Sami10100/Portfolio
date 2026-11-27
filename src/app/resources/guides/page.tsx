@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExactSearchForge MediaFragment } from "@/components/exact-sitesbrand-fragments";
+import { ExactSearchForgeMediaFragment } from "@/components/exact-sitesbrand-fragments";
 import { siteConfig } from "@/config/site";
 import { GuidesClient } from "./guides-client";
 import { books, ebook, faqs, updated } from "./guides-data";
@@ -92,7 +92,7 @@ export default function GuidesResourcesPage() {
 
   return (
     <div className="min-h-screen bg-[#f5f7fb] text-[#1a1b41]">
-      <ExactSearchForge MediaFragment part="nav" />
+      <ExactSearchForgeMediaFragment part="nav" />
       <main>
         <section className="bg-[radial-gradient(circle_at_50%_0%,rgba(0,229,255,.13),transparent_34%),linear-gradient(180deg,#090d1e_0%,#070819_100%)] px-5 py-16 sm:px-7 sm:py-24">
           <div className="mx-auto max-w-[1180px] text-center">
@@ -109,7 +109,7 @@ export default function GuidesResourcesPage() {
         </section>
         <GuidesClient calendlyUrl={siteConfig.calendlyUrl} />
       </main>
-      <ExactSearchForge MediaFragment part="footer" />
+      <ExactSearchForgeMediaFragment part="footer" />
       {pageSchemas.map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       ))}
