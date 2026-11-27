@@ -8,7 +8,7 @@ import "./about.css";
 export const metadata: Metadata = {
   title: "About SearchForge Media | Psychology, Design & Technology",
   description:
-    "Learn how SearchForge Media blends psychology, design, SEO, AI search optimization, automation, and development to build growth systems for ambitious brands.",
+    "SearchForge Media grew out of 8+ years of professional writing and a background in psychology. This is how that work became an agency for search, AI visibility, automation, and conversion-focused websites.",
   alternates: {
     canonical: "/about",
   },
@@ -16,80 +16,68 @@ export const metadata: Metadata = {
 
 const storyCards = [
   {
-    title: "Psychology-Driven",
-    text: "We start with insight, understanding why people click, trust, and convert before we design a single pixel.",
+    title: "The Writing Years",
+    text: "More than 1,000 articles across healthcare, education, and technology taught us how people actually read online, and how quickly they leave when a page wastes their time.",
     icon: "01",
   },
   {
-    title: "Design-Led",
-    text: "Every screen is crafted to build trust, hold attention, and move visitors one decisive step closer to action.",
+    title: "The Psychology",
+    text: "Our founder is a psychologist. That training sits underneath the writing and the design work: why a visitor trusts one page, doubts another, and acts on a third.",
     icon: "02",
   },
   {
-    title: "Technology-Powered",
-    text: "We use AI, automation, and modern engineering to build sites that scale faster than the markets they serve.",
+    title: "The Build",
+    text: "We stopped advising from the sidelines and built a site of our own, end to end. Strategy, content, design, code, and search foundations, all ours. That build is written up as a case study.",
     icon: "03",
   },
 ] as const;
 
 const whyCards = [
   {
-    title: "Psychology-Led Strategy",
-    text: "We blend behavioral insights with data to shape strategies that resonate and perform.",
+    title: "Problem-First Strategy",
+    text: "Every engagement starts with the business problem, the audience, and the action that counts as success. Services come after that, and only the ones the problem needs.",
     image: "/assets/service-ai-search.webp",
   },
   {
-    title: "Search Built for AI",
-    text: "We optimize for how people and AI discover, evaluate, and choose brands today.",
+    title: "Evidence Before Claims",
+    text: "We show the Search Console view, the PageSpeed result, and the date range behind a number. If the evidence is thin, we say so on the page.",
     image: "/assets/service-seo-content.webp",
   },
   {
-    title: "Design That Converts",
-    text: "Beautiful, intuitive experiences crafted to engage, build trust, and drive action.",
+    title: "Documented Execution",
+    text: "The work is written down as it happens: what changed, why, and what we checked afterwards. You can follow any decision back to its reason.",
     image: "/assets/service-uiux.webp",
   },
   {
-    title: "Systems That Scale",
-    text: "We engineer scalable, automated systems that grow with your brand and goals.",
+    title: "Honest Measurement",
+    text: "Verified results stay separate from projections, and we do not guarantee rankings. Search systems and customer behaviour sit outside any agency's control, ours included.",
     image: "/assets/about-logo-platform.webp",
   },
 ] as const;
 
 const services = [
   {
-    title: "AI Search Optimization",
-    text: "Optimize for visibility across AI search and next-gen discovery.",
+    title: "Search Growth & AI Visibility",
+    text: "Technical SEO, content systems, and structured data, with AEO and GEO work that helps search engines and AI systems read your site accurately.",
     image: "/assets/service-ai-search.webp",
     badge: "Flagship",
   },
   {
-    title: "SEO & Content Strategy",
-    text: "Rank higher with content that connects and converts.",
-    image: "/assets/service-seo-content.webp",
-    badge: "",
-  },
-  {
-    title: "AI Automation",
-    text: "Automate workflows and scale operations with AI.",
+    title: "AI Automation & Integrations",
+    text: "Lead capture, CRM updates, follow-up, and reporting turned into documented workflows, with human review where judgement matters.",
     image: "/assets/service-ai-automation.webp",
     badge: "",
   },
   {
-    title: "UI/UX & Brand Design",
-    text: "Design experiences that build trust and drive action.",
-    image: "/assets/service-uiux.webp",
-    badge: "",
-  },
-  {
-    title: "Web Development",
-    text: "Fast, modern websites built for performance and scale.",
+    title: "Conversion-Focused Web Design & Development",
+    text: "Fast, accessible websites built around the customer's path from first visit to enquiry, with technical SEO and tracking set up at launch.",
     image: "/assets/service-web-dev.webp",
     badge: "",
   },
   {
-    title: "Sales & Lead Generation",
-    text: "Attract, engage, and convert high-intent leads into customers.",
-    image: "/assets/service-lead-generation.webp",
+    title: "Conversion & Growth Strategy",
+    text: "Audits of visibility, messaging, user paths, and tracking, ending in a prioritised roadmap instead of a generic package.",
+    image: "/assets/service-seo-content.webp",
     badge: "",
   },
 ] as const;
@@ -97,26 +85,26 @@ const services = [
 const values = [
   {
     title: "Mission",
-    text: "Help ambitious brands grow through intelligent digital systems that combine human insight with modern technology.",
+    text: "Help businesses get found, get understood, and get enquiries, using the same methods we proved on our own site first.",
     icon: "M",
   },
   {
     title: "Vision",
-    text: "Build a future where psychology, design, and technology work together as one engine for measurable growth.",
+    text: "An agency where a psychologist's understanding of people and an engineer's respect for evidence shape every page we ship.",
     icon: "V",
   },
   {
     title: "Values",
-    text: "Clarity, trust, innovation, and performance are the constants behind every system we ship.",
+    text: "Say what the evidence supports. Write down what was done. Report what changed, including the parts that did not work.",
     icon: "C",
   },
 ] as const;
 
 const principleRow = [
-  ["Clarity", "We make complex growth simple and actionable."],
-  ["Trust", "We build relationships on transparency and reliability."],
-  ["Innovation", "We challenge norms and create what is next."],
-  ["Performance", "We focus on outcomes that drive real growth."],
+  ["Problem First", "We start with the business problem, not a package of services."],
+  ["Evidence", "A claim without a source, a date, or a screenshot does not ship."],
+  ["Documentation", "Ownership, dependencies, and checks are written down, not remembered."],
+  ["Honest Numbers", "Results and projections are reported separately, with their limits stated."],
 ] as const;
 
 const aboutSchema = {
@@ -164,10 +152,9 @@ const aboutSchema = {
       logo: `${siteConfig.siteUrl}/assets/sitesbrand-wordmark-transparent.webp`,
       email: siteConfig.email,
       telephone: siteConfig.phone,
-      foundingDate: "2023",
       slogan: "Where Psychology Meets Design and Technology",
       description:
-        "SearchForge Media blends psychology, design, SEO, AI search optimization, automation, and development to build measurable digital growth systems.",
+        "SearchForge Media is a digital growth agency founded by Hassam Shabbir, a psychologist, writer, and author with 8+ years of professional writing. It provides search growth and AI visibility, AI automation, conversion-focused web development, and growth strategy.",
       sameAs: [siteConfig.social.linkedin, siteConfig.social.facebook],
     },
     ...team.map(([name, role, profile]) => ({
@@ -236,14 +223,17 @@ export default function AboutPage() {
               </h1>
               <div className="about-rich-text">
                 <p>
-                  In <strong>2023</strong>, we started SearchForge Media with nothing but belief,
-                  no clients, no roadmap, just rejection after rejection. Every proposal
-                  was ignored. Every pitch met with silence.
+                  SearchForge Media grew out of a writing desk. For more than eight
+                  years, our founder wrote professionally across healthcare, education,
+                  and technology, over <strong>1,000 articles</strong> in all, while
+                  training and working as a <strong>psychologist</strong>.
                 </p>
                 <p>
-                  Those failures forced us to think deeper, and that is when we found it.
-                  Growth lives at the intersection of <strong>psychology</strong>,{" "}
-                  <strong>design</strong>, and <strong>technology</strong>.
+                  Writing that much, for that long, teaches you one thing: people do not
+                  read pages the way businesses write them. This agency is what happened
+                  when we started building for the reader instead, joining{" "}
+                  <strong>psychology</strong>, <strong>design</strong>, and{" "}
+                  <strong>technology</strong> in one place.
                 </p>
               </div>
               <div className="about-actions-row">
@@ -255,9 +245,9 @@ export default function AboutPage() {
                 </Link>
               </div>
               <div className="about-proof-row" aria-label="SearchForge Media strengths">
-                <span>Strategy-Led</span>
-                <span>AI-Driven</span>
-                <span>Conversion-Focused</span>
+                <span>8+ Years of Writing</span>
+                <span>1,000+ Articles</span>
+                <span>Psychology-Led</span>
               </div>
             </div>
             <ImageStage
@@ -274,22 +264,36 @@ export default function AboutPage() {
             <div className="about-copy">
               <SectionLabel>Our Story</SectionLabel>
               <h2>
-                Built to turn insight into growth<span>.</span>
+                A writer and a psychologist walk into web development<span>.</span>
               </h2>
               <div className="about-rich-text light-text">
                 <p>
-                  The early rejection did not break us. It rewired us. We stopped chasing
-                  trends and started studying behavior: why people stay, why they leave,
-                  and what actually moves them to act.
+                  Hassam Shabbir spent years writing for other people's websites:
+                  healthcare explainers, education guides, technology articles. The
+                  pattern repeated. Clients wanted traffic, then wondered why the
+                  traffic did nothing. The missing piece was rarely the keywords. It
+                  was the page itself, written for a search engine and read by nobody.
                 </p>
                 <p>
-                  Today, SearchForge Media combines psychology, design, SEO, AI search
-                  optimization, automation, and development to help ambitious brands grow
-                  with clarity.
+                  His other work pointed the same way. Through Rise Above Minds, the
+                  nonprofit initiative he founded, he shares mental health and
+                  psychology education with children and communities. Teaching people
+                  how attention and trust actually work changes how you write a
+                  homepage.
                 </p>
                 <p>
-                  We do not just ship websites. We build intelligent growth systems that
-                  attract, convert, and scale.
+                  So we built our own proof. ForensicPsychology.pro started as a blank
+                  canvas: we planned it, designed it, wrote it, and developed it as a
+                  custom Astro site, with SEO, AEO, and GEO foundations built in from
+                  launch. In its first 21 days it earned 6.45K Google impressions and
+                  34 organic clicks, small numbers, reported exactly as Search Console
+                  showed them. After that came recovery work, including Accessify,
+                  where our SEO, AEO, and GEO work is documented at 17.1K impressions
+                  and 428 clicks in the supplied Search Console window.
+                </p>
+                <p>
+                  The agency previously traded as SitesBrand. SearchForge Media is the
+                  same work under a name that says what it does.
                 </p>
               </div>
               <div className="story-card-grid">
@@ -318,9 +322,10 @@ export default function AboutPage() {
                 Built around human behavior and business outcomes<span>.</span>
               </h2>
               <p className="about-section-lead">
-                We are not the cheapest, and we are not for everyone. We are for founders
-                who understand that traffic without trust is just noise. We turn attention
-                into intent, and intent into revenue.
+                Clients come to us after the usual agency experience: reports full of
+                activity, short on evidence. We work the other way round. The problem
+                first, the evidence on the table, the work documented, and the results
+                reported with their limits attached.
               </p>
               <div className="choice-card-grid">
                 {whyCards.map((card) => (
@@ -353,7 +358,7 @@ export default function AboutPage() {
               <div>
                 <SectionLabel>What We Bring</SectionLabel>
                 <h2>
-                  Expertise that blends growth, design, and automation<span>.</span>
+                  Four services, each one learned by doing the work<span>.</span>
                 </h2>
               </div>
               <div className="services-orbit-stage" aria-hidden="true">
@@ -383,7 +388,8 @@ export default function AboutPage() {
               ))}
             </div>
             <p className="about-note">
-              Built for brands that want more than visibility. They want momentum<span>.</span>
+              The numbers behind this work sit in our case studies, with their sources
+              and date ranges attached<span>.</span>
             </p>
           </div>
         </section>
@@ -396,9 +402,9 @@ export default function AboutPage() {
                 The principles behind every growth system we build<span>.</span>
               </h2>
               <p className="about-section-lead">
-                When everything was uncertain, our principles became the compass. They are
-                the reason we say no to vanity work and yes to projects where outcomes
-                actually matter.
+                These are working rules, not wall decoration. They decide which projects
+                we take, what we put on a page, and how we report a month that went
+                badly as plainly as a month that went well.
               </p>
               <div className="values-grid">
                 {values.map((value) => (
@@ -436,8 +442,10 @@ export default function AboutPage() {
                 Ready to build smarter growth<span>?</span>
               </h2>
               <p>
-                The story started with rejection. Yours does not have to. Let us turn
-                strategy, design, and technology into measurable momentum for your brand.
+                If your website needs the same treatment we gave our own, start with a
+                free audit. We will look at the problem first, tell you what we find in
+                plain language, and say honestly if we are not the right fit. Write to
+                us at {siteConfig.email} or call {siteConfig.phone}.
               </p>
               <div className="about-actions-row">
                 <Link className="about-btn about-btn-primary" href="/free-audit">
