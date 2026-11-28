@@ -5,7 +5,7 @@ import { NewsletterSignupForm } from "./newsletter-signup-form";
 
 export function Footer() {
   return (
-    <footer id="footer" className="border-t border-[rgba(255,255,255,.10)] bg-[#060D24] px-7 pb-8 pt-[64px] text-white">
+    <footer id="footer" className="border-t border-[rgba(255,255,255,.10)] bg-[#050505] px-7 pb-0 pt-[64px] text-white">
       <div className="sb-container">
         <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1.5fr]">
           <div>
@@ -60,6 +60,10 @@ export function Footer() {
               Cookie Policy
             </Link>
           </div>
+        </div>
+
+        <div aria-hidden="true" className="font-display select-none whitespace-nowrap text-center text-[clamp(38px,8.1vw,128px)] font-extrabold leading-[1.04] tracking-[-0.03em]">
+          SearchForge <span className="text-[#4D6BFF]">Media</span>
         </div>
       </div>
     </footer>
